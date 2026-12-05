@@ -371,7 +371,7 @@
    "id": "T04_tg_wahrscheinlichkeit",
    "thema": "Typical Gamer",
    "aussage": "P(mind. 1 Fund in 197.180 Kisten) je Quote.",
-   "wert": "Community-Schätzung 1:700.000: 24,5 %; Basis 1:137.500 (Epic): 76,2 %; Treasure Hours 1,5x: 88,4 %; Treasure Hours 2x: 94,3 %; Bonus-Treasure-Hours 3x: 98,6 %; Finale Treasure Hours 10x: 100,0 %",
+   "wert": "Community-Schätzung 1:700.000: 24,5 %; Basis 1:137.500 (Epic): 76,2 %; Treasure Hours 1,5x: 88,4 %; Treasure Hours 2x: 94,3 %; Bonus-Treasure-Hours 3x: 98,6 %; Finale Treasure Hours 10x: >99,99 %",
    "label": "SCHÄTZUNG",
    "quellen": [
     {
@@ -380,7 +380,7 @@
     }
    ],
    "vertrauen": "hoch",
-   "anmerkung": "Unter Epics Basisquote fanden 76,2 % aller Jäger früher -> er lag im Pech-Bereich (nur 23,8 % brauchen so lange oder länger), aber nicht extrem. Erwartete Funde: 1.43."
+   "anmerkung": "Unter Epics Basisquote fanden 76,2 % aller Jäger früher -> er lag im Pech-Bereich (nur 23,8 % brauchen so lange oder länger), aber nicht extrem. Erwartete Funde: 1,43."
   },
   {
    "id": "T05_tg_evidenz",

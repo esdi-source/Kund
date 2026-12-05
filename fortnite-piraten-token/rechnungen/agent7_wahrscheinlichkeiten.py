@@ -506,6 +506,8 @@ Q = {
 
 def dp(x):
     """Prozent im deutschen Format, z. B. 0.7617 -> '76,2 %'."""
+    if x > 0.9999:
+        return ">99,99 %"
     return f"{100*x:.1f} %".replace(".", ",")
 
 
@@ -621,7 +623,7 @@ fakten = [
          label="SCHÄTZUNG", quellen=qs("agent7_py"), vertrauen="hoch",
          anmerkung=f"Unter Epics Basisquote fanden {dp(tgb['basis_1x']['p_mind_1_bei_197180'])} aller Jäger früher -> er lag im "
                    f"Pech-Bereich (nur {dp(tgb['basis_1x']['p_kein_fund_197180'])} brauchen so lange oder länger), aber nicht "
-                   f"extrem. Erwartete Funde: {tgb['basis_1x']['erwartete_funde_197180']:.2f}."),
+                   f"extrem. Erwartete Funde: {str(round(tgb['basis_1x']['erwartete_funde_197180'], 2)).replace('.', ',')}."),
     dict(id="T05_tg_evidenz", thema="Typical Gamer",
          aussage="Was verrät sein Ergebnis über die wahre Quote? Likelihood-Verhältnis (erster Fund bei 197.180) "
                  "1:137.500 vs. 1:700.000.",
