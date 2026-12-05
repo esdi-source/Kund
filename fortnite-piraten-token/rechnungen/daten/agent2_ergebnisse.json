@@ -1,0 +1,692 @@
+{
+  "stand": "06.12.2026 00:41 CET",
+  "reset_beispiele": {
+    "Winter (6.12.2026)": "06.12.2026 01:00 CET",
+    "Sommer (1.7.2027)": "01.07.2027 02:00 CEST",
+    "Tag nach Zeitumstellung (29.3.2027)": "29.03.2027 02:00 CEST"
+  },
+  "fenster": {
+    "A_14x24h_bis_19_12_19_25": {
+      "start_mez": "05.12.2026 19:25",
+      "ende_mez": "19.12.2026 19:25",
+      "anzahl_shop_tage": 15,
+      "volle_shop_tage": 13,
+      "anzahl_resets_im_fenster": 14,
+      "resets_mez": [
+        "06.12.2026 01:00",
+        "07.12.2026 01:00",
+        "08.12.2026 01:00",
+        "09.12.2026 01:00",
+        "10.12.2026 01:00",
+        "11.12.2026 01:00",
+        "12.12.2026 01:00",
+        "13.12.2026 01:00",
+        "14.12.2026 01:00",
+        "15.12.2026 01:00",
+        "16.12.2026 01:00",
+        "17.12.2026 01:00",
+        "18.12.2026 01:00",
+        "19.12.2026 01:00"
+      ],
+      "tage": [
+        {
+          "shop_tag_utc": "2026-12-05",
+          "verfuegbar_von_mez": "05.12. 19:25",
+          "verfuegbar_bis_mez": "06.12. 01:00",
+          "stunden": 5.58
+        },
+        {
+          "shop_tag_utc": "2026-12-06",
+          "verfuegbar_von_mez": "06.12. 01:00",
+          "verfuegbar_bis_mez": "07.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-07",
+          "verfuegbar_von_mez": "07.12. 01:00",
+          "verfuegbar_bis_mez": "08.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-08",
+          "verfuegbar_von_mez": "08.12. 01:00",
+          "verfuegbar_bis_mez": "09.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-09",
+          "verfuegbar_von_mez": "09.12. 01:00",
+          "verfuegbar_bis_mez": "10.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-10",
+          "verfuegbar_von_mez": "10.12. 01:00",
+          "verfuegbar_bis_mez": "11.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-11",
+          "verfuegbar_von_mez": "11.12. 01:00",
+          "verfuegbar_bis_mez": "12.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-12",
+          "verfuegbar_von_mez": "12.12. 01:00",
+          "verfuegbar_bis_mez": "13.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-13",
+          "verfuegbar_von_mez": "13.12. 01:00",
+          "verfuegbar_bis_mez": "14.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-14",
+          "verfuegbar_von_mez": "14.12. 01:00",
+          "verfuegbar_bis_mez": "15.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-15",
+          "verfuegbar_von_mez": "15.12. 01:00",
+          "verfuegbar_bis_mez": "16.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-16",
+          "verfuegbar_von_mez": "16.12. 01:00",
+          "verfuegbar_bis_mez": "17.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-17",
+          "verfuegbar_von_mez": "17.12. 01:00",
+          "verfuegbar_bis_mez": "18.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-18",
+          "verfuegbar_von_mez": "18.12. 01:00",
+          "verfuegbar_bis_mez": "19.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-19",
+          "verfuegbar_von_mez": "19.12. 01:00",
+          "verfuegbar_bis_mez": "19.12. 19:25",
+          "stunden": 18.42
+        }
+      ]
+    },
+    "B_Kappung_Ende_15_12_UTC_(16.12._01:00_MEZ)": {
+      "start_mez": "05.12.2026 19:25",
+      "ende_mez": "16.12.2026 01:00",
+      "anzahl_shop_tage": 11,
+      "volle_shop_tage": 10,
+      "anzahl_resets_im_fenster": 10,
+      "resets_mez": [
+        "06.12.2026 01:00",
+        "07.12.2026 01:00",
+        "08.12.2026 01:00",
+        "09.12.2026 01:00",
+        "10.12.2026 01:00",
+        "11.12.2026 01:00",
+        "12.12.2026 01:00",
+        "13.12.2026 01:00",
+        "14.12.2026 01:00",
+        "15.12.2026 01:00"
+      ],
+      "tage": [
+        {
+          "shop_tag_utc": "2026-12-05",
+          "verfuegbar_von_mez": "05.12. 19:25",
+          "verfuegbar_bis_mez": "06.12. 01:00",
+          "stunden": 5.58
+        },
+        {
+          "shop_tag_utc": "2026-12-06",
+          "verfuegbar_von_mez": "06.12. 01:00",
+          "verfuegbar_bis_mez": "07.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-07",
+          "verfuegbar_von_mez": "07.12. 01:00",
+          "verfuegbar_bis_mez": "08.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-08",
+          "verfuegbar_von_mez": "08.12. 01:00",
+          "verfuegbar_bis_mez": "09.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-09",
+          "verfuegbar_von_mez": "09.12. 01:00",
+          "verfuegbar_bis_mez": "10.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-10",
+          "verfuegbar_von_mez": "10.12. 01:00",
+          "verfuegbar_bis_mez": "11.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-11",
+          "verfuegbar_von_mez": "11.12. 01:00",
+          "verfuegbar_bis_mez": "12.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-12",
+          "verfuegbar_von_mez": "12.12. 01:00",
+          "verfuegbar_bis_mez": "13.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-13",
+          "verfuegbar_von_mez": "13.12. 01:00",
+          "verfuegbar_bis_mez": "14.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-14",
+          "verfuegbar_von_mez": "14.12. 01:00",
+          "verfuegbar_bis_mez": "15.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-15",
+          "verfuegbar_von_mez": "15.12. 01:00",
+          "verfuegbar_bis_mez": "16.12. 01:00",
+          "stunden": 24.0
+        }
+      ]
+    },
+    "C_Kappung_15_12_00:00_MEZ": {
+      "start_mez": "05.12.2026 19:25",
+      "ende_mez": "15.12.2026 00:00",
+      "anzahl_shop_tage": 10,
+      "volle_shop_tage": 8,
+      "anzahl_resets_im_fenster": 9,
+      "resets_mez": [
+        "06.12.2026 01:00",
+        "07.12.2026 01:00",
+        "08.12.2026 01:00",
+        "09.12.2026 01:00",
+        "10.12.2026 01:00",
+        "11.12.2026 01:00",
+        "12.12.2026 01:00",
+        "13.12.2026 01:00",
+        "14.12.2026 01:00"
+      ],
+      "tage": [
+        {
+          "shop_tag_utc": "2026-12-05",
+          "verfuegbar_von_mez": "05.12. 19:25",
+          "verfuegbar_bis_mez": "06.12. 01:00",
+          "stunden": 5.58
+        },
+        {
+          "shop_tag_utc": "2026-12-06",
+          "verfuegbar_von_mez": "06.12. 01:00",
+          "verfuegbar_bis_mez": "07.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-07",
+          "verfuegbar_von_mez": "07.12. 01:00",
+          "verfuegbar_bis_mez": "08.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-08",
+          "verfuegbar_von_mez": "08.12. 01:00",
+          "verfuegbar_bis_mez": "09.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-09",
+          "verfuegbar_von_mez": "09.12. 01:00",
+          "verfuegbar_bis_mez": "10.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-10",
+          "verfuegbar_von_mez": "10.12. 01:00",
+          "verfuegbar_bis_mez": "11.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-11",
+          "verfuegbar_von_mez": "11.12. 01:00",
+          "verfuegbar_bis_mez": "12.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-12",
+          "verfuegbar_von_mez": "12.12. 01:00",
+          "verfuegbar_bis_mez": "13.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-13",
+          "verfuegbar_von_mez": "13.12. 01:00",
+          "verfuegbar_bis_mez": "14.12. 01:00",
+          "stunden": 24.0
+        },
+        {
+          "shop_tag_utc": "2026-12-14",
+          "verfuegbar_von_mez": "14.12. 01:00",
+          "verfuegbar_bis_mez": "15.12. 00:00",
+          "stunden": 23.0
+        }
+      ]
+    }
+  },
+  "statistik": {
+    "nov_tage": 30,
+    "nov_summe_offers": 11830,
+    "nov_mittel_offers": 394.3,
+    "nov_median_offers": 355.0,
+    "nov_min": 277,
+    "nov_max": 559,
+    "nov_1_16_mittel": 327.9,
+    "nov_17_30_mittel": 470.3,
+    "letzte_12_erfasste_tage_mittel_(22.11.-5.12.,_ohne_3./4.12.)": 491.2,
+    "dez_1_2_5_mittel": 452,
+    "netto_aenderung_offers_mittel_abs": 24.2,
+    "neu_ggue_vortag_anteil_1_12_isgg": 0.351,
+    "cosmetics_pro_offer_1_12_fndb": 1.088,
+    "wert_multiplikator_14d_isgg": 3.259,
+    "wert_multiplikator_14d_fnnews": 3.246,
+    "implizite_neu_quote_wert_isgg": 0.174,
+    "implizite_neu_quote_wert_fnnews": 0.173,
+    "implizite_neu_quote_wert_ohne_jt_isgg_(Annahme)": 0.233,
+    "pst_tageswerte_mittel_(5_punkte)": 288840
+  },
+  "tageswechsel_offers": [
+    {
+      "von": "2026-11-01",
+      "nach": "2026-11-02",
+      "delta_offers": 35
+    },
+    {
+      "von": "2026-11-02",
+      "nach": "2026-11-03",
+      "delta_offers": 14
+    },
+    {
+      "von": "2026-11-03",
+      "nach": "2026-11-04",
+      "delta_offers": 24
+    },
+    {
+      "von": "2026-11-04",
+      "nach": "2026-11-05",
+      "delta_offers": -2
+    },
+    {
+      "von": "2026-11-05",
+      "nach": "2026-11-06",
+      "delta_offers": 12
+    },
+    {
+      "von": "2026-11-06",
+      "nach": "2026-11-07",
+      "delta_offers": -12
+    },
+    {
+      "von": "2026-11-07",
+      "nach": "2026-11-08",
+      "delta_offers": -14
+    },
+    {
+      "von": "2026-11-08",
+      "nach": "2026-11-09",
+      "delta_offers": -8
+    },
+    {
+      "von": "2026-11-09",
+      "nach": "2026-11-10",
+      "delta_offers": 10
+    },
+    {
+      "von": "2026-11-10",
+      "nach": "2026-11-11",
+      "delta_offers": 2
+    },
+    {
+      "von": "2026-11-11",
+      "nach": "2026-11-12",
+      "delta_offers": -29
+    },
+    {
+      "von": "2026-11-12",
+      "nach": "2026-11-13",
+      "delta_offers": 14
+    },
+    {
+      "von": "2026-11-13",
+      "nach": "2026-11-14",
+      "delta_offers": -5
+    },
+    {
+      "von": "2026-11-14",
+      "nach": "2026-11-15",
+      "delta_offers": -5
+    },
+    {
+      "von": "2026-11-15",
+      "nach": "2026-11-16",
+      "delta_offers": 15
+    },
+    {
+      "von": "2026-11-16",
+      "nach": "2026-11-17",
+      "delta_offers": 46
+    },
+    {
+      "von": "2026-11-17",
+      "nach": "2026-11-18",
+      "delta_offers": 37
+    },
+    {
+      "von": "2026-11-18",
+      "nach": "2026-11-19",
+      "delta_offers": 14
+    },
+    {
+      "von": "2026-11-19",
+      "nach": "2026-11-20",
+      "delta_offers": 43
+    },
+    {
+      "von": "2026-11-20",
+      "nach": "2026-11-21",
+      "delta_offers": -101
+    },
+    {
+      "von": "2026-11-21",
+      "nach": "2026-11-22",
+      "delta_offers": 33
+    },
+    {
+      "von": "2026-11-22",
+      "nach": "2026-11-23",
+      "delta_offers": 67
+    },
+    {
+      "von": "2026-11-23",
+      "nach": "2026-11-24",
+      "delta_offers": 23
+    },
+    {
+      "von": "2026-11-24",
+      "nach": "2026-11-25",
+      "delta_offers": 6
+    },
+    {
+      "von": "2026-11-25",
+      "nach": "2026-11-26",
+      "delta_offers": 54
+    },
+    {
+      "von": "2026-11-26",
+      "nach": "2026-11-27",
+      "delta_offers": -9
+    },
+    {
+      "von": "2026-11-27",
+      "nach": "2026-11-28",
+      "delta_offers": 18
+    },
+    {
+      "von": "2026-11-28",
+      "nach": "2026-11-29",
+      "delta_offers": -20
+    },
+    {
+      "von": "2026-11-29",
+      "nach": "2026-11-30",
+      "delta_offers": -42
+    },
+    {
+      "von": "2026-11-30",
+      "nach": "2026-12-01",
+      "delta_offers": -29
+    },
+    {
+      "von": "2026-12-01",
+      "nach": "2026-12-02",
+      "delta_offers": 6
+    }
+  ],
+  "zusammensetzung_5_12": {
+    "countable_offers_pst": 385,
+    "jamtracks_geschaetzt_(65000/500)": 130.0,
+    "jamtracks_anteil_an_offers": 0.338,
+    "skins_metabot": 77,
+    "skins_anteil_an_countable_offers": 0.2,
+    "skins_anteil_an_fndb_offers": 0.186,
+    "sonstige_offers_(rest)": 178.0,
+    "durchschnittspreis_pro_offer_pst": 774,
+    "durchschnittspreis_pro_offer_ohne_jt_pst": 913,
+    "durchschnittspreis_pro_offer_isgg_wert_fndb_offers": 616
+  },
+  "zusammensetzung_26_7": {
+    "items": 336,
+    "outfit_anteil": 0.122,
+    "outfit_anteil_ohne_musik": 0.192,
+    "musik_anteil": 0.366,
+    "rest_ohne_outfits_bundles_musik_autos": 140
+  },
+  "skinpreis_stichprobe": {
+    "stichprobe_n_outfits": 11,
+    "mittel_gewichtet": 1682,
+    "mittel_ungewichtet_preisstufen": 1367
+  },
+  "tracker_14d": {
+    "isgg_aktivierung_heute_5_12": 831000,
+    "isgg_usd_aktivierung_heute": 9338,
+    "isgg_projektion_aktivierung_15_12": 939000,
+    "isgg_rekord_20_11_bis_3_12_2026": 970700,
+    "isgg_tagesshop_5_12": 255000,
+    "fnnews_aktivierung_ca_7_11": 668000,
+    "fnnews_usd": 7500,
+    "fnnews_tagesshop_ca_7_11": 205800,
+    "fnnews_rekord_23_4_bis_6_5_2026": 785000,
+    "fnnews_modellfehler_prozent": 8
+  },
+  "parameter": {
+    "niedrig": {
+      "N": 385,
+      "J": 130,
+      "j": 1,
+      "r": 0.18,
+      "r_wert": 0.18,
+      "S": 55,
+      "skinpreis": 1200,
+      "W": 170000,
+      "JT_wert": 65000
+    },
+    "mittel": {
+      "N": 414,
+      "J": 130,
+      "j": 2,
+      "r": 0.23,
+      "r_wert": 0.23,
+      "S": 70,
+      "skinpreis": 1400,
+      "W": 190000,
+      "JT_wert": 65000
+    },
+    "hoch": {
+      "N": 491,
+      "J": 130,
+      "j": 3,
+      "r": 0.28,
+      "r_wert": 0.25,
+      "S": 80,
+      "skinpreis": 1600,
+      "W": 215000,
+      "JT_wert": 65000
+    }
+  },
+  "parameter_begruendung": {
+    "N": "Angebote/Tag: niedrig = 385 'countable offers' 5.12. (pirateshoptoken.org, dedupliziert); mittel = 414 Angebote 5.12. (fndb.gg); hoch = 491 = Mittel der letzten 12 erfassten Tage 22.11.-5.12. (fndb.gg, inkl. Black-Friday-Spitze)",
+    "J": "Jam Tracks im Shop ~130 = 65.000 V-Bucks / 500 V-Bucks (pirateshoptoken.org 5.12.; Preis 500 je Track angenommen); Juli 2026: 123 Musiktracks (allthings.how)",
+    "j": "neue Jam Tracks pro Tag: keine Daten -> 1/2/3 angenommen",
+    "r": "Netto-Neu-Quote je weiterem Shop-Tag (Items, die im Fenster noch nicht da waren): Obergrenze 0,35 = 166 neue von 473 Items am 1.12. ggue. Vortag (itemshop.gg; enthaelt auch Rueckkehrer); wertgewichtet implizit 0,17 (itemshop.gg & fortnitenews 14d/1d) bzw. ~0,23 ohne Jam Tracks -> 0,18/0,23/0,28",
+    "S": "Skins/Tag: 77 am 5.12. (metabot.gg); 41 am 26.7. (allthings.how) -> 55/70/80",
+    "skinpreis": "Einzelpreis Outfit: Stichprobe 4./5.12. (800 / 1.500 / 9x1.800) -> 1.200/1.400/1.600",
+    "r_wert": "Netto-Neu-Quote wertgewichtet: implizit 0,233 ohne Jam Tracks (itemshop.gg 831.000/255.000, Annahme 65.000 JT statisch); hoch auf 0,25 begrenzt, weil 14-Tage-Rekord 970.700 (20.11.-3.12., Black-Friday-Phase) sonst deutlich ueberschritten wuerde",
+    "W": "Tageswert ohne Jam Tracks: itemshop.gg 255.000 - 65.000 = 190.000 (mittel, kalibriert auf 831.000 fuer 14 Tage); pirateshoptoken 232.900 ohne JT; niedrig 170.000 (Shop schrumpft nach Black Friday weiter); hoch 215.000"
+  },
+  "kalibrierung_mittel_14_tage_vbucks": 836000.0,
+  "prognose": {
+    "A_14x24h_bis_19_12_19_25": {
+      "niedrig": {
+        "shop_tage_D": 15,
+        "multiplikator": 3.52,
+        "multiplikator_wert": 3.52,
+        "verschiedene_items": 1042,
+        "verschiedene_items_ohne_jamtracks": 898,
+        "verschiedene_skins": 194,
+        "skin_wert_vbucks": 232000.0,
+        "gesamtwert_vbucks": 670000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 598000.0
+      },
+      "mittel": {
+        "shop_tage_D": 15,
+        "multiplikator": 4.22,
+        "multiplikator_wert": 4.22,
+        "verschiedene_items": 1356,
+        "verschiedene_items_ohne_jamtracks": 1198,
+        "verschiedene_skins": 295,
+        "skin_wert_vbucks": 414000.0,
+        "gesamtwert_vbucks": 881000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 802000.0
+      },
+      "hoch": {
+        "shop_tage_D": 15,
+        "multiplikator": 4.92,
+        "multiplikator_wert": 4.5,
+        "verschiedene_items": 1948,
+        "verschiedene_items_ohne_jamtracks": 1776,
+        "verschiedene_skins": 394,
+        "skin_wert_vbucks": 630000.0,
+        "gesamtwert_vbucks": 1054000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 968000.0
+      }
+    },
+    "B_Kappung_Ende_15_12_UTC_(16.12._01:00_MEZ)": {
+      "niedrig": {
+        "shop_tage_D": 11,
+        "multiplikator": 2.8,
+        "multiplikator_wert": 2.8,
+        "verschiedene_items": 854,
+        "verschiedene_items_ohne_jamtracks": 714,
+        "verschiedene_skins": 154,
+        "skin_wert_vbucks": 185000.0,
+        "gesamtwert_vbucks": 546000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 476000.0
+      },
+      "mittel": {
+        "shop_tage_D": 11,
+        "multiplikator": 3.3,
+        "multiplikator_wert": 3.3,
+        "verschiedene_items": 1087,
+        "verschiedene_items_ohne_jamtracks": 937,
+        "verschiedene_skins": 231,
+        "skin_wert_vbucks": 323000.0,
+        "gesamtwert_vbucks": 702000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 627000.0
+      },
+      "hoch": {
+        "shop_tage_D": 11,
+        "multiplikator": 3.8,
+        "multiplikator_wert": 3.5,
+        "verschiedene_items": 1532,
+        "verschiedene_items_ohne_jamtracks": 1372,
+        "verschiedene_skins": 304,
+        "skin_wert_vbucks": 486000.0,
+        "gesamtwert_vbucks": 832000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 752000.0
+      }
+    },
+    "C_Kappung_15_12_00:00_MEZ": {
+      "niedrig": {
+        "shop_tage_D": 10,
+        "multiplikator": 2.62,
+        "multiplikator_wert": 2.62,
+        "verschiedene_items": 807,
+        "verschiedene_items_ohne_jamtracks": 668,
+        "verschiedene_skins": 144,
+        "skin_wert_vbucks": 173000.0,
+        "gesamtwert_vbucks": 515000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 445000.0
+      },
+      "mittel": {
+        "shop_tage_D": 10,
+        "multiplikator": 3.07,
+        "multiplikator_wert": 3.07,
+        "verschiedene_items": 1020,
+        "verschiedene_items_ohne_jamtracks": 872,
+        "verschiedene_skins": 215,
+        "skin_wert_vbucks": 301000.0,
+        "gesamtwert_vbucks": 657000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 583000.0
+      },
+      "hoch": {
+        "shop_tage_D": 10,
+        "multiplikator": 3.52,
+        "multiplikator_wert": 3.25,
+        "verschiedene_items": 1428,
+        "verschiedene_items_ohne_jamtracks": 1271,
+        "verschiedene_skins": 282,
+        "skin_wert_vbucks": 451000.0,
+        "gesamtwert_vbucks": 777000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 699000.0
+      }
+    }
+  },
+  "tracker_basiert_isgg_plus_15_tag": 875700,
+  "usd_orientierung_szenario_A": {
+    "niedrig": {
+      "usd_isgg_kurs": 7530.0,
+      "usd_niedriger_kurs_pst": 4820.0
+    },
+    "mittel": {
+      "usd_isgg_kurs": 9900.0,
+      "usd_niedriger_kurs_pst": 6340.0
+    },
+    "hoch": {
+      "usd_isgg_kurs": 11840.0,
+      "usd_niedriger_kurs_pst": 7590.0
+    }
+  },
+  "usd_orientierung_szenario_B": {
+    "niedrig": {
+      "usd_isgg_kurs": 6140.0,
+      "usd_niedriger_kurs_pst": 3930.0
+    },
+    "mittel": {
+      "usd_isgg_kurs": 7890.0,
+      "usd_niedriger_kurs_pst": 5050.0
+    },
+    "hoch": {
+      "usd_isgg_kurs": 9350.0,
+      "usd_niedriger_kurs_pst": 5990.0
+    }
+  },
+  "usd_pro_1000_vbucks": {
+    "isgg": 11.24,
+    "pst_min": 7.2
+  }
+}

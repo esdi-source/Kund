@@ -1,0 +1,314 @@
+{
+  "hinweis": "Keine API-Rohdaten: fortnite-api.com/fortnite.gg/epicgames.com in dieser Sitzung gesperrt. Werte aus WebSearch-Auszuegen der genannten Tracker-Seiten, abgerufen 05./06.12.2026.",
+  "fndb_offers_pro_tag": [
+    {
+      "datum": "2026-11-01",
+      "offers": 277,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-02",
+      "offers": 312,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-03",
+      "offers": 326,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-04",
+      "offers": 350,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-05",
+      "offers": 348,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-06",
+      "offers": 360,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-07",
+      "offers": 348,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-08",
+      "offers": 334,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-09",
+      "offers": 326,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-10",
+      "offers": 336,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-11",
+      "offers": 338,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-12",
+      "offers": 309,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-13",
+      "offers": 323,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-14",
+      "offers": 318,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-15",
+      "offers": 313,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-16",
+      "offers": 328,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-17",
+      "offers": 374,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-18",
+      "offers": 411,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-19",
+      "offers": 425,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-20",
+      "offers": 468,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-21",
+      "offers": 367,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-22",
+      "offers": 400,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-23",
+      "offers": 467,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-24",
+      "offers": 490,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-25",
+      "offers": 496,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-26",
+      "offers": 550,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-27",
+      "offers": 541,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-28",
+      "offers": 559,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-29",
+      "offers": 539,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-11-30",
+      "offers": 497,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/history/"
+    },
+    {
+      "datum": "2026-12-01",
+      "offers": 468,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/2026-12-01/"
+    },
+    {
+      "datum": "2026-12-02",
+      "offers": 474,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/2026-12-02/"
+    },
+    {
+      "datum": "2026-12-05",
+      "offers": 414,
+      "label": "TRACKER",
+      "quelle": "https://fndb.gg/item-shop/"
+    }
+  ],
+  "zusatzwerte": {
+    "2026-07-26": {
+      "items_allthings": 336,
+      "outfits_allthings": 41,
+      "bundles_allthings": 26,
+      "musiktracks_allthings": 123,
+      "autokarosserien_allthings": 6,
+      "quellen": [
+        "https://allthings.how/fortnite-item-shop-today/"
+      ],
+      "hinweis": "Seitendatum 26.07.2026 laut Suchauszug (Aktualitaet unsicher)"
+    },
+    "2026-11-07": {
+      "wert_vbucks_pst": 248900,
+      "quellen": [
+        "https://www.honestgamers.com/pirateshoptoken/searching-pirate-shop-token-should-not-lead-you-generator-trap"
+      ],
+      "hinweis": "pirateshoptoken.org-Wert, zitiert von HonestGamers (inkl. Jam Tracks)"
+    },
+    "2026-11-09": {
+      "wert_vbucks_pst": 239800,
+      "quellen": [
+        "https://www.honestgamers.com/pirateshoptoken/searching-pirate-shop-token-should-not-lead-you-generator-trap"
+      ],
+      "hinweis": "'countable free value' laut HonestGamers"
+    },
+    "2026-11-21": {
+      "wert_vbucks_pst": 249600,
+      "wert_ohne_jamtracks_pst": 184600,
+      "jamtracks_vbucks_pst": 65000,
+      "quellen": [
+        "https://pirateshoptoken.org/item-shop/"
+      ],
+      "hinweis": ""
+    },
+    "2026-11-26": {
+      "wert_vbucks_pst": 408000,
+      "quellen": [
+        "https://pirateshoptoken.org/pirate-token-worth/"
+      ],
+      "hinweis": "Spitzentag laut pirateshoptoken.org (seit 3.11.2026 erfasst)"
+    },
+    "2026-11-29": {
+      "items_isgg": 544,
+      "quellen": [
+        "https://itemshop.gg/fortnite/history"
+      ],
+      "hinweis": "itemshop.gg zeigt 544 'NEW'-Items; Zaehlweise weicht von fndb (539) ab"
+    },
+    "2026-12-01": {
+      "cosmetics_fndb": 509,
+      "first_ever_fndb": 0,
+      "rueckkehr_30plus_fndb": 0,
+      "billigstes_vbucks": 200,
+      "teuerstes_vbucks": 4500,
+      "items_isgg": 473,
+      "neu_ggue_vortag_isgg": 166,
+      "quellen": [
+        "https://fndb.gg/item-shop/2026-12-01/",
+        "https://itemshop.gg/fortnite/tracker"
+      ],
+      "hinweis": ""
+    },
+    "2026-12-05": {
+      "countable_offers_pst": 385,
+      "wert_vbucks_pst": 297900,
+      "jamtracks_vbucks_pst": 65000,
+      "wert_ohne_jamtracks_pst": 232900,
+      "wert_vbucks_isgg": 255000,
+      "skins_metabot": 77,
+      "quellen": [
+        "https://pirateshoptoken.org/",
+        "https://pirateshoptoken.org/pirate-token-worth/",
+        "https://itemshop.gg/fortnite/pirate-token",
+        "https://metabot.gg/en/fortnite/skins"
+      ],
+      "hinweis": ""
+    }
+  },
+  "tracker_14d": {
+    "isgg_aktivierung_heute_5_12": 831000,
+    "isgg_usd_aktivierung_heute": 9338,
+    "isgg_projektion_aktivierung_15_12": 939000,
+    "isgg_rekord_20_11_bis_3_12_2026": 970700,
+    "isgg_tagesshop_5_12": 255000,
+    "fnnews_aktivierung_ca_7_11": 668000,
+    "fnnews_usd": 7500,
+    "fnnews_tagesshop_ca_7_11": 205800,
+    "fnnews_rekord_23_4_bis_6_5_2026": 785000,
+    "fnnews_modellfehler_prozent": 8
+  },
+  "skin_preisbeispiele": [
+    {
+      "name": "Boundless-Outfits (9 Stueck, Legendary)",
+      "preis": 1800,
+      "anzahl": 9,
+      "quelle": "https://gamingroute.com/fortnite-boundless-skins"
+    },
+    {
+      "name": "Cap'n Hatsune Miku",
+      "preis": 1500,
+      "anzahl": 1,
+      "quelle": "https://fnbr.co/shop/december-5-2026"
+    },
+    {
+      "name": "Scorpius Operative (Shop 4.12.)",
+      "preis": 800,
+      "anzahl": 1,
+      "quelle": "https://skinrotation.com/"
+    }
+  ]
+}
