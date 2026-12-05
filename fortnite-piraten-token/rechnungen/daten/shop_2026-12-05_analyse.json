@@ -1,0 +1,330 @@
+{
+ "shop_datum_utc": "2026-12-05T21:00:00Z",
+ "eintraege": 419,
+ "bundles": 42,
+ "einzelangebote": 377,
+ "verschiedene_cosmetics": 476,
+ "typen": {
+  "tracks": 133,
+  "outfit": 77,
+  "backpack": 61,
+  "skin": 46,
+  "pickaxe": 43,
+  "emote": 34,
+  "shoe": 18,
+  "sidekick": 11,
+  "wheel": 11,
+  "emoji": 10,
+  "wrap": 8,
+  "glider": 6,
+  "mic": 5,
+  "guitar": 4,
+  "body": 4,
+  "loadingscreen": 3,
+  "bass": 1,
+  "drum": 1
+ },
+ "summe_einzelangebote_vbucks": 274800,
+ "summe_bundles_vbucks": 87900,
+ "mittel_preis_einzelangebot": 729,
+ "median_preis_einzelangebot": 500,
+ "outfits_einzeln": 71,
+ "mittel_preis_outfit": 1354,
+ "median_preis_outfit": 1500,
+ "outfit_preisstufen": {
+  "1500": 18,
+  "800": 17,
+  "1200": 15,
+  "1800": 14,
+  "1600": 4,
+  "2000": 2,
+  "1900": 1
+ },
+ "eintraege_ohne_vbucks_preis": 0,
+ "outfits_liste": [
+  [
+   "Kuschelbeauftragte",
+   2000
+  ],
+  [
+   "Flacko (Helikopter)",
+   2000
+  ],
+  [
+   "Slim Shady",
+   1900
+  ],
+  [
+   "Lionel Messi",
+   1800
+  ],
+  [
+   "Polarity",
+   1800
+  ],
+  [
+   "Wanderlust",
+   1800
+  ],
+  [
+   "Backlash",
+   1800
+  ],
+  [
+   "Blastoff",
+   1800
+  ],
+  [
+   "Joltara",
+   1800
+  ],
+  [
+   "Firebrand",
+   1800
+  ],
+  [
+   "Monkey D. Ruffy",
+   1800
+  ],
+  [
+   "Ironmouse",
+   1800
+  ],
+  [
+   "The Mighty Volt",
+   1800
+  ],
+  [
+   "Hypersonic",
+   1800
+  ],
+  [
+   "Jäger",
+   1800
+  ],
+  [
+   "Dynamo Dancer",
+   1800
+  ],
+  [
+   "Lorenor Zorro",
+   1800
+  ],
+  [
+   "Lysop",
+   1600
+  ],
+  [
+   "Buggy",
+   1600
+  ],
+  [
+   "Sanji",
+   1600
+  ],
+  [
+   "Nami",
+   1600
+  ],
+  [
+   "Decora Ironmouse",
+   1500
+  ],
+  [
+   "Scott Pilgrim",
+   1500
+  ],
+  [
+   "Lil Uzi Vert",
+   1500
+  ],
+  [
+   "Hasenwolf",
+   1500
+  ],
+  [
+   "Verity",
+   1500
+  ],
+  [
+   "Iso",
+   1500
+  ],
+  [
+   "Löma",
+   1500
+  ],
+  [
+   "Sonor",
+   1500
+  ],
+  [
+   "Käpt’n Hatsune Miku",
+   1500
+  ],
+  [
+   "Olivia Rodrigo (Lover Girl)",
+   1500
+  ],
+  [
+   "Lil Uzi Vert (Pinker Stern)",
+   1500
+  ],
+  [
+   "Rocky Rugahand",
+   1500
+  ],
+  [
+   "Rap Boy",
+   1500
+  ],
+  [
+   "Streetwear-Funken-Messi",
+   1500
+  ],
+  [
+   "Ramona Flowers",
+   1500
+  ],
+  [
+   "Olivia Rodrigo (SOUR)",
+   1500
+  ],
+  [
+   "Hedron",
+   1500
+  ],
+  [
+   "Marshall Never More",
+   1500
+  ],
+  [
+   "Närrin",
+   1200
+  ],
+  [
+   "Scharlachnatter",
+   1200
+  ],
+  [
+   "Doppelagentin Stillschweigen",
+   1200
+  ],
+  [
+   "Sayori",
+   1200
+  ],
+  [
+   "Spähspezialistin",
+   1200
+  ],
+  [
+   "Kopffalle",
+   1200
+  ],
+  [
+   "Desdemona",
+   1200
+  ],
+  [
+   "Chopper",
+   1200
+  ],
+  [
+   "Monika",
+   1200
+  ],
+  [
+   "Flink",
+   1200
+  ],
+  [
+   "Doppelagent Wildcard",
+   1200
+  ],
+  [
+   "Doppelagent des Chaos",
+   1200
+  ],
+  [
+   "Natsuki",
+   1200
+  ],
+  [
+   "Yuri",
+   1200
+  ],
+  [
+   "Söldnerin Kor",
+   1200
+  ],
+  [
+   "Arktisassassine",
+   800
+  ],
+  [
+   "Kältekriegerin",
+   800
+  ],
+  [
+   "SHADOW-Vollstrecker",
+   800
+  ],
+  [
+   "Schneeschützin",
+   800
+  ],
+  [
+   "Eisjägerin",
+   800
+  ],
+  [
+   "Schwere Legionselite",
+   800
+  ],
+  [
+   "Lightshow",
+   800
+  ],
+  [
+   "Schneeschlächter",
+   800
+  ],
+  [
+   "Schneekommando",
+   800
+  ],
+  [
+   "Eisstalker",
+   800
+  ],
+  [
+   "Strickpulli-Jonesy",
+   800
+  ],
+  [
+   "Hagelsturm",
+   800
+  ],
+  [
+   "NITE-Einheit-Scharfschützin",
+   800
+  ],
+  [
+   "Scorpius-Spezialistin",
+   800
+  ],
+  [
+   "Aufklärer",
+   800
+  ],
+  [
+   "Frostschädel",
+   800
+  ],
+  [
+   "Kühlkommando",
+   800
+  ]
+ ]
+}

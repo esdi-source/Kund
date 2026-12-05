@@ -50,33 +50,37 @@ UTC = ZoneInfo("UTC")
 SEASON_START = datetime(2026, 11, 1, 9, 0, tzinfo=ET)    # SCHAETZUNG: Mini-Season ab 1.11. (PRESSE), Uhrzeit angenommen
 DROPS_ENDE = datetime(2026, 12, 5, 13, 20, tzinfo=ET)    # PRESSE: BR-Playlists schliessen mit Doors-Open 1:20 PM ET
 
-# (Start ET, Dauer min, Multiplikator, Typ, Label, Kommentar)
+# (Start ET, Dauer min, Multiplikator, Typ, Label, Kommentar, P(2x statt 1,5x) fuer unsichere Abend-Sessions)
+# Im Basislauf wird bei unsicheren Sessions der Erwartungswert 1,5 + 0,5*P(2x) verwendet, im MC eine Bernoulli-Ziehung.
 BOOST_FENSTER = [
-    (datetime(2026, 11, 7, 14, 0, tzinfo=ET), 120, 1.5, "th_nachmittag", "OFFIZIELL/PRESSE", "Sa 07.11. 2-4 PM ET, 1,5x"),
-    (datetime(2026, 11, 7, 21, 0, tzinfo=ET), 120, 2.0, "th_abend", "PRESSE", "Sa 07.11. 9-11 PM ET, 2x (Vice/Pocket Tactics)"),
-    (datetime(2026, 11, 14, 14, 0, tzinfo=ET), 120, 1.5, "th_nachmittag", "PRESSE", "Sa 14.11. 2-4 PM ET, 1,5x"),
-    (datetime(2026, 11, 14, 21, 0, tzinfo=ET), 120, 1.5, "th_abend", "PRESSE (unsicher)", "Sa 14.11. 9-11 PM ET, 1,5x oder 2x (MC: 50/50)"),
-    (datetime(2026, 11, 21, 14, 0, tzinfo=ET), 120, 1.5, "th_nachmittag", "PRESSE", "Sa 21.11. 2-4 PM ET, 1,5x"),
-    (datetime(2026, 11, 21, 21, 0, tzinfo=ET), 120, 2.0, "th_abend", "PRESSE", "Sa 21.11. 9-11 PM ET, 2x (Vice)"),
-    (datetime(2026, 11, 28, 14, 0, tzinfo=ET), 120, 1.5, "th_nachmittag", "PRESSE", "Sa 28.11. Golden Week, 1,5x"),
-    (datetime(2026, 11, 28, 21, 0, tzinfo=ET), 120, 1.5, "th_abend", "PRESSE", "Sa 28.11. Golden Week, 1,5x"),
-    (datetime(2026, 12, 4, 18, 0, tzinfo=ET), 180, 3.0, "dez4", "PRESSE/LEAK", "Fr 04.12. 6-9 PM ET Ueberraschung, 3x (Vice, HYPEX)"),
-    (datetime(2026, 12, 5, 11, 20, tzinfo=ET), 120, 10.0, "finale", "PRESSE (Epic-Ankuendigung zitiert)", "Sa 05.12. 11:20 AM-1:20 PM ET, 10x"),
+    (datetime(2026, 11, 7, 14, 0, tzinfo=ET), 120, 1.5, "th_nachmittag", "OFFIZIELL (1,5x Standard)", "Sa 07.11. 2-4 PM ET, 1,5x", None),
+    (datetime(2026, 11, 7, 21, 0, tzinfo=ET), 120, 1.5, "th_abend", "PRESSE (widerspruechlich)", "Sa 07.11. 9-11 PM ET, 1,5x oder 2x", 0.5),
+    (datetime(2026, 11, 14, 14, 0, tzinfo=ET), 120, 1.5, "th_nachmittag", "OFFIZIELL (1,5x Standard)", "Sa 14.11. 2-4 PM ET, 1,5x", None),
+    (datetime(2026, 11, 14, 21, 0, tzinfo=ET), 120, 1.5, "th_abend", "PRESSE (unsicher)", "Sa 14.11. 9-11 PM ET, 1,5x oder 2x", 0.5),
+    (datetime(2026, 11, 21, 14, 0, tzinfo=ET), 120, 1.5, "th_nachmittag", "OFFIZIELL (1,5x Standard)", "Sa 21.11. 2-4 PM ET, 1,5x", None),
+    (datetime(2026, 11, 21, 21, 0, tzinfo=ET), 120, 1.5, "th_abend", "PRESSE (Vice: 2x)", "Sa 21.11. 9-11 PM ET, 2x lt. Vice", 0.7),
+    (datetime(2026, 11, 28, 14, 0, tzinfo=ET), 120, 1.5, "th_nachmittag", "OFFIZIELL (Epic-Community)", "Sa 28.11. Golden Week, 1,5x", None),
+    (datetime(2026, 11, 28, 21, 0, tzinfo=ET), 120, 1.5, "th_abend", "OFFIZIELL (Epic-Community)", "Sa 28.11. Golden Week, 1,5x", None),
+    (datetime(2026, 12, 4, 18, 0, tzinfo=ET), 180, 3.0, "dez4", "PRESSE/LEAK", "Fr 04.12. 6-9 PM ET Ueberraschung, 3x (Vice, HYPEX)", None),
+    (datetime(2026, 12, 5, 11, 20, tzinfo=ET), 120, 10.0, "finale", "PRESSE (Epic-Ankuendigung zitiert)", "Sa 05.12. 11:20 AM-1:20 PM ET, 10x", None),
 ]
-NOV14_ABEND_INDEX = 3
+
+
+def basis_mult(mult, p2x):
+    return mult if p2x is None else 1.5 + 0.5 * p2x
 
 
 def phasen_minuten():
     """Minuten je Phase: normale Zeit = Season-Fenster minus alle Boost-Fenster."""
     gesamt = (DROPS_ENDE - SEASON_START).total_seconds() / 60
-    boost = sum(d for (_, d, _, _, _, _) in BOOST_FENSTER)
+    boost = sum(d for (_, d, *_rest) in BOOST_FENSTER)
     return gesamt, gesamt - boost
 
 
 def normal_minuten_bis(stichtag: datetime) -> float:
     """Normale (ungeboostete) Minuten von Season-Start bis stichtag (fuer Beebom-Vergleich)."""
     ges = (min(stichtag, DROPS_ENDE) - SEASON_START).total_seconds() / 60
-    for (s, d, _, _, _, _) in BOOST_FENSTER:
+    for (s, d, *_rest) in BOOST_FENSTER:
         e = s + timedelta(minutes=d)
         lo, hi = max(s, SEASON_START), min(e, stichtag)
         if hi > lo:
@@ -87,25 +91,48 @@ def normal_minuten_bis(stichtag: datetime) -> float:
 # ---------------------------------------------------------------------------------------------
 # 2) PARAMETER (Basiswerte = Mediane der MC-Verteilungen)
 # ---------------------------------------------------------------------------------------------
+# MC-Verteilungen (Lognormal ueber P10/P90; Median = geometrisches Mittel). Begruendung im Bericht.
+VERTEILUNGEN = {
+    # Ø gleichzeitige Spieler in token-faehigen BR-Modi (inkl. Lobby/Queue). Verankert an Agent 5:
+    # Season-Tagespeak gesamt Median 5,0 Mio. (Werktag 2,9 / Samstag 7,8), Ø/Peak 0,5-0,65, BR-Anteil 54-70 %.
+    "N_normal": (0.9e6, 2.2e6),
+    "N_th_nachmittag": (3.2e6, 6.5e6),   # Sa-Peaks 6,4-9,6 Mio. gesamt (TRACKER), BR 4,47 Mio. (7.11.) bis ~7 Mio. (14.11., LEAK)
+    "N_th_abend": (1.9e6, 4.4e6),        # 03-05 MEZ, nur Amerika/Asien zur Prime Time
+    "N_dez4": (2.8e6, 5.2e6),            # 4.12.: Peak 6,1 Mio. gesamt, ~4,6 Mio. in Matches (TRACKER)
+    "N_finale": (9.5e6, 14.0e6),         # 5.12.: 15,6-18 Mio. online, 12,3-13,3 Mio. in Matches, >10 Mio. BR (Agent 5)
+    # Kisten pro Spieler pro 10 Min. (Populationsdurchschnitt, bezogen auf Gesamtzeit inkl. Lobby)
+    "c_normal": (2.3, 7.0),
+    "c_th": (3.5, 10.3),
+    "c_finale": (4.8, 14.0),
+    # verschiedene BR-Accounts 1.11.-4.12.
+    "U_vor_finale": (40e6, 90e6),
+}
+
+
+def median_aus(name):
+    lo, hi = VERTEILUNGEN[name]
+    return math.sqrt(lo * hi)
+
+
 PARAMS_BASIS = {
     # Drop-Chance pro Kiste, normales Match. OFFIZIELL (Fortnite Status / Epic-Hilfeartikel)
     "p_basis": 1 / 137_500,
     # Ø gleichzeitige Spieler in token-faehigen BR-Modi (Build+Zero Build, ranked/unranked).
     # SCHAETZUNG - wird durch Agent-5-Werte ersetzt.
-    "N_normal": 1.3e6,          # Tagesdurchschnitt Nov. (Fortnite gesamt ~2,5 Mio Ø x ~50 % BR-Anteil)
-    "N_th_nachmittag": 4.0e6,   # Sa 20-22 MEZ / 14-16 ET (Prime Time EU+US)
-    "N_th_abend": 2.8e6,        # Sa 03-05 MEZ / 21-23 ET
-    "N_dez4": 4.0e6,            # Sa 00-03 MEZ / Fr 18-21 ET
-    "N_finale": 11.0e6,         # 10 Mio online beim Start (LEAK/HYPEX) -> >16 Mio (PRESSE) -> ~19,4 Mio Peak (TRACKER); x BR-Anteil
+    "N_normal": median_aus("N_normal"),
+    "N_th_nachmittag": median_aus("N_th_nachmittag"),
+    "N_th_abend": median_aus("N_th_abend"),
+    "N_dez4": median_aus("N_dez4"),
+    "N_finale": median_aus("N_finale"),
     # Kisten pro Spieler pro 10 Min. (Populationsdurchschnitt inkl. Lobby/Queue). SCHAETZUNG,
     # verankert an TRACKER-Daten (21-34 Kisten/Match bei selbst-selektierten Farmern) und Typical Gamer.
-    "c_normal": 4.0,
-    "c_th": 6.0,
-    "c_finale": 9.0,
-    # Serverfaktor (Anteil effektiver Spielzeit). Finale: Login-/Matchmaking-Stoerung kurz nach Start (PRESSE).
+    "c_normal": median_aus("c_normal"),
+    "c_th": median_aus("c_th"),
+    "c_finale": median_aus("c_finale"),
+    # Serverfaktor (Anteil effektiver Spielzeit). Finale: Login-/Matchmaking-Ausfall 17:27-17:38 MEZ = 11 von 120 Min.
     "s_normal": 0.98,
     "s_th": 0.97,
-    "s_finale": 0.85,
+    "s_finale": 0.90,
     # Spieler-Anteile je Modus (Solo, Duo, Trio, Squad) - SCHAETZUNG (keine Playlist-Daten verfuegbar)
     "anteil_normal": [0.20, 0.25, 0.15, 0.40],
     "anteil_boost": [0.12, 0.22, 0.16, 0.50],   # Guides empfahlen Squads -> Verschiebung
@@ -113,12 +140,10 @@ PARAMS_BASIS = {
     "k_modus": [1.0, 1.95, 2.8, 3.5],
     # Anteil der Teammitglieder, die beim Fund noch im Match sind (Token geht an Team im selben Match) - SCHAETZUNG
     "f_bleib": 0.85,
-    # Multiplikator Sa 14.11. Abend (unsicher 1,5x/2x)
-    "mult_nov14_abend": 1.5,
     # Saettigung
-    "U_vor_finale": 60e6,       # verschiedene BR-Accounts 1.11.-4.12. - SCHAETZUNG (PRESSE nennt ~100-110 Mio. Spieler)
+    "U_vor_finale": median_aus("U_vor_finale"),  # verschiedene BR-Accounts 1.11.-4.12. - SCHAETZUNG
     "kappa_vor_finale": 0.4,    # starke Ungleichverteilung (Vielspieler/Farmer)
-    "S_finale_min": 90.0,       # Ø Spielzeit eines Accounts im 2-h-Fenster
+    "S_finale_min": 120.0,      # Ø Sessiondauer; verschiedene Spieler U = N*(1+T/S) (Agent 5, Little's Law)
     "kappa_finale": 1.0,
     "ueberlapp_anreicherung": 2.5,  # Token-Halter spielen ueberproportional im Finale mit
 }
@@ -151,9 +176,8 @@ def modell(params: dict) -> dict:
                        mult=1.0, N=P["N_normal"], c=P["c_normal"], s=P["s_normal"], m=m_norm,
                        kisten=kisten, funde=funde, empfaenger=funde * m_norm))
     # Boost-Fenster
-    for i, (start, dauer, mult, typ, label, kommentar) in enumerate(BOOST_FENSTER):
-        if i == NOV14_ABEND_INDEX:
-            mult = P["mult_nov14_abend"]
+    for i, (start, dauer, mult, typ, label, kommentar, p2x) in enumerate(BOOST_FENSTER):
+        mult = basis_mult(mult, p2x)
         if typ == "finale":
             N, c, s = P["N_finale"], P["c_finale"], P["s_finale"]
         else:
@@ -169,7 +193,7 @@ def modell(params: dict) -> dict:
     fin = [ph for ph in phasen if ph["typ"] == "finale"][0]
     E_vor = sum(ph["empfaenger"] for ph in vor)
     H_vor = saettigung(E_vor, P["U_vor_finale"], P["kappa_vor_finale"])
-    U_fin = P["N_finale"] * 120 / P["S_finale_min"]
+    U_fin = P["N_finale"] * (1 + 120 / P["S_finale_min"])
     H_fin = saettigung(fin["empfaenger"], U_fin, P["kappa_finale"])
     ueberlapp = min(1.0, P["ueberlapp_anreicherung"] * H_vor / P["U_vor_finale"])
     gesamt = H_vor + H_fin * (1 - ueberlapp)
@@ -221,7 +245,8 @@ def sensitivitaet_nutzerannahmen(params: dict):
     P["k_modus"] = [1, 2, 3, 4]
     P["f_bleib"] = 1.0
     P["s_finale"] = 1.0
-    P["S_finale_min"] = 120.0
+    P["S_finale_min"] = 1e9      # gleiche Leute die vollen 2 h (U = N), wie in der Nutzerrechnung
+    P["kappa_finale"] = 1e6      # alle gleich intensiv
     tab = []
     for c in C_GRID:
         zeile = []
@@ -245,20 +270,6 @@ def lognorm(rng, p10, p90, z):
     return np.exp(mu + sigma * z)
 
 
-VERTEILUNGEN = {
-    # name: (P10, P90) fuer Lognormal; Median = geometrisches Mittel
-    "N_normal": (0.8e6, 2.1e6),
-    "N_th_nachmittag": (2.6e6, 6.2e6),
-    "N_th_abend": (1.8e6, 4.4e6),
-    "N_dez4": (2.6e6, 6.2e6),
-    "N_finale": (8.8e6, 13.75e6),
-    "c_normal": (2.3, 7.0),
-    "c_th": (3.5, 10.3),
-    "c_finale": (5.2, 15.6),
-    "U_vor_finale": (40e6, 90e6),
-}
-
-
 def montecarlo(n=200_000, seed=20261205):
     rng = np.random.default_rng(seed)
     p = PARAMS_BASIS["p_basis"]
@@ -277,7 +288,7 @@ def montecarlo(n=200_000, seed=20261205):
 
     s_normal = rng.uniform(0.95, 1.0, n)
     s_th = rng.uniform(0.90, 1.0, n)
-    s_fin = rng.triangular(0.60, 0.85, 0.97, n)
+    s_fin = rng.triangular(0.80, 0.90, 0.97, n)
 
     a_norm = rng.dirichlet(np.array(PARAMS_BASIS["anteil_normal"]) * 40, n)
     a_boost = rng.dirichlet(np.array(PARAMS_BASIS["anteil_boost"]) * 40, n)
@@ -290,14 +301,13 @@ def montecarlo(n=200_000, seed=20261205):
         return a[:, 0] + a[:, 1] * (1 + (k2 - 1) * f) + a[:, 2] * (1 + (k3 - 1) * f) + a[:, 3] * (1 + (k4 - 1) * f)
 
     m_norm, m_boost = m(a_norm), m(a_boost)
-    mult14 = np.where(rng.random(n) < 0.5, 1.5, 2.0)
 
     E_normal = N["N_normal"] * C["c_normal"] / 10 * min_normal * s_normal * p * m_norm
     E_sat = np.zeros(n)
     E_dez4 = np.zeros(n)
     E_fin = np.zeros(n)
-    for i, (start, dauer, mult, typ, _, _) in enumerate(BOOST_FENSTER):
-        mu = mult14 if i == NOV14_ABEND_INDEX else mult
+    for i, (start, dauer, mult, typ, _, _, p2x) in enumerate(BOOST_FENSTER):
+        mu = mult if p2x is None else np.where(rng.random(n) < p2x, 2.0, 1.5)
         if typ == "finale":
             E_fin = N["N_finale"] * C["c_finale"] / 10 * dauer * s_fin * p * mu * m_boost
         elif typ == "dez4":
@@ -309,8 +319,8 @@ def montecarlo(n=200_000, seed=20261205):
     kap_vor = rng.uniform(0.2, 0.8, n)
     E_vor = E_normal + E_sat + E_dez4
     H_vor = saettigung(E_vor, U_vor, kap_vor)
-    S_fin = rng.uniform(50, 120, n)
-    U_fin = N["N_finale"] * 120 / S_fin
+    S_fin = rng.uniform(60, 180, n)
+    U_fin = N["N_finale"] * (1 + 120 / S_fin)
     H_fin = saettigung(E_fin, U_fin, rng.uniform(0.5, 2.0, n))
     ueb = np.minimum(1.0, rng.uniform(1.0, 5.0, n) * H_vor / U_vor)
     H_ges = H_vor + H_fin * (1 - ueb)
@@ -319,6 +329,14 @@ def montecarlo(n=200_000, seed=20261205):
         return {"p10": float(np.percentile(x, 10)), "p50": float(np.percentile(x, 50)),
                 "p90": float(np.percentile(x, 90)), "mittel": float(np.mean(x))}
 
+    # Treiberanalyse: Spearman-Rangkorrelation Eingang -> Ergebnis
+    from scipy.stats import spearmanr
+    eingaenge = {"N_normal": N["N_normal"], "c_normal": C["c_normal"], "N_finale": N["N_finale"],
+                 "c_finale": C["c_finale"], "s_finale": s_fin, "m_squad_boost": m_boost,
+                 "f_bleib": f, "U_vor_finale": U_vor}
+    treiber = {"gesamt": {k: round(float(spearmanr(v, H_ges)[0]), 3) for k, v in eingaenge.items()},
+               "finale": {k: round(float(spearmanr(v, H_fin)[0]), 3) for k, v in eingaenge.items()}}
+
     # Anteil Finale an Gesamt
     return {
         "laeufe": n, "seed": seed,
@@ -326,6 +344,7 @@ def montecarlo(n=200_000, seed=20261205):
         "halter_vor_finale": q(H_vor), "halter_finale": q(H_fin), "halter_gesamt": q(H_ges),
         "anteil_finale_an_gesamt": q(H_fin * (1 - ueb) / H_ges),
         "m_squad_boost": q(m_boost),
+        "treiber_spearman": treiber,
     }
 
 
@@ -348,10 +367,10 @@ def nutzer_rechnung(params):
     # Schrittweise Korrektur (jeweils mit Saettigung, ausgehend von Nutzerannahmen)
     P = copy.deepcopy(params)
     P.update(anteil_boost=[0, 0, 0, 1.0], k_modus=[1, 2, 3, 4], f_bleib=1.0, s_finale=1.0,
-             S_finale_min=120.0, c_finale=35.0, N_finale=10e6, kappa_finale=1e6)
+             S_finale_min=1e9, c_finale=35.0, N_finale=10e6, kappa_finale=1e6)
     schritte = [("Nutzerannahmen (35/10 Min., volle 4er-Squads, 10 Mio. x 2 h, kein Ausfall)", modell(P)["halter_finale"])]
     P["c_finale"] = params["c_finale"]
-    schritte.append((f"+ Kisten realistisch: {params['c_finale']}/10 Min. statt 35", modell(P)["halter_finale"]))
+    schritte.append((f"+ Kisten realistisch: {params['c_finale']:.1f}/10 Min. statt 35", modell(P)["halter_finale"]))
     P["anteil_boost"], P["k_modus"] = params["anteil_boost"], params["k_modus"]
     schritte.append(("+ Modusmix Solo/Duo/Trio/Squad, Squads nicht immer voll", modell(P)["halter_finale"]))
     P["f_bleib"] = params["f_bleib"]
@@ -359,7 +378,7 @@ def nutzer_rechnung(params):
     P["s_finale"] = params["s_finale"]
     schritte.append((f"+ Serverstoerung (Faktor {params['s_finale']})", modell(P)["halter_finale"]))
     P["N_finale"] = params["N_finale"]
-    schritte.append((f"+ Ø {params['N_finale']/1e6:.0f} Mio. in BR statt 10 Mio.", modell(P)["halter_finale"]))
+    schritte.append((f"+ Ø {params['N_finale']/1e6:.1f} Mio. in BR statt 10 Mio.", modell(P)["halter_finale"]))
     P["S_finale_min"], P["kappa_finale"] = params["S_finale_min"], params["kappa_finale"]
     schritte.append(("+ Rotation/Heterogenitaet (Saettigung)", modell(P)["halter_finale"]))
     out["korrekturschritte"] = [(t, round(v)) for t, v in schritte]
@@ -392,9 +411,10 @@ def checks(params):
     m_norm = m_squad(params["anteil_normal"], params["k_modus"], params["f_bleib"])
     m_boost = m_squad(params["anteil_boost"], params["k_modus"], params["f_bleib"])
     e = params["N_normal"] * params["c_normal"] / 10 * nm * params["s_normal"] * params["p_basis"] * m_norm
-    for (s, d, mult, typ, _, _) in BOOST_FENSTER:
+    for (s, d, mult, typ, _, _, p2x) in BOOST_FENSTER:
         if s < stichtag and typ in ("th_nachmittag", "th_abend"):
-            e += params["N_" + typ] * params["c_th"] / 10 * d * params["s_th"] * params["p_basis"] * mult * m_boost
+            e += (params["N_" + typ] * params["c_th"] / 10 * d * params["s_th"] * params["p_basis"]
+                  * basis_mult(mult, p2x) * m_boost)
     res["modell_bis_26_11"] = e
     res["modell_pro_normalem_tag"] = params["N_normal"] * params["c_normal"] / 10 * 1440 * params["s_normal"] * params["p_basis"] * m_norm
     # Welche Kistenrate impliziert Beebom (1.000/Tag) bei unseren N und m?
@@ -410,7 +430,7 @@ def checks(params):
                                      halter_gesamt=r["halter_gesamt"])
     # Angebotsgrenze: Kisten, die pro Match bei 100 Spielern noetig waeren
     res["kisten_pro_match_noetig_bei_35_pro_10min_und_14min_zyklus"] = 35 / 10 * 14 * 100
-    res["kisten_pro_match_noetig_bei_9_pro_10min_und_14min_zyklus"] = 9 / 10 * 14 * 100
+    res["kisten_pro_match_noetig_bei_basis_c_und_14min_zyklus"] = params["c_finale"] / 10 * 14 * 100
     return res
 
 
@@ -449,7 +469,7 @@ def main():
     tab(sens_ges, "SENSITIVITAET GESAMT (Finale + Basis vor Finale, mit Ueberlapp)")
     tab(sens_nutzer, "SENSITIVITAET FINALE mit Nutzerannahmen (volle 4er, kein Ausfall)")
 
-    print("\nMONTE CARLO:", json.dumps({k: v for k, v in mc.items()}, indent=1, default=float)[:2500])
+    print("\nMONTE CARLO:", json.dumps({k: v for k, v in mc.items()}, indent=1, default=float))
     print("\nNUTZER-RECHNUNG:", json.dumps(nut, indent=1, ensure_ascii=False))
     print("\nCHECKS:", json.dumps(ch, indent=1, default=float))
 

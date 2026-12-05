@@ -1,0 +1,805 @@
+{
+  "fakten": [
+    {
+      "id": "A6-01",
+      "thema": "Drop-Rate",
+      "aussage": "Pirate Shop Access: 1 zu 137.500 pro geoeffneter Kiste im normalen Match; Raten seit Season-Start konstant, ausser in Treasure Hours.",
+      "wert": "1:137.500 (0,000727 %)",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Fortnite Status auf X: Drop-Raten-Erklaerung",
+          "url": "https://x.com/FortniteStatus/status/2119202610322227327"
+        },
+        {
+          "titel": "Epic Hilfe: Drop rates of treasure in chests (Pirate Treasure event)",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627"
+        },
+        {
+          "titel": "TheGamer",
+          "url": "https://www.thegamer.com/fortnite-officially-reveals-pirate-shop-access-drop-rates/"
+        },
+        {
+          "titel": "VGC",
+          "url": "https://www.videogameschronicle.com/news/fortnite-officially-confirms-pirate-shop-access-drop-rate-as-players-hunt-for-item-which-makes-entire-shop-free/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Epic-Seiten selbst nicht abrufbar (WebFetch blockiert), Inhalt ueber Suchergebnis-Zitate und Agent 1 (D01) bestaetigt."
+    },
+    {
+      "id": "A6-02",
+      "thema": "Drop-Rate",
+      "aussage": "Standard-Boost in Treasure Hours fuer Pirate Shop Access 1,5x; Epic: Multiplikatoren koennen in kuenftigen Treasure Hours hoeher sein.",
+      "wert": "1,5x = 1:91.667",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Fortnite Status auf X: Drop-Raten-Erklaerung",
+          "url": "https://x.com/FortniteStatus/status/2119202610322227327"
+        },
+        {
+          "titel": "Epic Hilfe: Drop rates of treasure in chests (Pirate Treasure event)",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "A6-03",
+      "thema": "Drop-Rate",
+      "aussage": "Community-Quote 1:700.000 ist unbelegt und durch Epics Angabe ueberholt (5,1x seltener).",
+      "wert": "1:700.000",
+      "label": "SCHÄTZUNG (Community)",
+      "quellen": [
+        {
+          "titel": "Two Minute Drill Wiki",
+          "url": "https://two-minute-drill.com/wiki/fortnite/token-chance"
+        },
+        {
+          "titel": "GameBoost",
+          "url": "https://gameboost.com/blog/fortnite-pirate-token"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Als Alternativszenario gerechnet: Gesamt ~138.000 statt ~693.000 Halter."
+    },
+    {
+      "id": "A6-04",
+      "thema": "Treasure Hours",
+      "aussage": "Samstags-Treasure-Hours am 7., 14., 21., 28.11. je 2 Sessions a 2 h: 14-16 Uhr ET (20-22 MEZ) und 21-23 Uhr ET (03-05 MEZ Sonntag).",
+      "wert": "8 Sessions x 120 min",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Vice: Treasure Hours Schedule",
+          "url": "https://www.vice.com/en/article/fortnite-treasure-hours-schedule/"
+        },
+        {
+          "titel": "Game Rant",
+          "url": "https://gamerant.com/fortnite-all-treasure-hours-start-times-dates-2x-pirate-shop-token-chance/"
+        },
+        {
+          "titel": "Sprite Checklist",
+          "url": "https://spritechecklist.org/treasure-hours/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "A6-05",
+      "thema": "Treasure Hours",
+      "aussage": "Abend-Sessions teils mit 2x berichtet (7.11. Abend, 21.11. Abend lt. Vice), 14.11. unklar ('Cursed'), 28.11. beide 1,5x (Golden Week).",
+      "wert": "1,5x bis 2x",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Vice: Nov 21 double",
+          "url": "https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-treasure-hours-november-21/"
+        },
+        {
+          "titel": "Pocket Tactics",
+          "url": "https://www.pockettactics.com/fortnite/treasure-tracker"
+        },
+        {
+          "titel": "CDKeyPrices Nov 28",
+          "url": "https://cdkeyprices.com/news/fortnite-treasure-hours-live-nov-28-as-golden-week-begins"
+        },
+        {
+          "titel": "Epic Community Nov 28 (via Agent 1)",
+          "url": "https://communities.epicgames.com/thread/treasure-hours-gold-november-28/fS9y"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Im MC als Bernoulli: P(2x)=0,5 (7.11., 14.11.), 0,7 (21.11.). Einfluss auf Gesamtergebnis < 1 %."
+    },
+    {
+      "id": "A6-06",
+      "thema": "Treasure Hours",
+      "aussage": "Ueberraschungs-Boost Fr 4.12., 18-21 Uhr ET (Sa 5.12. 00:00-03:00 MEZ), 3 h, Pirate Shop Access 3x.",
+      "wert": "3x = 1:45.833, 180 min",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Vice: Dec 4 3x",
+          "url": "https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/"
+        },
+        {
+          "titel": "HYPEX auf X",
+          "url": "https://x.com/HYPEX/status/2128915981011685686"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "A6-07",
+      "thema": "Treasure Hours",
+      "aussage": "Finale Treasure Hours Sa 5.12., 11:20-13:20 Uhr ET = 17:20-19:20 MEZ, 2 h, einmalig, Pirate Shop Access 10x.",
+      "wert": "10x = 1:13.750 (0,00727 %)",
+      "label": "PRESSE (zitiert Epic)",
+      "quellen": [
+        {
+          "titel": "Vice: final 10x",
+          "url": "https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-final-treasure-hours/"
+        },
+        {
+          "titel": "Vice: only 2 hours",
+          "url": "https://www.vice.com/en/article/fortnite-final-treasure-hours-two-hours-pirate-token/"
+        },
+        {
+          "titel": "esports.gg",
+          "url": "https://esports.gg/news/fortnite/fortnite-special-treasure-hour-odds/"
+        },
+        {
+          "titel": "HYPEX",
+          "url": "https://x.com/HYPEX/status/2127949226533679352"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Die Nutzerquote 1:13.750 ist exakt 1:137.500 x 10."
+    },
+    {
+      "id": "A6-08",
+      "thema": "Spielerzahlen",
+      "aussage": "Beim Start des 10x-Boosts ca. 10 Mio. Spieler online (HYPEX).",
+      "wert": "~10 Mio.",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "HYPEX auf X",
+          "url": "https://x.com/HYPEX/status/2129248655324443097"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "A6-09",
+      "thema": "Spielerzahlen",
+      "aussage": "Waehrend der finalen Treasure Hours 15,6-18 Mio. online, 12,3-13,3 Mio. in Matches, >10 Mio. in BR; Allzeit-Peak 19.436.387 ca. 20:20 MEZ (waehrend Out of Time).",
+      "wert": "BR Ø ~10-12 Mio.",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "Fortnite.GG",
+          "url": "https://fortnite.gg/player-count"
+        },
+        {
+          "titel": "Beebom Rekord",
+          "url": "https://beebom.com/fortnite-breaks-all-time-player-count-during-treasure-hours/"
+        },
+        {
+          "titel": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/fortnite-breaks-time-player-record-183334939.html"
+        },
+        {
+          "titel": "Agent 5 Bericht",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/recherche/agent5_spieler.md"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Modell: N_finale Median 11,5 Mio. (P10 9,5 / P90 14 Mio.)."
+    },
+    {
+      "id": "A6-10",
+      "thema": "Server",
+      "aussage": "Login-/Matchmaking-Ausfall 17:27-17:38 MEZ (11 min) waehrend der finalen Treasure Hours.",
+      "wert": "11 von 120 min (9 %)",
+      "label": "PRESSE (Epic-Statusseite zitiert)",
+      "quellen": [
+        {
+          "titel": "SSBCrack",
+          "url": "https://news.ssbcrack.com/fortnite-restores-login-and-matchmaking-after-11-minute-outage-during-final-treasure-hours/"
+        },
+        {
+          "titel": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/why-did-fortnite-go-down-today-treasure-hours-out-of-time-servers"
+        },
+        {
+          "titel": "Beebom Ausfall",
+          "url": "https://beebom.com/fortnite-servers-face-massive-outage-ahead-of-chapter-ending-live-event/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Serverfaktor Finale: Basis 0,90, MC Dreieck 0,80/0,90/0,97."
+    },
+    {
+      "id": "A6-11",
+      "thema": "Squad",
+      "aussage": "Findet ein Teammitglied (Duo/Trio/Squad) den Token, erhalten ihn alle Teammitglieder im selben Match; nicht frueh verlassen.",
+      "wert": "ganzes Team",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "games.gg",
+          "url": "https://games.gg/fortnite/guides/fortnite-best-ways-to-find-pirate-shop-access-token/"
+        },
+        {
+          "titel": "GamingBible",
+          "url": "https://www.gamingbible.com/news/how-to-get-fortnite-pirate-shop-token-068575-20261102"
+        },
+        {
+          "titel": "The Click",
+          "url": "https://www.theclick.gg/fortnite-pirate-shop-access/"
+        },
+        {
+          "titel": "Game Rant",
+          "url": "https://gamerant.com/fortnite-pirate-token-how-to-get-before-infinite-starts-treasure-hunters-season-ends/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Modell: m_squad = Summe Anteil_Modus x (1+(k-1) x f_bleib); Basis 2,49 (Boost-Phasen), 2,28 (normal)."
+    },
+    {
+      "id": "A6-12",
+      "thema": "Modi",
+      "aussage": "Zaehlende Modi: Standard-BR inkl. Zero Build und Ranked (lt. GameSpot-Zitat); Reload/Blitz/OG unbestaetigt; Creative/Bots nein.",
+      "wert": "BR + ZB",
+      "label": "PRESSE (Community-Seiten)",
+      "quellen": [
+        {
+          "titel": "piratetoken.net",
+          "url": "https://piratetoken.net/pirate-token-modes"
+        },
+        {
+          "titel": "pirateshoptoken.org",
+          "url": "https://pirateshoptoken.org/how-to-get-pirate-token/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "A6-13",
+      "thema": "Streamer",
+      "aussage": "Typical Gamer fand den Token (durch Teammitglied LEGIQN, Squad-Teilung) am 2./3.12.2026 nach 197.180 Kisten (On-Screen-Zaehler; Beebom: 196.880).",
+      "wert": "197.180 Kisten",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "esports.gg",
+          "url": "https://esports.gg/news/fortnite/typical-gamer-pirate-token/"
+        },
+        {
+          "titel": "Beebom",
+          "url": "https://beebom.com/typical-gamer-gets-fortnite-pirate-token-after-200k-chests/"
+        },
+        {
+          "titel": "Primetimer",
+          "url": "https://www.primetimer.com/features/did-typical-gamer-get-fortnite-s-ultra-rare-pirate-shop-token-the-odds-behind-the-8-700-in-game-prize-explained"
+        },
+        {
+          "titel": "X/Stack",
+          "url": "https://x.com/userisstack/status/2128242898076668094"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "A6-14",
+      "thema": "Streamer",
+      "aussage": "Typical Gamer hatte am 13.11. bereits >97.000 Kisten geoeffnet (andere: >95.000); angeblich ~12 h Spielzeit pro Tag.",
+      "wert": "97.000 (13.11.)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Vice",
+          "url": "https://www.vice.com/en/article/fortnite-pirate-token-drop-rates/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "12 h/Tag nur aus Suchzusammenfassung, nicht verifiziert."
+    },
+    {
+      "id": "A6-15",
+      "thema": "Streamer (Rechnung)",
+      "aussage": "Typical Gamer: 1.-13.11. ~7.800 Kisten/Tag, 13.11.-2.12. ~5.300/Tag. Bei 12 h/Tag 440-650 Kisten/h = 73-108 pro 10 min (Zaehler). Als Einzelspieler unrealistisch -> Zaehler vermutlich Squad-Summe -> 18-27 Kisten/10 min pro Spieler (bei 8 h/Tag 27-40).",
+      "wert": "18-40 Kisten/10 min/Spieler (Elite)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "agent6_modell.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent6_modell.py"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "P(kein Token in 197.180 Kisten)=24% -> Pech, aber plausibel. Waere der Zaehler nur seine eigenen Kisten (Squad ~4x so viele), waere P=0.3% -> spricht fuer Team-Zaehler."
+    },
+    {
+      "id": "A6-16",
+      "thema": "Kisten pro Match",
+      "aussage": "FCHQ-Chest-Tracker: Ø 21,2 Kisten pro Match; Token 6x unter FCHQ-Nutzern gefunden.",
+      "wert": "21,2 / Match",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "FCHQ Chest Tracker",
+          "url": "https://fchq.io/chest-tracker"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Selbstselektierte Farmer, nicht repraesentativ."
+    },
+    {
+      "id": "A6-17",
+      "thema": "Kisten pro Match",
+      "aussage": "Chest-Tracker-Community: Ø 25 Kisten/Match (3.330 Replays, 192 Spieler); spaeter Headline 33,5; andere Auswertung 31,9 (549 Spieler, 13.532 Matches).",
+      "wert": "25-34 / Match",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "themathbehindeverything (zitiert Chest Tracker)",
+          "url": "https://themathbehindeverything.com/fortnite-pirate-token/"
+        },
+        {
+          "titel": "Chest Tracker Community",
+          "url": "https://chesttracker.xyz/community"
+        },
+        {
+          "titel": "chesttally",
+          "url": "https://chesttally.com/how-many-chests-in-fortnite/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Zuordnung der 31,9 zur Quelle unsicher; Seiten nicht direkt abrufbar."
+    },
+    {
+      "id": "A6-18",
+      "thema": "Kisten pro Match",
+      "aussage": "Guides: 10-15 Kisten/Match (Community-Schaetzung), 20-40 beim Farmen, 'ueber 100 pro Match' mit besten Methoden; Rechner nehmen teils '4er-Squad x 35 Kisten pro Match' an.",
+      "wert": "10-100+ / Match",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Insider Gaming",
+          "url": "https://insider-gaming.com/easy-methods-pirate-shop-token-fortnite/"
+        },
+        {
+          "titel": "games.gg",
+          "url": "https://games.gg/fortnite/guides/fortnite-treasure-hunters-pirate-shop-token-drop-rates-explained/"
+        },
+        {
+          "titel": "Sprite Checklist",
+          "url": "https://spritechecklist.org/pirate-shop-token/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Die '35' der Nutzerrechnung stammt evtl. aus '35 Kisten pro MATCH' solcher Rechner, nicht pro 10 min."
+    },
+    {
+      "id": "A6-19",
+      "thema": "Karte",
+      "aussage": "Crossbones Isle: benannte Orte mit 8-47 Treasure-Hunt-Kisten; Lobbys 80 statt 100 Spieler.",
+      "wert": "8-47 Kisten/Ort; 80 Spieler",
+      "label": "PRESSE (Community)",
+      "quellen": [
+        {
+          "titel": "chestcounterfortnite.com",
+          "url": "https://chestcounterfortnite.com/"
+        },
+        {
+          "titel": "esports.gg Karte (via Agent 5)",
+          "url": "https://esports.gg/news/fortnite/fortnite-treasure-hunters-map/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Gesamtzahl Kisten pro Match: keine belastbare Quelle gefunden."
+    },
+    {
+      "id": "A6-20",
+      "thema": "Veroeffentlichte Schaetzung",
+      "aussage": "Beebom: ca. 13.000-28.500 Token-Besitzer (Stand 26.11.), ~500-1.500 neue pro Tag; Basis Spielerzahl, Kisten, Squad-Teilung.",
+      "wert": "13.000-28.500",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Beebom",
+          "url": "https://beebom.com/fortnite-pirate-shop-token-drop-rate/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Mit Epic-Quote implizierte Beebom-Rate nur ~0.3 Kisten/10 min pro BR-Spieler (unplausibel); mit 1:700.000 ~1.5. Beebom nutzte vermutlich 1:700.000."
+    },
+    {
+      "id": "A6-21",
+      "thema": "Veroeffentlichte Schaetzung",
+      "aussage": "Epic hat keine Zahl der Token-Finder veroeffentlicht; nach dem Finale keine Presse-Schaetzung gefunden.",
+      "wert": "keine",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "GameBoost",
+          "url": "https://gameboost.com/blog/fortnite-pirate-token"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Suchbudget erschoepft; spaetere Artikel nicht pruefbar."
+    },
+    {
+      "id": "A6-22",
+      "thema": "Season",
+      "aussage": "Mini-Season Treasure Hunters 1.11.-5.12.2026; BR-Playlists schliessen 5.12. 19:20 MEZ (Out-of-Time-Pre-Show).",
+      "wert": "1.11.-5.12.",
+      "label": "OFFIZIELL/PRESSE",
+      "quellen": [
+        {
+          "titel": "VGC",
+          "url": "https://www.videogameschronicle.com/news/fortnite-pirate-shop-access-token-guide/"
+        },
+        {
+          "titel": "Fortnite News (via Agent 1)",
+          "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Season-Start-Uhrzeit im Modell 1.11. 09:00 ET angenommen (SCHÄTZUNG)."
+    },
+    {
+      "id": "A6-23",
+      "thema": "Ergebnis",
+      "aussage": "Modell-Basislauf: Token-Halter gesamt.",
+      "wert": "692.902",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "agent6_ergebnisse.json",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent6_ergebnisse.json"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "davon normal ~440.000, Samstags-TH ~60.000, 4.12. ~22.000 (alle linear), Finale ~183.000."
+    },
+    {
+      "id": "A6-24",
+      "thema": "Ergebnis",
+      "aussage": "Monte Carlo (200.000 Laeufe) Halter gesamt P10/P50/P90.",
+      "wert": "376k / 673k / 1215k",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "agent6_ergebnisse.json",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent6_ergebnisse.json"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "A6-25",
+      "thema": "Ergebnis",
+      "aussage": "Monte Carlo: Halter allein aus den finalen 10x-Stunden P10/P50/P90.",
+      "wert": "97k / 173k / 308k",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "agent6_ergebnisse.json",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent6_ergebnisse.json"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Anteil Finale am Gesamt P50 ~25 %."
+    },
+    {
+      "id": "A6-26",
+      "thema": "Nutzer-Rechnung",
+      "aussage": "Nutzer: 35 Kisten/10 min x 120 min = 420/Spieler, x4 = 1.680/Squad, p=1/13.750 -> 11,5 % (exakt, nicht 12,2 %) -> jeder 8,7. Squad -> 1,15 Mio. bei 10 Mio. Spielern. Arithmetik korrekt (linear leicht ueberschaetzt), Annahmen zu hoch.",
+      "wert": "1,15 Mio. -> korrigiert ~0,18 Mio. (P10-P90 0,10-0,31 Mio.)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "agent6_modell.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent6_modell.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Groesster Hebel: 35 -> ~8 Kisten/10 min (Faktor ~4); Modusmix statt nur 4er-Squads (Faktor ~1,45)."
+    }
+  ],
+  "parameter": {
+    "formel": "Halter = Saettigung( Summe_i N_i * c_i/10 * T_i * s_i * p_basis * mult_i * m_squad ) ; m_squad = Summe_mod anteil_mod*(1+(k_mod-1)*f_bleib)",
+    "basis": {
+      "p_basis": 7.272727272727272e-06,
+      "N_normal": 1407124.7279470288,
+      "N_th_nachmittag": 4560701.700396552,
+      "N_th_abend": 2891366.4589601923,
+      "N_dez4": 3815756.8056677827,
+      "N_finale": 11532562.594670797,
+      "c_normal": 4.0124805295477755,
+      "c_th": 6.00416522091123,
+      "c_finale": 8.19756061276768,
+      "s_normal": 0.98,
+      "s_th": 0.97,
+      "s_finale": 0.9,
+      "anteil_normal": [
+        0.2,
+        0.25,
+        0.15,
+        0.4
+      ],
+      "anteil_boost": [
+        0.12,
+        0.22,
+        0.16,
+        0.5
+      ],
+      "k_modus": [
+        1.0,
+        1.95,
+        2.8,
+        3.5
+      ],
+      "f_bleib": 0.85,
+      "U_vor_finale": 60000000.0,
+      "kappa_vor_finale": 0.4,
+      "S_finale_min": 120.0,
+      "kappa_finale": 1.0,
+      "ueberlapp_anreicherung": 2.5
+    },
+    "mc_verteilungen_p10_p90": {
+      "N_normal": [
+        900000.0,
+        2200000.0
+      ],
+      "N_th_nachmittag": [
+        3200000.0,
+        6500000.0
+      ],
+      "N_th_abend": [
+        1900000.0,
+        4400000.0
+      ],
+      "N_dez4": [
+        2800000.0,
+        5200000.0
+      ],
+      "N_finale": [
+        9500000.0,
+        14000000.0
+      ],
+      "c_normal": [
+        2.3,
+        7.0
+      ],
+      "c_th": [
+        3.5,
+        10.3
+      ],
+      "c_finale": [
+        4.8,
+        14.0
+      ],
+      "U_vor_finale": [
+        40000000.0,
+        90000000.0
+      ]
+    },
+    "labels": {
+      "p_basis": "OFFIZIELL",
+      "multiplikatoren": "OFFIZIELL (1,5x) / PRESSE (2x, 3x, 10x)",
+      "N_*": "SCHÄTZUNG auf TRACKER/LEAK-Basis (Agent 5)",
+      "c_*": "SCHÄTZUNG auf TRACKER-Basis",
+      "s_finale": "SCHÄTZUNG auf PRESSE-Basis (11-min-Ausfall)",
+      "anteil_*, k_modus, f_bleib": "SCHÄTZUNG (keine Playlist-Daten)",
+      "U_vor_finale, kappa, S, ueberlapp": "SCHÄTZUNG"
+    },
+    "zeit_minuten": {
+      "season_minuten": 49220.0,
+      "normal_minuten": 47960.0
+    }
+  },
+  "sensitivitaet": [
+    [
+      "c/10min \\ N_BR",
+      "8 Mio.",
+      "10 Mio.",
+      "12 Mio.",
+      "14 Mio."
+    ],
+    [
+      3,
+      46707,
+      58384,
+      70060,
+      81737
+    ],
+    [
+      5,
+      77694,
+      97117,
+      116540,
+      135964
+    ],
+    [
+      10,
+      154636,
+      193295,
+      231954,
+      270613
+    ],
+    [
+      20,
+      306312,
+      382890,
+      459468,
+      536046
+    ],
+    [
+      35,
+      528458,
+      660572,
+      792687,
+      924801
+    ]
+  ],
+  "sensitivitaet_gesamt": [
+    [
+      "c/10min \\ N_BR",
+      "8 Mio.",
+      "10 Mio.",
+      "12 Mio.",
+      "14 Mio."
+    ],
+    [
+      3,
+      559470,
+      570897,
+      582324,
+      593750
+    ],
+    [
+      5,
+      589794,
+      608801,
+      627809,
+      646816
+    ],
+    [
+      10,
+      665089,
+      702921,
+      740752,
+      778583
+    ],
+    [
+      20,
+      813518,
+      888457,
+      963395,
+      1038334
+    ],
+    [
+      35,
+      1030908,
+      1160195,
+      1289481,
+      1418767
+    ]
+  ],
+  "sensitivitaet_finale_nutzerannahmen": [
+    [
+      "c/10min \\ N_BR",
+      "8 Mio.",
+      "10 Mio.",
+      "12 Mio.",
+      "14 Mio."
+    ],
+    [
+      3,
+      83345,
+      104181,
+      125017,
+      145853
+    ],
+    [
+      5,
+      138425,
+      173031,
+      207637,
+      242243
+    ],
+    [
+      10,
+      274454,
+      343068,
+      411682,
+      480295
+    ],
+    [
+      20,
+      539493,
+      674366,
+      809240,
+      944113
+    ],
+    [
+      35,
+      920100,
+      1150125,
+      1380151,
+      1610176
+    ]
+  ],
+  "montecarlo": {
+    "p10": 375666,
+    "p50": 673169,
+    "p90": 1215131,
+    "bezug": "Token-Halter-Accounts gesamt (1.11.-5.12.2026)",
+    "laeufe": 200000,
+    "finale": {
+      "p10": 96721,
+      "p50": 172659,
+      "p90": 307963,
+      "mittel": 191133
+    },
+    "vor_finale": {
+      "p10": 255564,
+      "p50": 493443,
+      "p90": 959473,
+      "mittel": 564898
+    },
+    "normal_linear": {
+      "p10": 203157,
+      "p50": 417847,
+      "p90": 862895,
+      "mittel": 490466
+    },
+    "samstag_th_linear": {
+      "p10": 29516,
+      "p50": 56289,
+      "p90": 106941,
+      "mittel": 63842
+    },
+    "dez4_linear": {
+      "p10": 10777,
+      "p50": 20247,
+      "p90": 38142,
+      "mittel": 22892
+    },
+    "treiber_spearman": {
+      "gesamt": {
+        "N_normal": 0.519,
+        "c_normal": 0.765,
+        "N_finale": 0.334,
+        "c_finale": 0.629,
+        "s_finale": 0.021,
+        "m_squad_boost": 0.152,
+        "f_bleib": 0.136,
+        "U_vor_finale": 0.01
+      },
+      "finale": {
+        "N_normal": 0.159,
+        "c_normal": 0.535,
+        "N_finale": 0.317,
+        "c_finale": 0.909,
+        "s_finale": 0.083,
+        "m_squad_boost": 0.193,
+        "f_bleib": 0.146,
+        "U_vor_finale": -0.001
+      }
+    }
+  }
+}

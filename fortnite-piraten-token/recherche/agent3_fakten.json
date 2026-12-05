@@ -1,0 +1,1004 @@
+{
+  "fakten": [
+    {
+      "id": "vb-01",
+      "thema": "V-Bucks-Preise DE",
+      "aussage": "Paketpreise Deutschland seit 19.03.2026 (Euro-Beträge gleich, Mengen reduziert)",
+      "wert": "8,99 € = 800 VB | 22,99 € = 2.400 VB | 36,99 € = 4.500 VB | 89,99 € = 12.500 VB",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "PC Games: Fortnite erhöht V-Bucks-Preise",
+          "url": "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/"
+        },
+        {
+          "titel": "guided.news: Weniger V-Bucks fürs gleiche Geld",
+          "url": "https://guided.news/spielangebot/weniger-v-bucks-fuers-gleiche-geld-so-holst-du-nach-der-preiserhoehung-noch-das-meiste-raus/"
+        },
+        {
+          "titel": "Gameswelt: Epic Games erhöht die Preise für V-Bucks",
+          "url": "https://www.gameswelt.de/fortnite/news/epic-games-erhoeht-die-preise-fuer-v-bucks-333173"
+        },
+        {
+          "titel": "Fortnite: V-Bucks-Preiserhöhung (Epic, DE)",
+          "url": "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Epic-Seite selbst nur indirekt (Suchauszug) gesehen; Mengen identisch mit Epic-USD-Tabelle ($8.99=800 usw.). WebFetch auf fortnite.com war im Sandbox-Netz gesperrt."
+    },
+    {
+      "id": "vb-02",
+      "thema": "V-Bucks-Preise DE",
+      "aussage": "Paketmengen vor dem 19.03.2026",
+      "wert": "8,99 € = 1.000 | 22,99 € = 2.800 | 36,99 € = 5.000 | 89,99 € = 13.500 VB",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "PC Games: Fortnite erhöht V-Bucks-Preise",
+          "url": "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/"
+        },
+        {
+          "titel": "guided.news: Weniger V-Bucks fürs gleiche Geld",
+          "url": "https://guided.news/spielangebot/weniger-v-bucks-fuers-gleiche-geld-so-holst-du-nach-der-preiserhoehung-noch-das-meiste-raus/"
+        },
+        {
+          "titel": "Recharge.com: V-Bucks Preis Deutschland (veraltete Mengen)",
+          "url": "https://www.recharge.com/de/de/fortnite/infos/vbucks-preis-deutschland"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Widerspruch: Recharge.com u. a. Händlerseiten nennen weiterhin die alten Mengen zu gleichen Preisen -> veraltet, geringere Glaubwürdigkeit als Epic/Fachpresse."
+    },
+    {
+      "id": "vb-03",
+      "thema": "V-Bucks-Preise DE",
+      "aussage": "Stichtag der Umstellung",
+      "wert": "19.03.2026 (Epic/meiste Quellen); VICE: 18.03.2026",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Fortnite: V-Bucks-Preiserhöhung (Epic, DE)",
+          "url": "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de"
+        },
+        {
+          "titel": "VICE: Fortnite V-Bucks price increase confirmed",
+          "url": "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Abweichung erklärt sich vermutlich durch US-Zeitzone (Abend 18.03. US = 19.03. Europa)."
+    },
+    {
+      "id": "vb-04",
+      "thema": "V-Bucks-Preise DE",
+      "aussage": "'Genauer Betrag' (Restbetrag beim Itemkauf) kostet jetzt 0,99 € je 50 V-Bucks (vorher ~0,50 €)",
+      "wert": "0,99 € / 50 VB = 1,98 Cent/VB",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Fortnite: V-Bucks-Preiserhöhung (Epic, DE)",
+          "url": "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de"
+        },
+        {
+          "titel": "heise: Epic macht Ingame-Währung teurer",
+          "url": "https://heise.de/-11206717"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Epic: '*oder regionale Werte'. Nur beim Kauf eines konkreten Items verfügbar, nicht als freies Paket (nicht live verifiziert, welche Plattformen)."
+    },
+    {
+      "id": "vb-05",
+      "thema": "V-Bucks-Preise DE",
+      "aussage": "Epic Rewards: 20 % zurück bei Käufen über das Epic-Zahlungssystem (PC/Web/Android/iOS), nicht auf Konsole",
+      "wert": "8,99 € -> +1,79 € | 22,99 € -> +4,59 € | 36,99 € -> +7,39 € | 89,99 € -> +17,99 €",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Games Store: V-Bucks Purchases Earn 20% in Epic Rewards",
+          "url": "https://store.epicgames.com/discover/v-bucks"
+        },
+        {
+          "titel": "Epic-Hilfe: 20 % Rewards (Fortnite/Rocket League/Fall Guys über Epic-Zahlungssystem)",
+          "url": "https://www.epicgames.com/help/billing-and-payment-c-41804731/epic-games-store-c-39278613/tum-satin-alimlar-icin-20-oraninda-oduller-epic-games-store-a-geri-gelecek-mi-a13244925"
+        },
+        {
+          "titel": "guided.news: Weniger V-Bucks fürs gleiche Geld",
+          "url": "https://guided.news/spielangebot/weniger-v-bucks-fuers-gleiche-geld-so-holst-du-nach-der-preiserhoehung-noch-das-meiste-raus/"
+        },
+        {
+          "titel": "VICE: Fortnite V-Bucks price increase confirmed",
+          "url": "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Rewards sind Store-Guthaben, kein Bargeld/keine V-Bucks. Beträge 1,79/4,59 € aus guided.news (zitiert Epic-Tabelle), 7,39 aus VICE ($), 17,99 eigene 20-%-Rechnung."
+    },
+    {
+      "id": "vb-06",
+      "thema": "V-Bucks-Preise DE",
+      "aussage": "Euro je V-Buck je Paket; kleinstes Paket 1,56x so teuer je V-Buck wie größtes",
+      "wert": "1,124 / 0,958 / 0,822 / 0,720 Cent; mit 20 % Rewards 0,899 / 0,766 / 0,658 / 0,576 Cent",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "PC Games: Fortnite erhöht V-Bucks-Preise",
+          "url": "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/"
+        },
+        {
+          "titel": "Epic Games Store: V-Bucks Purchases Earn 20% in Epic Rewards",
+          "url": "https://store.epicgames.com/discover/v-bucks"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Reine Division aus vb-01/vb-05 (agent3_wert.py)."
+    },
+    {
+      "id": "vb-07",
+      "thema": "V-Bucks-Preise DE",
+      "aussage": "V-Bucks nicht stückweise kaufbar: reale Kosten = billigste Paketkombination (Rucksack-Rechnung)",
+      "wert": "1.000 VB: 12,95 € (800er + 4x50 'Genauer Betrag') bzw. 17,98 € (2x800er); 1.500 VB: 17,98 €; 2.000 VB: 22,99 €; 2.800 VB: 30,91 €; 10.000 VB: 86,93 €",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "PC Games: Fortnite erhöht V-Bucks-Preise",
+          "url": "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/"
+        },
+        {
+          "titel": "Fortnite: V-Bucks-Preiserhöhung (Epic, DE)",
+          "url": "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Funktion guenstigste_kombination() in agent3_wert.py."
+    },
+    {
+      "id": "vb-08",
+      "thema": "V-Bucks-Preise DE",
+      "aussage": "Konsole (PlayStation/Xbox/Switch) vs. Epic/PC: gleiche Euro-Paketpreise angenommen; Unterschied nur durch 20 % Epic Rewards (nur Epic-Zahlungssystem)",
+      "wert": "Keine abweichenden Konsolenpreise gefunden",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "guided.news: Weniger V-Bucks fürs gleiche Geld",
+          "url": "https://guided.news/spielangebot/weniger-v-bucks-fuers-gleiche-geld-so-holst-du-nach-der-preiserhoehung-noch-das-meiste-raus/"
+        },
+        {
+          "titel": "PlayStation.com DE: Fortnite",
+          "url": "https://www.playstation.com/de-de/games/fortnite/"
+        },
+        {
+          "titel": "Fortnite: PlayStation-V-Bucks im Shared Wallet",
+          "url": "https://www.fortnite.com/news/v-bucks-purchased-on-playstation-join-fortnite-shared-wallet?lang=de"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "PS-Store-Preis konnte nicht live geprüft werden (WebFetch gesperrt, Suchbudget erschöpft). PlayStation-V-Bucks landen seit 2025/26 im Shared Wallet."
+    },
+    {
+      "id": "bp-01",
+      "thema": "Battle Pass",
+      "aussage": "Battle Pass kostet seit 19.03.2026 800 statt 1.000 V-Bucks, gibt 800 VB zurück; Bonus-V-Bucks entfallen; Battle Bundle 2.600 statt 2.800 VB",
+      "wert": "800 VB ≈ 8,99 € (1x 800er-Paket)",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Fortnite: V-Bucks-Preiserhöhung (Epic, DE)",
+          "url": "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de"
+        },
+        {
+          "titel": "GamesRadar: V-Bucks-Preise, Battle Pass & Crew",
+          "url": "https://www.gamesradar.com/games/fortnite/epic-games-needs-fortnite-players-to-help-pay-the-bills-as-the-multi-billion-dollar-company-raises-v-bucks-prices-while-making-battle-passes-and-crew-way-worse-in-value/"
+        },
+        {
+          "titel": "PlayStation.com DE: Fortnite",
+          "url": "https://www.playstation.com/de-de/games/fortnite/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Preis des Kapitel-8-Saison-1-Passes nicht separat bestätigt; PlayStation-DE-Seite nennt 800 VB für die laufende Season. Ältere Quellen mit 1.000 VB sind veraltet."
+    },
+    {
+      "id": "crew-01",
+      "thema": "Fortnite Crew",
+      "aussage": "Crew-Preis",
+      "wert": "11,99 $/Monat (USA, unverändert); EUR-Preis nicht live verifiziert (Annahme 11,99 €)",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic-Hilfe: Was ändert sich am 05.12.2026 bei der Fortnite-Crew?",
+          "url": "https://www.epicgames.com/help/c-34254770/c-39884448/was-andert-sich-am-05-12-2026-bei-der-fortnite-crew-a19484226?lang=de"
+        },
+        {
+          "titel": "playnews.gg: Fortnite Crew vier V-Bucks-Stufen ab 5.12.2026",
+          "url": "https://www.playnews.gg/de/updates/fortnite-crew-vier-v-bucks-stufen-ab-dem-5-dezember-2026-wahrend-der-og-pass-endet"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "EUR-Annahme analog zur 1:1-Zahlengleichheit $↔€ bei den V-Bucks-Paketen -> als SCHÄTZUNG behandeln."
+    },
+    {
+      "id": "crew-02",
+      "thema": "Fortnite Crew",
+      "aussage": "Ab 05.12.2026 V-Bucks-Stufen nach Abodauer; Crew-Pack Dez. 2026 ist das letzte; OG-Pass endet 05.12.2026",
+      "wert": "Core 1.000 | Bronze 1.200 | Silber 1.400 | Gold (12+ Mon.) 1.600 VB/Monat",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic-Hilfe: Was ändert sich am 05.12.2026 bei der Fortnite-Crew?",
+          "url": "https://www.epicgames.com/help/c-34254770/c-39884448/was-andert-sich-am-05-12-2026-bei-der-fortnite-crew-a19484226?lang=de"
+        },
+        {
+          "titel": "Fortnite News: Big changes to Fortnite Crew launching December 5",
+          "url": "https://fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5"
+        },
+        {
+          "titel": "playnews.gg: Fortnite Crew vier V-Bucks-Stufen ab 5.12.2026",
+          "url": "https://www.playnews.gg/de/updates/fortnite-crew-vier-v-bucks-stufen-ab-dem-5-dezember-2026-wahrend-der-og-pass-endet"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Zwischen 19.03. und 04.12.2026 gab es 800 VB/Monat (PRESSE GamesRadar/VICE)."
+    },
+    {
+      "id": "ml-01",
+      "thema": "Mindestlohn",
+      "aussage": "Gesetzlicher Mindestlohn 2026 / 2027",
+      "wert": "13,90 €/h brutto ab 01.01.2026; 14,60 €/h ab 01.01.2027",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Bundesregierung: Mindestlohn jetzt bei 13,90 Euro",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+        },
+        {
+          "titel": "Bundesregierung: Mindestlohn 2026 – Fragen und Antworten",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2026-2364720"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "ml-02",
+      "thema": "Minijob",
+      "aussage": "Minijob-Verdienstgrenze",
+      "wert": "603 €/Monat (2026), 633 €/Monat (2027)",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Bundesregierung: Mindestlohn 2026 – Fragen und Antworten",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2026-2364720"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "shop-01",
+      "thema": "Shop-Basisdaten",
+      "aussage": "Shop am 18.11.2026: 373 Angebote, Listensumme 258.100 VB; Prognose +~493.000 VB in 13 Folgetagen",
+      "wert": "751.000 VB je 14 Tage ≈ 8.439 $ (800er) / 5.407 $ (12.500er); Ø 692 VB je Angebot",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "games.gg: How much is a Pirate Token worth",
+          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        },
+        {
+          "titel": "Of Zen and Computing: How Much Is the Fortnite Pirate Token Worth? (Nov 2026)",
+          "url": "https://www.ofzenandcomputing.com/how-much-is-the-fortnite-pirate-token-worth/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Erster Tag gezählt, Rest Prognose. Listensumme enthält Bundles (Doppelzählung) und Musik-Tracks. Beste verfügbare Kalibrierung."
+    },
+    {
+      "id": "shop-02",
+      "thema": "Shop-Basisdaten",
+      "aussage": "Shop-Größe Juli 2026",
+      "wert": "26.07.2026: 336 Items (41 Outfits, 26 Bundles, 123 Musik-Tracks); 06.07.2026: 353 Items (56 Outfits, 30 Bundles)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "AllThingsHow: Fortnite item shop today",
+          "url": "https://allthings.how/fortnite-item-shop-today/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Nur zwei Stichtage einer Quelle; Outfits/Tag daher Spanne 41–56."
+    },
+    {
+      "id": "shop-03",
+      "thema": "Shop-Basisdaten",
+      "aussage": "Andere Wertschätzungen für ein 14-Tage-Fenster",
+      "wert": "Beebom/BeatCop: 600.000–1.200.000 VB (4.350–8.700 $); iGeeksBlog: 650.000–700.000 VB (4.300–5.700 $)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Beebom: How Much Is the Fortnite Pirate Token Worth?",
+          "url": "https://beebom.com/how-much-is-the-fortnite-pirate-token-worth/"
+        },
+        {
+          "titel": "iGeeksBlog: Fortnite Pirate Shop token worth",
+          "url": "https://www.igeeksblog.com/fortnite-pirate-shop-token-worth/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Beebom-Tageswerte (42.857–85.714 VB/Tag) sind rückgerechnet (Gesamtwert/14). iGeeksBlog intern widersprüchlich (1 Tag 300–400k, 14 Tage nur 650–700k). games.gg (shop-01) methodisch am saubersten."
+    },
+    {
+      "id": "shop-04",
+      "thema": "Shop-Basisdaten",
+      "aussage": "Outfit-Preisstufen im Shop; Item-Preise in V-Bucks blieben 2026 unverändert",
+      "wert": "Standard 800–1.200 VB; Episch/Legendär 1.500–2.000 VB",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Gamespace: V-Bucks Cost More in 2026",
+          "url": "https://gamespace.com/all-articles/news/v-bucks-cost-more-in-2026-what-should-you-buy-first/"
+        },
+        {
+          "titel": "VICE: Fortnite V-Bucks price increase confirmed",
+          "url": "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Epic veröffentlicht keine Preisliste."
+    },
+    {
+      "id": "shop-05",
+      "thema": "Shop-Basisdaten",
+      "aussage": "Gesamtzahl Outfits in Fortnite",
+      "wert": "2.554 (Feb. 2026) -> 2.642 (Mai 2026) lt. Beebom (≈ +350/Jahr); Gameboost 2026: 2.716; Strafe Juli 2026: 1.799",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Beebom: Every Fortnite Skin 2026 – total count",
+          "url": "https://beebom.com/how-many-fortnite-skins-total-count/"
+        },
+        {
+          "titel": "Gameboost: How many skins are in Fortnite",
+          "url": "https://gameboost.com/index.php/blog/how-many-skins-are-in-fortnite"
+        },
+        {
+          "titel": "Strafe: How many Fortnite skins are there in 2026?",
+          "url": "https://www.strafe.com/esports-betting/news/fortnite-skins-count-2024/"
+        },
+        {
+          "titel": "ExitLag: How many skins are in Fortnite",
+          "url": "https://www.exitlag.com/blog/how-many-skins-are-in-fortnite/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Zählweise unterschiedlich; Strafe-Wert unplausibel (veraltet). Beebom-Zeitreihe für Zuwachsrate genutzt (gleiche Methode)."
+    },
+    {
+      "id": "shop-06",
+      "thema": "Shop-Basisdaten",
+      "aussage": "Täglicher Shop-Reset 00:00 UTC",
+      "wert": "= 01:00 MEZ (Winter) / 02:00 MESZ (Sommer)",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fortnite.gg Item Shop",
+          "url": "https://fortnite.gg/shop?type=new"
+        },
+        {
+          "titel": "AllThingsHow: Fortnite item shop today",
+          "url": "https://allthings.how/fortnite-item-shop-today/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "tok-01",
+      "thema": "Token-Rahmen",
+      "aussage": "Nutzerfenster 2026: Aktivierung 05.12.2026 ~19:25 MEZ, bei 14x24 h Ende 19.12.2026 ~19:25 MEZ",
+      "wert": "14 Shop-Resets (06.–19.12., je 01:00 MEZ) = 15 verschiedene Shop-Tage",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Of Zen and Computing: How Much Longer Is the Pirate Token? (Nov 2026)",
+          "url": "https://www.ofzenandcomputing.com/how-much-longer-is-the-pirate-token-in-fortnite/"
+        },
+        {
+          "titel": "RosenBerry Rooms: Pirate Shop Access Token Step-by-Step",
+          "url": "https://www.rosenberryrooms.com/?p=368746"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Quellen: Deadline 15.12.2026 betrifft nur die Aktivierung, nicht die Nutzungsdauer (PRESSE, nicht von Epic bestätigt)."
+    },
+    {
+      "id": "tok-02",
+      "thema": "Token-Rahmen",
+      "aussage": "2027-Aktivierung",
+      "wert": "1.1.–15.12.2027 laut einigen Guides; andere nennen nur '2027'",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "AccountShark: Pirate Shop Access guide / 2027 bonus token",
+          "url": "https://accountshark.net/blog/fortnite-item-shop-token-pirate-shop-access-guide-how-to-find-whats-free-2027-bonus-token"
+        },
+        {
+          "titel": "Of Zen and Computing: How Much Is the Fortnite Pirate Token Worth? (Nov 2026)",
+          "url": "https://www.ofzenandcomputing.com/how-much-is-the-fortnite-pirate-token-worth/"
+        },
+        {
+          "titel": "games.gg: Fortnite Pirate Shop explained",
+          "url": "https://games.gg/fortnite/guides/fortnite-pirate-shop-explained/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Nicht offiziell bestätigt."
+    },
+    {
+      "id": "tok-03",
+      "thema": "Token-Rahmen",
+      "aussage": "Kapitel 8 startete am 05./06.12.2026 – das 2026-Fenster des Nutzers beginnt genau am Kapitelstart (viele neue Shop-Items)",
+      "wert": "Kapitelstart 05.12.2026 (Live-Event + v44.00)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "theclick.gg: Fortnite Chapter 8 Release Date – December 5",
+          "url": "https://www.theclick.gg/?p=114518"
+        },
+        {
+          "titel": "Epic-Hilfe: Was ändert sich am 05.12.2026 bei der Fortnite-Crew?",
+          "url": "https://www.epicgames.com/help/c-34254770/c-39884448/was-andert-sich-am-05-12-2026-bei-der-fortnite-crew-a19484226?lang=de"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Begünstigt Szenario mittel/hoch."
+    },
+    {
+      "id": "wert-01",
+      "thema": "Wert 2026 (a)",
+      "aussage": "Alles einmal claimen – Listensumme brutto (games.gg-Methode, 14 Resets)",
+      "wert": "niedrig 614.712 VB / mittel 789.023 VB / hoch 1.116.829 VB = 4.425 € / 5.680 € / 8.040 € (12.500er-Satz); 6.908 € / 8.867 € / 12.550 € (800er-Satz)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "games.gg: How much is a Pirate Token worth",
+          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        },
+        {
+          "titel": "AllThingsHow: Fortnite item shop today",
+          "url": "https://allthings.how/fortnite-item-shop-today/"
+        },
+        {
+          "titel": "PC Games: Fortnite erhöht V-Bucks-Preise",
+          "url": "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Reale Paketkombi ≈ 12.500er-Satz (+ <10 €)."
+    },
+    {
+      "id": "wert-02",
+      "thema": "Wert 2026 (a')",
+      "aussage": "Alles einmal – netto ohne Bundle-Doppelzählung, nur claimbare Angebote",
+      "wert": "387.269 / 562.179 / 893.463 VB = 2.788 € / 4.047 € / 6.432 € (12.500er)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "games.gg: How much is a Pirate Token worth",
+          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        },
+        {
+          "titel": "AllThingsHow: Fortnite item shop today",
+          "url": "https://allthings.how/fortnite-item-shop-today/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Annahme Bundle-Anteil am Listenwert 20–30 %, claimbar 90–100 %."
+    },
+    {
+      "id": "wert-03",
+      "thema": "Wert 2026 (b)",
+      "aussage": "Nur Outfits",
+      "wert": "~113 / ~157 / ~250 Outfits = 146.575 / 231.180 / 400.356 VB = 1.055 € / 1.664 € / 2.882 € (12.500er)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "AllThingsHow: Fortnite item shop today",
+          "url": "https://allthings.how/fortnite-item-shop-today/"
+        },
+        {
+          "titel": "Gamespace: V-Bucks Cost More in 2026",
+          "url": "https://gamespace.com/all-articles/news/v-bucks-cost-more-in-2026-what-should-you-buy-first/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Ø Outfitpreis 1.300 / 1.475 / 1.600 VB (Annahme Rarity-Mix)."
+    },
+    {
+      "id": "wert-04",
+      "thema": "Wert 2026 (c)",
+      "aussage": "Realistischer persönlicher Wert",
+      "wert": "10 Outfits+20 Items = 23.750 VB (171 €) / 30+60 = 71.250 VB (513 €) / 80+200 = 220.000 VB (1.584 €); echte Ersparnis ggü. sonstigen Ausgaben ~0 / ~50 / ~200 €",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Gamespace: V-Bucks Cost More in 2026",
+          "url": "https://gamespace.com/all-articles/news/v-bucks-cost-more-in-2026-what-should-you-buy-first/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Hängt komplett vom Nutzer ab; Werte zum 12.500er-Satz."
+    },
+    {
+      "id": "wert-05",
+      "thema": "Wert 2027",
+      "aussage": "Wert eines 2027-Fensters (mittleres Szenario x Monatsfaktor)",
+      "wert": "Jan ~651.800 VB (4.692 €) ... Okt/März/Juni ~754.700 VB (5.433 €) ... Dez 1–15 ~789.000 VB (5.680 €)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "games.gg: How much is a Pirate Token worth",
+          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Ohne bereits 2026 Besessenes: Okt ~663.000 VB vs. Dez ~590.000 VB."
+    },
+    {
+      "id": "ovl-01",
+      "thema": "Überschneidung",
+      "aussage": "Wahrscheinlichkeit, dass ein im 2027-Fenster wiederkehrendes Outfit schon im Dez-2026-Fenster war",
+      "wert": "≈13–17 % (Feb–Nov), ≈19 % (Jan), ≈28 % (Dez 1–15); Sensitivität 8–31 %",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "AllThingsHow: Fortnite item shop today",
+          "url": "https://allthings.how/fortnite-item-shop-today/"
+        },
+        {
+          "titel": "Beebom: Every Fortnite Skin 2026 – total count",
+          "url": "https://beebom.com/how-many-fortnite-skins-total-count/"
+        },
+        {
+          "titel": "games.gg: How much is a Pirate Token worth",
+          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Gamma-Poisson-Rotationsmodell: Pool 1.850 Shop-Outfits, 48 Outfits/Tag, 6 Tage Verweildauer, Heterogenität k=0,6, Persistenz 0,7, saisonaler Zusatz."
+    },
+    {
+      "id": "ovl-02",
+      "thema": "Überschneidung",
+      "aussage": "Erwartete Zahl verschiedener Outfits aus beiden Fenstern zusammen",
+      "wert": "2026: ~180 (Pool-Modell) bzw. 113–250 (Szenarien); 2027 Okt: ~167 im Fenster, ~20 doppelt -> ~147 effektiv neu; zusammen ~327 (Dez-2027: ~311, davon ~44 doppelt)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "AllThingsHow: Fortnite item shop today",
+          "url": "https://allthings.how/fortnite-item-shop-today/"
+        },
+        {
+          "titel": "Beebom: Every Fortnite Skin 2026 – total count",
+          "url": "https://beebom.com/how-many-fortnite-skins-total-count/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Bereits vor dem Token besessene Skins nicht berücksichtigt."
+    },
+    {
+      "id": "empf-01",
+      "thema": "Empfehlung 2027",
+      "aussage": "Aktivierung 2027 zum Start von Fortnitemares (Mitte/Ende Oktober, so dass der 31.10. im Fenster liegt); Alternativen: Season-Start März oder Juni bzw. Start einer Wunsch-Kollab; Anfang Dezember meiden (höchste Überschneidung + Deadline-Risiko)",
+      "wert": "Okt ≈ 147 effektiv neue Outfits vs. Dez 1–15 ≈ 131 (Basis-Modell)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "games.gg: How much is a Pirate Token worth",
+          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        },
+        {
+          "titel": "theclick.gg: Fortnite Chapter 8 Release Date – December 5",
+          "url": "https://www.theclick.gg/?p=114518"
+        },
+        {
+          "titel": "VICE: Fortnite V-Bucks price increase confirmed",
+          "url": "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Monatsmuster aus früheren Jahren, 2027-Termine nicht live verifiziert (Suchbudget erschöpft). Unterschiede zwischen Monaten ±10–15 % -> persönliche Kollab-Vorlieben können wichtiger sein."
+    },
+    {
+      "id": "fun-01",
+      "thema": "Vergleiche",
+      "aussage": "Mittleres Szenario 789.023 VB = 5.680 € (12.500er-Satz)",
+      "wert": "409 h Mindestlohn (13,90 €) = 51 Achtstundentage = 10,2 Vollzeitwochen; 9,4 Monate Minijob-Grenze; 986 Battle Passes; 65,8 Jahre Crew-V-Bucks (Core) bzw. 41,1 Jahre (Gold); 63 x 12.500er-Paket; ~474 Crew-Monate (Annahme 11,99 €)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Bundesregierung: Mindestlohn jetzt bei 13,90 Euro",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+        },
+        {
+          "titel": "Bundesregierung: Mindestlohn 2026 – Fragen und Antworten",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2026-2364720"
+        },
+        {
+          "titel": "Fortnite: V-Bucks-Preiserhöhung (Epic, DE)",
+          "url": "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de"
+        },
+        {
+          "titel": "Epic-Hilfe: Was ändert sich am 05.12.2026 bei der Fortnite-Crew?",
+          "url": "https://www.epicgames.com/help/c-34254770/c-39884448/was-andert-sich-am-05-12-2026-bei-der-fortnite-crew-a19484226?lang=de"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "fun-02",
+      "thema": "Vergleiche",
+      "aussage": "Accounts mit Piraten-Token angeblich für ~10.000 $ auf eBay angeboten; Token selbst nicht übertragbar, realer Wiederverkaufswert 0",
+      "wert": "~10.000 $ (Berichte)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "TweakTown: Pirate-Token-Accounts angeblich für 10.000 $ auf eBay",
+          "url": "https://www.tweaktown.com/news/114514/fortnites-pirate-shop-token-is-so-rare-that-accounts-with-one-are-reportedly-selling-on-ebay-for-10-000/index.html"
+        },
+        {
+          "titel": "Of Zen and Computing: How Much Is the Fortnite Pirate Token Worth? (Nov 2026)",
+          "url": "https://www.ofzenandcomputing.com/how-much-is-the-fortnite-pirate-token-worth/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Account-Verkauf verstößt gegen Epic-Regeln; Epic warnt vor Betrug."
+    },
+    {
+      "id": "promo-01",
+      "thema": "Sonstiges",
+      "aussage": "V-Bucks Top-Up-Reward-Aktion lief 01.11.–05.12.2026 (abgelaufen)",
+      "wert": "—",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic-Hilfe: Fortnite V-Bucks Top Up Reward promotion",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/akce-s-odmenou-za-dobiti-v-bucks-ve-fortnite-a25860492"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Für die Rechnung irrelevant."
+    }
+  ],
+  "vbucks_pakete": [
+    {
+      "paket": "800 V-Bucks",
+      "vbucks": 800,
+      "eur": 8.99,
+      "vbucks_vor_19_03_2026": 1000,
+      "cent_pro_vbuck": 1.124,
+      "cent_pro_vbuck_mit_20pct_epic_rewards": 0.899,
+      "epic_rewards_eur": 1.79,
+      "label": "PRESSE (EUR-Betraege; Mengen deckungsgleich mit OFFIZIELL Epic-Ankuendigung)",
+      "quellen": [
+        "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de",
+        "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/",
+        "https://guided.news/spielangebot/weniger-v-bucks-fuers-gleiche-geld-so-holst-du-nach-der-preiserhoehung-noch-das-meiste-raus/"
+      ]
+    },
+    {
+      "paket": "2.400 V-Bucks",
+      "vbucks": 2400,
+      "eur": 22.99,
+      "vbucks_vor_19_03_2026": 2800,
+      "cent_pro_vbuck": 0.958,
+      "cent_pro_vbuck_mit_20pct_epic_rewards": 0.766,
+      "epic_rewards_eur": 4.59,
+      "label": "PRESSE (EUR-Betraege; Mengen deckungsgleich mit OFFIZIELL Epic-Ankuendigung)",
+      "quellen": [
+        "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de",
+        "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/",
+        "https://guided.news/spielangebot/weniger-v-bucks-fuers-gleiche-geld-so-holst-du-nach-der-preiserhoehung-noch-das-meiste-raus/"
+      ]
+    },
+    {
+      "paket": "4.500 V-Bucks",
+      "vbucks": 4500,
+      "eur": 36.99,
+      "vbucks_vor_19_03_2026": 5000,
+      "cent_pro_vbuck": 0.822,
+      "cent_pro_vbuck_mit_20pct_epic_rewards": 0.658,
+      "epic_rewards_eur": 7.39,
+      "label": "PRESSE (EUR-Betraege; Mengen deckungsgleich mit OFFIZIELL Epic-Ankuendigung)",
+      "quellen": [
+        "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de",
+        "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/",
+        "https://guided.news/spielangebot/weniger-v-bucks-fuers-gleiche-geld-so-holst-du-nach-der-preiserhoehung-noch-das-meiste-raus/"
+      ]
+    },
+    {
+      "paket": "12.500 V-Bucks",
+      "vbucks": 12500,
+      "eur": 89.99,
+      "vbucks_vor_19_03_2026": 13500,
+      "cent_pro_vbuck": 0.72,
+      "cent_pro_vbuck_mit_20pct_epic_rewards": 0.576,
+      "epic_rewards_eur": 17.99,
+      "label": "PRESSE (EUR-Betraege; Mengen deckungsgleich mit OFFIZIELL Epic-Ankuendigung)",
+      "quellen": [
+        "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de",
+        "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/",
+        "https://guided.news/spielangebot/weniger-v-bucks-fuers-gleiche-geld-so-holst-du-nach-der-preiserhoehung-noch-das-meiste-raus/"
+      ]
+    },
+    {
+      "paket": "Genauer Betrag",
+      "vbucks": 50,
+      "eur": 0.99,
+      "vbucks_vor_19_03_2026": 50,
+      "cent_pro_vbuck": 1.98,
+      "cent_pro_vbuck_mit_20pct_epic_rewards": null,
+      "epic_rewards_eur": null,
+      "label": "OFFIZIELL (0,99 EUR* je 50 V-Bucks, *oder regionale Werte; vorher ~0,50 EUR)",
+      "quellen": [
+        "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de"
+      ]
+    }
+  ],
+  "monats_saisonalitaet": [
+    {
+      "monat": "Jan",
+      "anlass": "Winterfest-Ausklang, Lunar New Year (spaet Jan./Feb.)",
+      "faktor_neue_outfits": 0.7,
+      "faktor_shopgroesse": 0.95,
+      "saisonaler_anteil_wiederholungen": 0.1,
+      "p_saisonale_wdh_schon_dez2026": 0.4,
+      "modell_outfits_im_14d_fenster": 142,
+      "modell_neue_outfits": 7.1,
+      "modell_p_wdh_schon_2026_pct": 18.9,
+      "modell_erwartet_doppelt": 25.4,
+      "modell_effektiv_neu": 116,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Feb",
+      "anlass": "Valentinstag, Lunar New Year",
+      "faktor_neue_outfits": 0.9,
+      "faktor_shopgroesse": 1.0,
+      "saisonaler_anteil_wiederholungen": 0.15,
+      "p_saisonale_wdh_schon_dez2026": 0.03,
+      "modell_outfits_im_14d_fenster": 150,
+      "modell_neue_outfits": 9.1,
+      "modell_p_wdh_schon_2026_pct": 15.0,
+      "modell_erwartet_doppelt": 21.2,
+      "modell_effektiv_neu": 129,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Mrz",
+      "anlass": "Season-Start (2026: ~19./20.03.)",
+      "faktor_neue_outfits": 1.3,
+      "faktor_shopgroesse": 1.1,
+      "saisonaler_anteil_wiederholungen": 0.05,
+      "p_saisonale_wdh_schon_dez2026": 0.02,
+      "modell_outfits_im_14d_fenster": 166,
+      "modell_neue_outfits": 13.2,
+      "modell_p_wdh_schon_2026_pct": 16.8,
+      "modell_erwartet_doppelt": 25.8,
+      "modell_effektiv_neu": 140,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Apr",
+      "anlass": "Fruehling/Ostern",
+      "faktor_neue_outfits": 0.8,
+      "faktor_shopgroesse": 1.0,
+      "saisonaler_anteil_wiederholungen": 0.1,
+      "p_saisonale_wdh_schon_dez2026": 0.02,
+      "modell_outfits_im_14d_fenster": 149,
+      "modell_neue_outfits": 8.1,
+      "modell_p_wdh_schon_2026_pct": 15.5,
+      "modell_erwartet_doppelt": 21.8,
+      "modell_effektiv_neu": 127,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Mai",
+      "anlass": "Star-Wars-Monat (4. Mai), Mini-Season moeglich",
+      "faktor_neue_outfits": 1.1,
+      "faktor_shopgroesse": 1.05,
+      "saisonaler_anteil_wiederholungen": 0.1,
+      "p_saisonale_wdh_schon_dez2026": 0.02,
+      "modell_outfits_im_14d_fenster": 158,
+      "modell_neue_outfits": 11.2,
+      "modell_p_wdh_schon_2026_pct": 15.9,
+      "modell_erwartet_doppelt": 23.3,
+      "modell_effektiv_neu": 135,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Jun",
+      "anlass": "Season-Start Sommer",
+      "faktor_neue_outfits": 1.3,
+      "faktor_shopgroesse": 1.1,
+      "saisonaler_anteil_wiederholungen": 0.05,
+      "p_saisonale_wdh_schon_dez2026": 0.02,
+      "modell_outfits_im_14d_fenster": 166,
+      "modell_neue_outfits": 13.2,
+      "modell_p_wdh_schon_2026_pct": 16.8,
+      "modell_erwartet_doppelt": 25.8,
+      "modell_effektiv_neu": 140,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Jul",
+      "anlass": "Sommer-Event",
+      "faktor_neue_outfits": 0.9,
+      "faktor_shopgroesse": 1.0,
+      "saisonaler_anteil_wiederholungen": 0.1,
+      "p_saisonale_wdh_schon_dez2026": 0.02,
+      "modell_outfits_im_14d_fenster": 150,
+      "modell_neue_outfits": 9.1,
+      "modell_p_wdh_schon_2026_pct": 15.5,
+      "modell_erwartet_doppelt": 21.8,
+      "modell_effektiv_neu": 128,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Aug",
+      "anlass": "Season-Start Spaetsommer",
+      "faktor_neue_outfits": 1.1,
+      "faktor_shopgroesse": 1.05,
+      "saisonaler_anteil_wiederholungen": 0.05,
+      "p_saisonale_wdh_schon_dez2026": 0.02,
+      "modell_outfits_im_14d_fenster": 158,
+      "modell_neue_outfits": 11.2,
+      "modell_p_wdh_schon_2026_pct": 16.5,
+      "modell_erwartet_doppelt": 24.2,
+      "modell_effektiv_neu": 134,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Sep",
+      "anlass": "Geburtstag, Schulstart",
+      "faktor_neue_outfits": 0.9,
+      "faktor_shopgroesse": 1.0,
+      "saisonaler_anteil_wiederholungen": 0.1,
+      "p_saisonale_wdh_schon_dez2026": 0.02,
+      "modell_outfits_im_14d_fenster": 150,
+      "modell_neue_outfits": 9.1,
+      "modell_p_wdh_schon_2026_pct": 15.5,
+      "modell_erwartet_doppelt": 21.8,
+      "modell_effektiv_neu": 128,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Okt",
+      "anlass": "Fortnitemares (Halloween-Skins kehren zurueck)",
+      "faktor_neue_outfits": 1.4,
+      "faktor_shopgroesse": 1.1,
+      "saisonaler_anteil_wiederholungen": 0.35,
+      "p_saisonale_wdh_schon_dez2026": 0.03,
+      "modell_outfits_im_14d_fenster": 167,
+      "modell_neue_outfits": 14.2,
+      "modell_p_wdh_schon_2026_pct": 13.2,
+      "modell_erwartet_doppelt": 20.2,
+      "modell_effektiv_neu": 147,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Nov",
+      "anlass": "Kapitel-Finale-Vorlauf",
+      "faktor_neue_outfits": 0.8,
+      "faktor_shopgroesse": 1.0,
+      "saisonaler_anteil_wiederholungen": 0.1,
+      "p_saisonale_wdh_schon_dez2026": 0.05,
+      "modell_outfits_im_14d_fenster": 149,
+      "modell_neue_outfits": 8.1,
+      "modell_p_wdh_schon_2026_pct": 15.8,
+      "modell_erwartet_doppelt": 22.2,
+      "modell_effektiv_neu": 127,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    },
+    {
+      "monat": "Dez1-15",
+      "anlass": "Kapitelstart + Winter-Skins (Ueberschneidung mit Dez-2026!)",
+      "faktor_neue_outfits": 1.6,
+      "faktor_shopgroesse": 1.15,
+      "saisonaler_anteil_wiederholungen": 0.3,
+      "p_saisonale_wdh_schon_dez2026": 0.5,
+      "modell_outfits_im_14d_fenster": 175,
+      "modell_neue_outfits": 16.3,
+      "modell_p_wdh_schon_2026_pct": 27.9,
+      "modell_erwartet_doppelt": 44.3,
+      "modell_effektiv_neu": 131,
+      "label": "SCHAETZUNG",
+      "vertrauen": "niedrig",
+      "quellen": [
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://www.theclick.gg/?p=114518",
+        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+      ],
+      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "meta": {
+    "agent": "Agent 5 - Spielerzahlen & Rekorde",
+    "stand": "2026-12-06T00:35+01:00",
+    "einschraenkungen": "WebFetch auf fortnite.gg, tech.yahoo.com und nacionale.com blockiert (Netzwerk-Allowlist). Gemeinsames WebSearch-Budget (200) erschöpft. Alle Werte aus Such-Snippets. Historische Werte für The End, Astronomical, Big Bang und Kapitel-6-Finale nicht belegt.",
+    "zeitzonen": "Dezember: ET = UTC-5, CT = UTC-6, MEZ = UTC+1"
+  },
+  "fakten": [
+    {
+      "id": "F01",
+      "thema": "Rekord 5.12.2026",
+      "aussage": "Fortnite.GG-Allzeit-Peak am 5.12.2026 um ca. 1:20 PM CT (= 20:20 MEZ), 20 Minuten nach Beginn von Out of Time",
+      "wert": "19.436.387",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "Fortnite.GG Player Count",
+          "url": "https://fortnite.gg/player-count"
+        },
+        {
+          "titel": "Yahoo Tech: Fortnite breaks all-time player record amid Pirate Shop Token fever, free gold skin, and Drake concert",
+          "url": "https://tech.yahoo.com/gaming/articles/fortnite-breaks-time-player-record-183334939.html"
+        },
+        {
+          "titel": "aroundprague.cz (zitiert Polygon): Drake's Fortnite Concert Sets Player Record",
+          "url": "https://aroundprague.cz/en/news/technology/drake-s-fortnite-concert-sets-player-record-what-happens-after-out-of-time"
+        },
+        {
+          "titel": "RapTV auf X: 19.4M concurrent Fortnite players",
+          "url": "https://x.com/Rap/status/2129344726776373359"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Laut Seiten-Snippet gleichzeitig der 24-h-Peak 'in Matches'. Andere Medien runden auf 19,3 bzw. 19,4 Mio. Epic hat den Wert nicht bestätigt."
+    },
+    {
+      "id": "F02",
+      "thema": "Rekord 5.12.2026",
+      "aussage": "Epic: mehr als 18 Mio. Spieler erlebten das Out-of-Time-Konzert (Drake) gleichzeitig. Laut Epic größtes Event der Fortnite-Geschichte und Rekord für digitale Konzerte",
+      "wert": ">18.000.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Billboard: Drake 'Fortnite' Concert Recap and Highlights",
+          "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/"
+        },
+        {
+          "titel": "Yahoo Entertainment: Inside Drake's Epic 'Fortnite' Concert",
+          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/inside-drake-epic-fortnite-concert-213400447.html"
+        },
+        {
+          "titel": "Just Jared: Drake Breaks Record With Fortnite Concert, 18 Million Players",
+          "url": "https://www.justjared.com/2026/12/05/drake-fortnite-concert-setlist-full-performance-video-record/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Gezählt sind nur Konzertbesucher. Fortnite.GG zählt alle Inseln und liegt daher höher (+8 %)."
+    },
+    {
+      "id": "F03",
+      "thema": "Rekord 5.12.2026",
+      "aussage": "Abweichende Zuschreibung: Epic habe 'mehr als 19 Mio. Teilnehmer' genannt",
+      "wert": ">19.000.000",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "7mmo: Fortnite Breaks World Record After More Than 19 Million Players",
+          "url": "https://7mmo.com/threads/fortnite-breaks-world-record-after-more-than-19-million-players-tune-in-to-drakes-out-of-time-concert.13056/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Widerspricht Billboard (18 Mio.). Falls die Angabe von Epic stammt, meint sie vermutlich Teilnehmer insgesamt und nicht gleichzeitig."
+    },
+    {
+      "id": "F04",
+      "thema": "Verlauf 5.12.2026",
+      "aussage": "HYPEX: über 16 Mio. Spieler online, ca. 2 Stunden vor dem Event (≈18:00 MEZ). Damit war der alte Tracker-Rekord bereits gebrochen",
+      "wert": "16.000.000+",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "HYPEX auf X: 16,000,000+ players online 2 hours before the event",
+          "url": "https://x.com/HYPEX/status/2129256392506937658"
+        },
+        {
+          "titel": "The Circuitry: Fortnite sets new all-time player record ahead of Out of Time finale",
+          "url": "https://thecircuitry.to/brief/29da2413-9a06-498e-bff9-2801805a5078"
+        },
+        {
+          "titel": "Wikipedia: Pirate Shop Token",
+          "url": "https://en.wikipedia.org/wiki/Pirate_Shop_Token"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Uhrzeit erschlossen aus 'two hours before the event', Eventbeginn 20:00 MEZ."
+    },
+    {
+      "id": "F05",
+      "thema": "Verlauf 5.12.2026",
+      "aussage": "Fortnite.GG-Snapshot vor dem Event: 15.631.527 online, davon 12.274.043 in Matches",
+      "wert": "15.631.527 / 12.274.043",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "Techtroduce: Fortnite Surpasses 15.6 Million Players Ahead of Live Event",
+          "url": "https://www.techtroduce.com/fortnite-15-million-players-out-of-time-event"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Uhrzeit nicht angegeben, vermutlich gegen 17:30 bis 18:00 MEZ. Anteil in Matches 78,5 %."
+    },
+    {
+      "id": "F06",
+      "thema": "Verlauf 5.12.2026",
+      "aussage": "Fortnite.GG-Snapshot vor dem Event: 16.932.659 gesamt. Der Peak in Matches lag über den Tag bis dahin bei über 13,3 Mio.",
+      "wert": "16.932.659 / >13.300.000",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "eGamersWorld: Fortnite Sets New Player Count Record With Nearly 17 Million Online",
+          "url": "https://egamersworld.com/fortnite/news/38972/fortnite-sets-new-player-count-record-with-nearly--Yd-Kik2BT"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Uhrzeit nicht angegeben, vor 20:00 MEZ."
+    },
+    {
+      "id": "F07",
+      "thema": "Verlauf 5.12.2026",
+      "aussage": "Während der finalen Treasure Hours ca. 18 Mio., später ca. 19,3 Mio.",
+      "wert": "~18.000.000 bzw. ~19.300.000",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "Beebom (AMP, frühere Fassung): ... 18 Million Players Online in Final Treasure Hours",
+          "url": "https://beebom.com/fortnite-breaks-all-time-player-count-during-treasure-hours/amp/"
+        },
+        {
+          "titel": "Beebom: Fortnite Breaks All-Time Player Count with Over 19 Million Players Online in Final Treasure Hours",
+          "url": "https://beebom.com/fortnite-breaks-all-time-player-count-during-treasure-hours/"
+        },
+        {
+          "titel": "Nacionale: How many people played Fortnite today? ~19.3 million",
+          "url": "https://www.nacionale.com/en/articles/how-many-people-played-fortnite-out-of-time-event-player-record"
+        },
+        {
+          "titel": "Suara Landak: Fortnite Sets Concurrent Player Record With 19.3 Million Users",
+          "url": "https://www.suaralandak.co.id/en/fortnite-player-count-record"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Beebom hat den Artikel von 18 auf 19,3 Mio. aktualisiert. Polygon (nur in Sekundärquellen zitiert): Treasure Hours brachten bereits ca. 18 Mio."
+    },
+    {
+      "id": "F08",
+      "thema": "BR 5.12.2026",
+      "aussage": "Beim Ausfall waren mehr als 10 Mio. Spieler gleichzeitig im Battle Royale",
+      "wert": ">10.000.000",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Beebom: Fortnite Servers Face Massive Outage Ahead of Chapter Ending Live Event",
+          "url": "https://beebom.com/fortnite-servers-face-massive-outage-ahead-of-chapter-ending-live-event/"
+        },
+        {
+          "titel": "Archyde: Fortnite Servers Crash Under 10 Million Players Ahead of Out of Time",
+          "url": "https://www.archyde.com/fortnite-servers-crash-under-10-million-players-ahead-of-out-of-time-live-event/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Beebom nennt keine Quelle für die Zahl. Zero-Build-Zahlen getrennt nicht gefunden."
+    },
+    {
+      "id": "F09",
+      "thema": "Ausfall 5.12.2026",
+      "aussage": "Ungeplanter Ausfall von Login und Matchmaking: 16:27 UTC (17:27 MEZ) bis 11:38 ET (17:38 MEZ), also 11 Minuten, 7 Minuten nach Start der finalen Treasure Hours. Keine Ursache genannt",
+      "wert": "11 min (17:27-17:38 MEZ)",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Nacionale: Why did Fortnite go down today? Crash minutes into the final Treasure Hours",
+          "url": "https://www.nacionale.com/en/articles/why-did-fortnite-go-down-today-treasure-hours-out-of-time-servers"
+        },
+        {
+          "titel": "Nacionale: Is Fortnite back up? Epic fixed the login outage",
+          "url": "https://www.nacionale.com/en/articles/is-fortnite-back-up-login-outage-fixed-out-of-time-event-december-5"
+        },
+        {
+          "titel": "SSBCrack: Fortnite Restores Login and Matchmaking After 11-Minute Outage",
+          "url": "https://news.ssbcrack.com/fortnite-restores-login-and-matchmaking-after-11-minute-outage-during-final-treasure-hours/"
+        },
+        {
+          "titel": "Nacionale: Is Fortnite down? Epic confirms login and matchmaking problems",
+          "url": "https://www.nacionale.com/en/articles/is-fortnite-down-login-matchmaking-issues-december-5"
+        },
+        {
+          "titel": "TalkEsport: Fortnite Down: Epic Confirms Login and Matchmaking Problems",
+          "url": "https://www.talkesport.com/news/fortnite/fortnite-down-login-matchmaking-out-of-time/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Epic-Statusseite nur über Presse belegt. Die abweichenden 38 Minuten gehören offenbar zu einem Vorfall am 18.11.2026."
+    },
+    {
+      "id": "F10",
+      "thema": "Downtime 5./6.12.2026",
+      "aussage": "Geplante Downtime für v44.00 (Fortnite Infinite Season 1): 20:37 UTC bis 00:07 UTC, also 21:37 MEZ (5.12.) bis 01:07 MEZ (6.12.). Ursprünglich bis 23:37 UTC (00:37 MEZ), um 30 Minuten verlängert. Login-Queue möglich, aber unbestätigt",
+      "wert": "3,5 h",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Nacionale: Has Fortnite downtime been extended? 7:07 p.m. ET end for v44.00",
+          "url": "https://www.nacionale.com/en/articles/fortnite-downtime-extended-when-will-servers-be-back-v44-00-7-07-pm-et"
+        },
+        {
+          "titel": "Nacionale: servers down for v44.00, 6:37 p.m. ET return",
+          "url": "https://www.nacionale.com/en/articles/fortnite-server-status-when-are-servers-back-up-v44-00-infinite-downtime"
+        },
+        {
+          "titel": "Beebom: Fortnite Infinite Downtime Details v44.00",
+          "url": "https://beebom.com/fortnite-infinite-downtime-details-v44-00/"
+        },
+        {
+          "titel": "Epic Games Public Status",
+          "url": "https://status.epicgames.com/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Stand der Statusseite laut Presse. Das tatsächliche Ende ist nicht verifiziert."
+    },
+    {
+      "id": "F11",
+      "thema": "Zeitplan 5.12.2026",
+      "aussage": "Finale Treasure Hours: 11:20 bis 13:20 ET = 17:20 bis 19:20 MEZ, Piraten-Token-Droprate 10x. Out of Time: Türen 19:20 MEZ, Start 20:00 MEZ (14:00 ET)",
+      "wert": "17:20-19:20 MEZ; 20:00 MEZ",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Vice: Epic Confirms Final Fortnite Treasure Hours Will Only Last 2 Hours",
+          "url": "https://www.vice.com/en/article/fortnite-final-treasure-hours-two-hours-pirate-token/"
+        },
+        {
+          "titel": "Vice: When Is the Final Fortnite Treasure Hours Today?",
+          "url": "https://www.vice.com/en/article/when-is-the-final-fortnite-treasure-hours-today/"
+        },
+        {
+          "titel": "timesaver.gg: Fortnite Treasure Hours Today: Final 10x Session on 5 Dec",
+          "url": "https://timesaver.gg/blog/fortnite-treasure-hours"
+        },
+        {
+          "titel": "TheGamer: Fortnite's Final Treasure Hours And Out Of Time Event Explained",
+          "url": "https://www.thegamer.com/fortnite-final-treasure-hours-live-now/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Gold-Skin-Boost je nach Quelle 20x oder 30x."
+    },
+    {
+      "id": "F12",
+      "thema": "Historie",
+      "aussage": "Bisheriger Tracker-Allzeitrekord: Remix: The Finale am 30.11.2024 (teils 1.12.2024 genannt)",
+      "wert": "14.343.880",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "Fortnite.GG Player Count",
+          "url": "https://fortnite.gg/player-count"
+        },
+        {
+          "titel": "eGamersWorld: Fortnite Sets New Player Count Record With Nearly 17 Million Online",
+          "url": "https://egamersworld.com/fortnite/news/38972/fortnite-sets-new-player-count-record-with-nearly--Yd-Kik2BT"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Fortnite.GG, Peak in Matches"
+    },
+    {
+      "id": "F13",
+      "thema": "Historie",
+      "aussage": "Epic zu Remix: The Finale: mehr als 14 Mio. gleichzeitig (Rekord im November 2024)",
+      "wert": ">14.000.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Wikipedia: Chapter 2 Remix",
+          "url": "https://en.wikipedia.org/wiki/Chapter_2_Remix"
+        },
+        {
+          "titel": "turbosmurfs.gg: Fortnite Player Count 2026: Records and the November Surge",
+          "url": "https://turbosmurfs.gg/article/fortnite-player-count"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Nur über Sekundärquellen belegt"
+    },
+    {
+      "id": "F14",
+      "thema": "Historie",
+      "aussage": "Galactus-Event 'The Devourer of Worlds' am 1.12.2020: 15,3 Mio. gleichzeitig",
+      "wert": "15.300.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "turbosmurfs.gg: Fortnite Player Count 2026: Records and the November Surge",
+          "url": "https://turbosmurfs.gg/article/fortnite-player-count"
+        },
+        {
+          "titel": "businesstats.com: Fortnite Player Count: 15.3M Record Peak and Epic Totals",
+          "url": "https://businesstats.com/fortnite-player-count/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Epic-Wert, nur über Sekundärquellen belegt. Höchster offizieller Wert vor dem 5.12.2026."
+    },
+    {
+      "id": "F15",
+      "thema": "Historie",
+      "aussage": "Rekord an einem Tag: 44,7 Mio. Spieler am 4.11.2023 (Start von Kapitel 4 OG). Das sind verschiedene Spieler pro Tag, kein Gleichzeitig-Wert",
+      "wert": "44.700.000 (Tag)",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "turbosmurfs.gg: Fortnite Player Count 2026: Records and the November Surge",
+          "url": "https://turbosmurfs.gg/article/fortnite-player-count"
+        },
+        {
+          "titel": "Shane the Gamer: Fortnite Player Count research",
+          "url": "https://www.shanethegamer.com/research/fortnite-player-count/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Der Gleichzeitig-Peak desselben Tages ist nicht belegt (Suchbudget erschöpft)."
+    },
+    {
+      "id": "F16",
+      "thema": "Historie",
+      "aussage": "Marshmello-Konzert 2019: knapp 11 Mio. Spieler",
+      "wert": "~11.000.000",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Variety: Fortnite in-game Marshmello concert draws nearly 11 million players",
+          "url": "https://variety.com/2019/gaming/news/fortnite-in-game-marshmello-concert-draws-nearly-11-million-players-1203144953/"
+        },
+        {
+          "titel": "Wikipedia: Fortnite Marshmello concert",
+          "url": "https://en.wikipedia.org/wiki/Fortnite_Marshmello_concert"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Wert aus dem Variety-Titel. Exakte Zahl und Tagesdatum (2.2.2019) nicht live geprüft."
+    },
+    {
+      "id": "F17",
+      "thema": "Season",
+      "aussage": "Launch Treasure Hunters am 1.11.2026: ca. 4,5 bis 5 Mio. gleichzeitig, Warteschlange bis 12 Minuten",
+      "wert": "~4.500.000; Queue 12 min",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "TheGamer: Fortnite Treasure Hunters Season Had A Queue Because Of Pirate Ship Tokens",
+          "url": "https://www.thegamer.com/fortnite-treasure-hunters-one-piece-season-queue-pirate-ship-tokens/"
+        },
+        {
+          "titel": "CDKeyPrices: Pirate Shop Token crashes servers with 4.5M players",
+          "url": "https://cdkeyprices.com/news/fortnite-treasure-hunters-pirate-shop-token-crashes-servers-with-4-5m-players"
+        },
+        {
+          "titel": "Shane the Gamer: Pirate Shop ... as Players Near 5 Million",
+          "url": "https://www.shanethegamer.com/news/fortnites-pirate-shop-makes-the-item-shop-free-for-14-days-as-players-near-5-million/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Insider bzw. Fortnite-Bot"
+    },
+    {
+      "id": "F18",
+      "thema": "Season",
+      "aussage": "Durchschnittliche BR-Spielerzahl am Launch-Sonntag etwa das Vierfache des Vormonats",
+      "wert": "x4",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "TechBriefly: Fortnite player counts quadruple after One Piece season launch",
+          "url": "https://techbriefly.com/2026/11/03/fortnite-player-counts-quadruple-after-one-piece-season/"
+        },
+        {
+          "titel": "GameSpot: Epic Just Saved Fortnite-For Now, Anyway",
+          "url": "https://www.gamespot.com/articles/epic-just-saved-fortnite-for-now-anyway/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "F19",
+      "thema": "Season",
+      "aussage": "7.11.2026: 8.254.546 gleichzeitig, davon 4,47 Mio. im Battle Royale (BR-Anteil 54 %)",
+      "wert": "8.254.546 / 4.470.000",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "FN360 Fortnite Player Count",
+          "url": "https://fn360.gg/stats"
+        },
+        {
+          "titel": "turbosmurfs.gg: Fortnite Player Count 2026: Records and the November Surge",
+          "url": "https://turbosmurfs.gg/article/fortnite-player-count"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "F20",
+      "thema": "Season",
+      "aussage": "14.11.2026 (Treasure Hour): 9.564.240 gesamt (FN360/livecounts), 7.284.780 in Matches (FortCharts). Leaker: ca. 10 Mio., davon ca. 7 Mio. in der BR-Warteschlange",
+      "wert": "9.564.240 / 7.284.780",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "FN360 Fortnite Player Count",
+          "url": "https://fn360.gg/stats"
+        },
+        {
+          "titel": "livecounts.nl Fortnite Player Count",
+          "url": "https://livecounts.nl/fortnite-player-count/"
+        },
+        {
+          "titel": "FortCharts Player Count",
+          "url": "https://fortcharts.com/player-count"
+        },
+        {
+          "titel": "turbosmurfs.gg: Fortnite Player Count 2026: Records and the November Surge",
+          "url": "https://turbosmurfs.gg/article/fortnite-player-count"
+        },
+        {
+          "titel": "esports.gg: Fortnite Treasure Hour explained",
+          "url": "https://esports.gg/guides/fortnite/fortnite-pirate-hour-explained/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Höchster Season-Wert vor dem Finale"
+    },
+    {
+      "id": "F21",
+      "thema": "Season-Statistik",
+      "aussage": "Tagespeak gesamt 1.11. bis 4.12. (13 Tage mit Daten): Median 5,0 Mio., Mittel 5,2 Mio., Spanne 2,8 bis 9,6 Mio. Samstage im Mittel 7,8 Mio., Montag bis Donnerstag im Mittel 2,9 Mio.",
+      "wert": "Median 5,0 Mio.",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: rechnungen/agent5_spieler.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent5_spieler.py"
+        },
+        {
+          "titel": "FN360 Fortnite Player Count",
+          "url": "https://fn360.gg/stats"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Lückenhafte Daten aus Cache-Snippets"
+    },
+    {
+      "id": "F22",
+      "thema": "Season-Statistik",
+      "aussage": "Geschätzte BR-Tagespeaks: Werktag ca. 1,5 bis 2 Mio., Median-Tag 2,5 bis 3,5 Mio., Samstag oder Treasure Hour 4 bis 7 Mio., 5.12. mehr als 10 Mio.",
+      "wert": "2,5-3,5 Mio. (typisch)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: rechnungen/agent5_spieler.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent5_spieler.py"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "BR-Anteil 50 bis 70 % angenommen (belegt: 54 % am 7.11., ca. 70 % am 14.11.)"
+    },
+    {
+      "id": "F23",
+      "thema": "Metrik",
+      "aussage": "Anteil 'in Matches' am Online-Gesamtwert liegt bei 74 bis 79 %, stabil über Fortnite.GG, FN360 und FortCharts",
+      "wert": "0,74-0,79",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: rechnungen/agent5_spieler.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent5_spieler.py"
+        },
+        {
+          "titel": "Techtroduce: Fortnite Surpasses 15.6 Million Players Ahead of Live Event",
+          "url": "https://www.techtroduce.com/fortnite-15-million-players-out-of-time-event"
+        },
+        {
+          "titel": "FN360 Fortnite Player Count",
+          "url": "https://fn360.gg/stats"
+        },
+        {
+          "titel": "FortCharts Player Count",
+          "url": "https://fortcharts.com/player-count"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "F24",
+      "thema": "Modell",
+      "aussage": "Verschiedene Spieler in den finalen Treasure Hours (2 h). Alle Modi: ca. 27 bis 36 Mio. Nur BR: ca. 17 bis 36 Mio., zentral 20 bis 25 Mio.",
+      "wert": "BR zentral 20-25 Mio.",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: rechnungen/agent5_spieler.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent5_spieler.py"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "N = CCU_avg × (1 + T/S), S = 60 bis 180 min, BR-CCU 10 bis 12 Mio."
+    },
+    {
+      "id": "F25",
+      "thema": "Modell",
+      "aussage": "Verschiedene Spieler pro Tag: normaler Tag ca. 4 bis 7 × Peak-CCU; Event-Tag mit Downtime ca. 2,5 bis 4 × Peak-CCU. Für den 5.12.2026 (UTC-Tag) ca. 33 bis 104 Mio., zentral ca. 55 bis 60 Mio.",
+      "wert": "5.12.: ~55-60 Mio. (Spanne 33-104)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: rechnungen/agent5_spieler.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent5_spieler.py"
+        },
+        {
+          "titel": "livecounts.nl Fortnite Player Count",
+          "url": "https://livecounts.nl/fortnite-player-count/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Spielzeit pro Spieler (2 bis 4 h) und Tageskurve sind Annahmen. Das wäre möglicherweise auch ein neuer Tagesrekord (vorher 44,7 Mio.), von Epic nicht bestätigt."
+    },
+    {
+      "id": "F26",
+      "thema": "Kontext Token",
+      "aussage": "Dropchance laut Wikipedia: 1 zu 137.500 je Truhe, in den finalen 2 Stunden 1 zu 13.750. Epic hat keine offiziellen Chancen veröffentlicht",
+      "wert": "1:137.500 / 1:13.750",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "Wikipedia: Pirate Shop Token",
+          "url": "https://en.wikipedia.org/wiki/Pirate_Shop_Token"
+        },
+        {
+          "titel": "gameboost: How to Get Pirate Token in Fortnite",
+          "url": "https://gameboost.com/blog/fortnite-pirate-token"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Nicht Kernaufgabe von Agent 5"
+    }
+  ],
+  "rekord_zeitleiste": [
+    {
+      "datum": "2019-02-02",
+      "ereignis": "Marshmello-Konzert",
+      "gleichzeitig": 11000000,
+      "quelle_typ": "PRESSE",
+      "url": "https://variety.com/2019/gaming/news/fortnite-in-game-marshmello-concert-draws-nearly-11-million-players-1203144953/",
+      "anmerkung": "'nearly 11 million' (gerundet). Tagesdatum nicht live verifiziert, Jahr per URL belegt"
+    },
+    {
+      "datum": "2019-10-13",
+      "ereignis": "The End / Black Hole",
+      "gleichzeitig": null,
+      "quelle_typ": "PRESSE",
+      "url": "",
+      "anmerkung": "nicht belegt (Suchbudget erschöpft)"
+    },
+    {
+      "datum": "2020-04",
+      "ereignis": "Astronomical (Travis Scott)",
+      "gleichzeitig": null,
+      "quelle_typ": "PRESSE",
+      "url": "https://en.wikipedia.org/wiki/Astronomical_(Fortnite_event)",
+      "anmerkung": "Zahl nicht abrufbar"
+    },
+    {
+      "datum": "2020-12-01",
+      "ereignis": "The Devourer of Worlds (Galactus)",
+      "gleichzeitig": 15300000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://turbosmurfs.gg/article/fortnite-player-count",
+      "anmerkung": "Epic-Wert, über Sekundärquellen (auch businesstats.com)"
+    },
+    {
+      "datum": "2023-11-04",
+      "ereignis": "Kapitel 4 Season OG Start (44,7 Mio. Spieler AN EINEM TAG)",
+      "gleichzeitig": null,
+      "spieler_an_einem_tag": 44700000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://turbosmurfs.gg/article/fortnite-player-count",
+      "anmerkung": "Gleichzeitig-Peak nicht belegt"
+    },
+    {
+      "datum": "2023-12-02",
+      "ereignis": "The Big Bang (Eminem)",
+      "gleichzeitig": null,
+      "quelle_typ": "PRESSE",
+      "url": "",
+      "anmerkung": "nicht belegt (Suchbudget erschöpft)"
+    },
+    {
+      "datum": "2024-11-30",
+      "ereignis": "Remix: The Finale",
+      "gleichzeitig": 14343880,
+      "quelle_typ": "TRACKER",
+      "url": "https://fortnite.gg/player-count",
+      "anmerkung": "Fortnite.GG, Peak in Matches; teils 1.12.2024 genannt"
+    },
+    {
+      "datum": "2024-11-30",
+      "ereignis": "Remix: The Finale (Epic: 'mehr als 14 Mio.')",
+      "gleichzeitig": 14000000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://en.wikipedia.org/wiki/Chapter_2_Remix",
+      "anmerkung": "Untergrenze"
+    },
+    {
+      "datum": "2025",
+      "ereignis": "Finale Kapitel 6",
+      "gleichzeitig": null,
+      "quelle_typ": "PRESSE",
+      "url": "",
+      "anmerkung": "nicht belegt"
+    },
+    {
+      "datum": "2026-11-07",
+      "ereignis": "Treasure Hunters, 1. Samstag (Season-Hoch, kein Allzeitrekord)",
+      "gleichzeitig": 8254546,
+      "quelle_typ": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": "davon BR 4,47 Mio."
+    },
+    {
+      "datum": "2026-11-14",
+      "ereignis": "Treasure Hour (Season-Hoch vor dem Finale)",
+      "gleichzeitig": 9564240,
+      "quelle_typ": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": "in Matches 7.284.780 (FortCharts)"
+    },
+    {
+      "datum": "2026-12-05",
+      "ereignis": "Finale Treasure Hours, ca. 18:00 MEZ (alter Tracker-Rekord gebrochen)",
+      "gleichzeitig": 16000000,
+      "quelle_typ": "TRACKER",
+      "url": "https://x.com/HYPEX/status/2129256392506937658",
+      "anmerkung": "'16,000,000+' über HYPEX"
+    },
+    {
+      "datum": "2026-12-05",
+      "ereignis": "Out of Time / Drake-Konzert (Epic: mehr als 18 Mio. gleichzeitig im Konzert)",
+      "gleichzeitig": 18000000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+      "anmerkung": "Untergrenze; neuer offizieller Allzeitrekord (vorher 15,3 Mio.)"
+    },
+    {
+      "datum": "2026-12-05",
+      "ereignis": "Out of Time, ca. 20:20 MEZ (Fortnite.GG-Allzeit-Peak)",
+      "gleichzeitig": 19436387,
+      "quelle_typ": "TRACKER",
+      "url": "https://fortnite.gg/player-count",
+      "anmerkung": "neuer Tracker-Allzeitrekord (+35,5 %)"
+    }
+  ],
+  "verlauf_5_12": [
+    {
+      "zeit_mez": "01:00",
+      "spieler": 6113600,
+      "in_br": null,
+      "url": "https://livecounts.nl/fortnite-player-count/",
+      "label": "TRACKER",
+      "anmerkung": "24-h-Hoch 'at midnight UTC'. Zuordnung zum 5.12. unsicher"
+    },
+    {
+      "zeit_mez": "17:20",
+      "spieler": null,
+      "in_br": null,
+      "url": "https://www.vice.com/en/article/fortnite-final-treasure-hours-two-hours-pirate-token/",
+      "label": "PRESSE",
+      "anmerkung": "Start finale Treasure Hours (10x Token)"
+    },
+    {
+      "zeit_mez": "17:27",
+      "spieler": null,
+      "in_br": 10000000,
+      "url": "https://beebom.com/fortnite-servers-face-massive-outage-ahead-of-chapter-ending-live-event/",
+      "label": "PRESSE",
+      "anmerkung": "Ausfall beginnt; 'mehr als 10 Mio. in BR' (Herkunft unklar)"
+    },
+    {
+      "zeit_mez": "17:38",
+      "spieler": null,
+      "in_br": null,
+      "url": "https://www.nacionale.com/en/articles/is-fortnite-back-up-login-outage-fixed-out-of-time-event-december-5",
+      "label": "OFFIZIELL",
+      "anmerkung": "Ausfall behoben (11 min)"
+    },
+    {
+      "zeit_mez": "~17:45",
+      "spieler": 15631527,
+      "in_br": null,
+      "in_matches": 12274043,
+      "url": "https://www.techtroduce.com/fortnite-15-million-players-out-of-time-event",
+      "label": "TRACKER",
+      "anmerkung": "Uhrzeit erschlossen (vor 16-Mio.-Marke)"
+    },
+    {
+      "zeit_mez": "~18:00",
+      "spieler": 16000000,
+      "in_br": null,
+      "url": "https://x.com/HYPEX/status/2129256392506937658",
+      "label": "TRACKER",
+      "anmerkung": "'16,000,000+', 2 h vor dem Event"
+    },
+    {
+      "zeit_mez": "~18:30",
+      "spieler": 16932659,
+      "in_br": null,
+      "in_matches": 13300000,
+      "url": "https://egamersworld.com/fortnite/news/38972/fortnite-sets-new-player-count-record-with-nearly--Yd-Kik2BT",
+      "label": "TRACKER",
+      "anmerkung": "Uhrzeit erschlossen (vor dem Event); in Matches >13,3 Mio. als Tageshoch bis dahin"
+    },
+    {
+      "zeit_mez": "~19:00",
+      "spieler": 18000000,
+      "in_br": null,
+      "url": "https://beebom.com/fortnite-breaks-all-time-player-count-during-treasure-hours/amp/",
+      "label": "TRACKER",
+      "anmerkung": "'ca. 18 Mio. in den finalen Treasure Hours', Uhrzeit innerhalb 17:20-19:20 unklar"
+    },
+    {
+      "zeit_mez": "19:20",
+      "spieler": null,
+      "in_br": null,
+      "url": "https://www.vice.com/en/article/fortnite-final-treasure-hours-two-hours-pirate-token/",
+      "label": "PRESSE",
+      "anmerkung": "Treasure Hours enden; Event-Playlist öffnet"
+    },
+    {
+      "zeit_mez": "20:00",
+      "spieler": null,
+      "in_br": null,
+      "url": "https://egamersworld.com/fortnite/news/38972/fortnite-sets-new-player-count-record-with-nearly--Yd-Kik2BT",
+      "label": "PRESSE",
+      "anmerkung": "Out of Time beginnt"
+    },
+    {
+      "zeit_mez": "20:20",
+      "spieler": 19436387,
+      "in_br": null,
+      "url": "https://tech.yahoo.com/gaming/articles/fortnite-breaks-time-player-record-183334939.html",
+      "label": "TRACKER",
+      "anmerkung": "Allzeit-Peak (Fortnite.GG), 1:20 PM CT"
+    },
+    {
+      "zeit_mez": "20:00-20:40",
+      "spieler": 18000000,
+      "in_br": null,
+      "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+      "label": "OFFIZIELL",
+      "anmerkung": "Epic: mehr als 18 Mio. gleichzeitig im Konzert"
+    },
+    {
+      "zeit_mez": "21:37",
+      "spieler": 0,
+      "in_br": 0,
+      "url": "https://www.nacionale.com/en/articles/fortnite-downtime-extended-when-will-servers-be-back-v44-00-7-07-pm-et",
+      "label": "OFFIZIELL",
+      "anmerkung": "v44.00-Downtime beginnt (20:37 UTC)"
+    },
+    {
+      "zeit_mez": "01:07 (6.12.)",
+      "spieler": null,
+      "in_br": null,
+      "url": "https://www.nacionale.com/en/articles/fortnite-downtime-extended-when-will-servers-be-back-v44-00-7-07-pm-et",
+      "label": "OFFIZIELL",
+      "anmerkung": "geplantes Ende der Downtime nach Verlängerung (00:07 UTC)"
+    }
+  ],
+  "season_tagespeaks": [
+    {
+      "datum": "2026-11-01",
+      "wochentag": "So",
+      "peak_gesamt": 4500000,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "LEAK",
+      "url": "https://www.thegamer.com/fortnite-treasure-hunters-one-piece-season-queue-pirate-ship-tokens/",
+      "anmerkung": "ca. 4,5 bis 5 Mio.; Queue 12 min; BR-Durchschnitt das Vierfache des Vormonats (TechBriefly)"
+    },
+    {
+      "datum": "2026-11-07",
+      "wochentag": "Sa",
+      "peak_gesamt": 8254546,
+      "peak_in_matches": null,
+      "peak_br": 4470000,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": "BR-Wert via turbosmurfs"
+    },
+    {
+      "datum": "2026-11-11",
+      "wochentag": "Mi",
+      "peak_gesamt": null,
+      "peak_in_matches": 3132744,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fortcharts.com/player-count",
+      "anmerkung": "FortCharts"
+    },
+    {
+      "datum": "2026-11-13",
+      "wochentag": "Fr",
+      "peak_gesamt": null,
+      "peak_in_matches": 3203597,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fortcharts.com/player-count",
+      "anmerkung": "FortCharts"
+    },
+    {
+      "datum": "2026-11-14",
+      "wochentag": "Sa",
+      "peak_gesamt": 9564240,
+      "peak_in_matches": 7284780,
+      "peak_br": 7000000,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": "Treasure Hour; BR ~7 Mio. 'queuing' = LEAK"
+    },
+    {
+      "datum": "2026-11-15",
+      "wochentag": "So",
+      "peak_gesamt": 6009925,
+      "peak_in_matches": 4437357,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": "in Matches: FortCharts"
+    },
+    {
+      "datum": "2026-11-16",
+      "wochentag": "Mo",
+      "peak_gesamt": null,
+      "peak_in_matches": 2390849,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fortcharts.com/player-count",
+      "anmerkung": "Tag nicht vollständig erfasst (Untergrenze)"
+    },
+    {
+      "datum": "2026-11-21",
+      "wochentag": "Sa",
+      "peak_gesamt": 6446456,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-11-22",
+      "wochentag": "So",
+      "peak_gesamt": 4335487,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-11-24",
+      "wochentag": "Di",
+      "peak_gesamt": 2864233,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-11-25",
+      "wochentag": "Mi",
+      "peak_gesamt": 3154951,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-11-26",
+      "wochentag": "Do",
+      "peak_gesamt": 2933340,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-11-27",
+      "wochentag": "Fr",
+      "peak_gesamt": 3490114,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-11-28",
+      "wochentag": "Sa",
+      "peak_gesamt": 6827862,
+      "peak_in_matches": 5240024,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-11-29",
+      "wochentag": "So",
+      "peak_gesamt": 4995142,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-11-30",
+      "wochentag": "Mo",
+      "peak_gesamt": 2762303,
+      "peak_in_matches": null,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": ""
+    },
+    {
+      "datum": "2026-12-04",
+      "wochentag": "Fr",
+      "peak_gesamt": 6107278,
+      "peak_in_matches": 4580000,
+      "peak_br": null,
+      "label": "TRACKER",
+      "url": "https://fn360.gg/stats",
+      "anmerkung": "in Matches ca. 4,58 Mio."
+    },
+    {
+      "datum": "2026-12-05",
+      "wochentag": "Sa",
+      "peak_gesamt": 19436387,
+      "peak_in_matches": null,
+      "peak_br": 10000000,
+      "label": "TRACKER",
+      "url": "https://fortnite.gg/player-count",
+      "anmerkung": "Fortnite.GG (andere Tracker-Quelle als die Season-Werte); BR '>10 Mio.' laut Beebom"
+    }
+  ],
+  "modell": {
+    "fenster": "N(T) ≈ CCU_avg × (1 + T/S)",
+    "tag": "DAU ≈ CCU_avg × 24 h / Spielzeit_pro_Spieler",
+    "faktoren": {
+      "2h_fenster": "1,7-3 × mittlere CCU (zentral ~2)",
+      "normaler_tag": "4-7 × Peak-CCU",
+      "event_tag_mit_downtime": "2,5-4 × Peak-CCU"
+    },
+    "ergebnisse": {
+      "treasure_hours_5_12_alle_modi": "27-36 Mio.",
+      "treasure_hours_5_12_nur_br": "17-36 Mio., zentral 20-25 Mio.",
+      "dau_5_12": "33-104 Mio., zentral ~55-60 Mio."
+    },
+    "label": "SCHÄTZUNG"
+  }
+}
