@@ -1,0 +1,1000 @@
+{
+  "meta": {
+    "agent": "Agent 1 – Token-Regeln & Fristen",
+    "stand": "2026-12-06T00:35+01:00",
+    "hinweis": "Nur Websuche-Auszüge (WebFetch auf alle Hosts blockiert, Suchbudget erschöpft). Unzuverlässig/SEO: rosenberryrooms.com, ofzenandcomputing.com, beatcopgame.com, pirateshoptoken.org, spritechecklist.org, two-minute-drill.com, tier1settings.com, theclick.gg, gamertagmythras.com; Interessenkonflikt (Account-/Boosting-Händler): accountshark.net, skycoach.gg, u7buy.com, gameboost.com, timesaver.gg, exitlag.com, noping.com, playhub.com."
+  },
+  "fakten": [
+    {
+      "id": "R01",
+      "thema": "Regeln",
+      "aussage": "Nach Aktivierung können 14 Tage lang Item-Shop-Angebote, die sonst V-Bucks kosten, kostenlos geclaimt werden.",
+      "wert": "14 Tage, V-Bucks-Shop-Angebote",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "Dot Esports: Fortnite Pirate Shop Access free skins",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        },
+        {
+          "titel": "Shacknews: How the Pirate Shop works in Fortnite",
+          "url": "https://shacknews.com/article/151225/how-the-pirate-shop-works-in-fortnite"
+        },
+        {
+          "titel": "Push Square: Fortnite's Pirate Shop unlocks the entire Item Shop for free",
+          "url": "https://pushsquare.com/news/2026/11/fortnites-pirate-shop-unlocks-the-entire-item-shop-for-free"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Kein Epic-Hilfeartikel zu den Token-Regeln gefunden; WebFetch auf epicgames.com/fortnite.com blockiert."
+    },
+    {
+      "id": "R02",
+      "thema": "Regeln",
+      "aussage": "Echtgeld-Angebote (Starter Packs, Echtgeld-Bundles, V-Bucks-Pakete) sind nicht enthalten.",
+      "wert": "ausgeschlossen",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "Dot Esports: Fortnite Pirate Shop Access free skins",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Laut Suchauszügen deckt der Token nur V-Bucks-Angebote ab; Ausschluss von Echtgeld in einer Quelle explizit."
+    },
+    {
+      "id": "R03",
+      "thema": "Regeln",
+      "aussage": "Verschenken (Gifting) ist mit dem Token nicht möglich.",
+      "wert": "ausgeschlossen",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "IBTimes AU: Pirate Shop Token ... and Your Squad Gets It Too",
+          "url": "https://www.ibtimes.com.au/fortnite-pirate-shop-token-free-item-shop-rewards-1877730"
+        },
+        {
+          "titel": "GodisaGeek: Treasure Hunt Chests Can Hand Out Two Free Item Shop Windows",
+          "url": "https://godisageek.com/2026/11/fortnite-chests-free-item-shop/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "R04",
+      "thema": "Regeln",
+      "aussage": "Battle Pass / Pass-Stufen / Pass-Belohnungen sind nicht enthalten.",
+      "wert": "ausgeschlossen",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "Dot Esports: Fortnite Pirate Shop Access free skins",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "R05",
+      "thema": "Regeln",
+      "aussage": "Bereits besessene Sidekicks können nicht (erneut) geclaimt werden; ein allgemeines Sidekick-Limit wurde nicht gefunden.",
+      "wert": "bereits besessene Sidekicks ausgeschlossen",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "Dot Esports: Fortnite Pirate Shop Access free skins",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        },
+        {
+          "titel": "Beebom: Fortnite Pirate Shop Explained",
+          "url": "https://beebom.com/fortnite-pirate-shop-guide/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Aussage stammt aus einer Suchzusammenfassung, konkrete Quelle nicht eindeutig zuordenbar."
+    },
+    {
+      "id": "R06",
+      "thema": "Regeln",
+      "aussage": "Fortnite Crew (Echtgeld-Abo) ist vermutlich nicht enthalten.",
+      "wert": "vermutlich ausgeschlossen",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Abgeleitet: Crew ist kein V-Bucks-Shop-Angebot."
+    },
+    {
+      "id": "R07",
+      "thema": "Regeln",
+      "aussage": "LEGO-, Musik-/Jam-Track-, Auto-, Instrumenten-, Emote- und andere Cosmetics sind vermutlich enthalten, sofern sie im Item Shop für V-Bucks angeboten werden; keine explizite Bestätigung je Kategorie.",
+      "wert": "vermutlich enthalten",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Dot Esports: Fortnite Pirate Shop Access free skins",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        },
+        {
+          "titel": "GamesRadar: almost unlimited free skins ... for 14 days",
+          "url": "https://gamesradar.com/games/fortnite/as-gta-6-looms-fortnite-breaks-the-emergency-glass-almost-unlimited-free-skins-emotes-and-more-for-14-days-but-youll-basically-have-to-win-the-lottery-to-get-them"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "R08",
+      "thema": "Regeln",
+      "aussage": "Geclaimte Items bleiben dauerhaft im Spind, auch nach Ablauf der 14 Tage.",
+      "wert": "dauerhaft",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "timesaver.gg (Boosting-Anbieter): Fortnite Pirate Shop (zitiert In-Game-Screenshot von Beebom)",
+          "url": "https://timesaver.gg/blog/fortnite-pirate-shop"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "R09",
+      "thema": "Regeln",
+      "aussage": "Die Aktivierung füllt den Spind nicht automatisch; jedes Item muss einzeln im Shop geclaimt werden, solange es angeboten wird (täglich Shop prüfen).",
+      "wert": "manuell pro Item",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dot Esports: Fortnite Pirate Shop Access free skins",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        },
+        {
+          "titel": "Shacknews: How the Pirate Shop works in Fortnite",
+          "url": "https://shacknews.com/article/151225/how-the-pirate-shop-works-in-fortnite"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "R10",
+      "thema": "Regeln",
+      "aussage": "Kein Tages- oder Stücklimit gefunden; Medien sprechen von 'unlimited' bzw. 'almost unlimited'.",
+      "wert": "kein Limit bekannt",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Shacknews: How the Pirate Shop works in Fortnite",
+          "url": "https://shacknews.com/article/151225/how-the-pirate-shop-works-in-fortnite"
+        },
+        {
+          "titel": "GamesRadar: almost unlimited free skins ... for 14 days",
+          "url": "https://gamesradar.com/games/fortnite/as-gta-6-looms-fortnite-breaks-the-emergency-glass-almost-unlimited-free-skins-emotes-and-more-for-14-days-but-youll-basically-have-to-win-the-lottery-to-get-them"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "R11",
+      "thema": "Regeln",
+      "aussage": "Zur Rückerstattung geclaimter Items wurde nichts gefunden; mangels gezahlter V-Bucks vermutlich keine V-Bucks-Erstattung.",
+      "wert": "unbekannt",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "R12",
+      "thema": "Regeln",
+      "aussage": "Der Token ist an den Account gebunden, der ihn gefunden hat, und nicht übertragbar; Claims gelten vermutlich plattformübergreifend.",
+      "wert": "accountgebunden",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Player.One: Fortnite's Rare Pirate Token Is Fueling Account Scams",
+          "url": "https://www.player.one/fortnites-rare-pirate-token-fueling-account-scams-164421"
+        },
+        {
+          "titel": "Beebom: Fortnite Responds to Pirate Shop Token Scams",
+          "url": "https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Cross-Platform-Gültigkeit ist eigene Ableitung (Fortnite-Spind ist accountweit)."
+    },
+    {
+      "id": "R13",
+      "thema": "Regeln",
+      "aussage": "Epic (X, 03.11.2026): Account-Käufe mit Token bzw. Farm-Tools sind Betrug; 'every player has equal opportunity to find Pirate Shop Access', Token kommt 'from chests like any other'.",
+      "wert": "Scam-Warnung",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Beebom: Fortnite Responds to Pirate Shop Token Scams",
+          "url": "https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/"
+        },
+        {
+          "titel": "Player.One: Fortnite's Rare Pirate Token Is Fueling Account Scams",
+          "url": "https://www.player.one/fortnites-rare-pirate-token-fueling-account-scams-164421"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Original-X-Post nicht direkt eingesehen; Wortlaut über Presse."
+    },
+    {
+      "id": "R14",
+      "thema": "Regeln",
+      "aussage": "Epic (25.11.2026) entzieht per Cheating erlangten Pirate Shop Access bzw. Gratis-Cosmetics; per Squad Fill zugeloste Mitspieler von Cheatern werden nicht bestraft.",
+      "wert": "Entzug bei Cheating",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "MassivelyOP: Fortnite takes a hardline stance against players trying to cheat (25.11.2026)",
+          "url": "https://massivelyop.com/2026/11/25/fortnite-takes-a-hardline-stance-against-players-trying-to-cheat-their-way-to-a-valuable-in-game-token/"
+        },
+        {
+          "titel": "GameRiv: Fortnite Bans Pirate Shop Token Cheaters and Removes Their Free Cosmetics",
+          "url": "https://gameriv.com/fortnite-bans-pirate-shop-token-cheaters-and-removes-their-free-cosmetics/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Gibt ein Epic-Statement wieder; Primärquelle nicht eingesehen."
+    },
+    {
+      "id": "R15",
+      "thema": "Bonus",
+      "aussage": "Wer Pirate Shop Access innerhalb der Aktion (01.11.–05.12.2026, Stichtag 05.12. 20:00 UTC = 21:00 MEZ) aktiviert, erhält die Outfits Treasure Hunter Hope und Gilded Treasure Hunter Hope; Gutschrift bis zu 72 h.",
+      "wert": "Stichtag 05.12.2026 21:00 MEZ",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Hilfe: Fortnite V-Bucks Top Up Reward promotion",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/akce-s-odmenou-za-dobiti-v-bucks-ve-fortnite-a25860492"
+        },
+        {
+          "titel": "Epic Community: Get V-Bucks, Unlock Treasure Hunter Hope!",
+          "url": "https://communities.epicgames.com/thread/get-v-bucks-unlock-treasure-hunter-hope/BAIO"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Volltext nicht abrufbar, Aussage aus Suchauszügen der Epic-Seiten."
+    },
+    {
+      "id": "R16",
+      "thema": "Bonus",
+      "aussage": "Der Nutzer (Aktivierung 05.12. ca. 19:25 MEZ = 18:25 UTC) liegt 1 h 35 min vor dem Stichtag und sollte beide Hope-Outfits bis spätestens ca. Di 08.12.2026 19:25–21:00 MEZ erhalten.",
+      "wert": "bis Di 08.12.2026 ca. 21:00 MEZ",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Epic Hilfe: Fortnite V-Bucks Top Up Reward promotion",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/akce-s-odmenou-za-dobiti-v-bucks-ve-fortnite-a25860492"
+        },
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Falls nicht erhalten: Epic-Support kontaktieren."
+    },
+    {
+      "id": "F01",
+      "thema": "Fristen 2026",
+      "aussage": "In-Game-Text: 'Your 2026 Pirate Shop must be activated by: Dec 15, 2026, 6 PM GMT-6' – dies ist eine Aktivierungsfrist (Start), kein Fenster-Ende.",
+      "wert": "Mi 16.12.2026 01:00 MEZ (= 16.12. 00:00 UTC = 15.12. 19:00 EST)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "timesaver.gg (Boosting-Anbieter): Fortnite Pirate Shop (zitiert In-Game-Screenshot von Beebom)",
+          "url": "https://timesaver.gg/blog/fortnite-pirate-shop"
+        },
+        {
+          "titel": "Beebom: How Much Longer Is the Pirate Token in Fortnite?",
+          "url": "https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/"
+        },
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Screenshot von Beebom, über timesaver.gg-Suchauszug zitiert."
+    },
+    {
+      "id": "F02",
+      "thema": "Fristen 2026",
+      "aussage": "Presseangabe 'Dec 15, 2026, 7 PM ET' ist identisch mit der Screenshot-Frist.",
+      "wert": "Mi 16.12.2026 01:00 MEZ",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Beebom: How Much Longer Is the Pirate Token in Fortnite?",
+          "url": "https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/"
+        },
+        {
+          "titel": "The Spike: When is the Pirate Token leaving Fortnite?",
+          "url": "https://www.thespike.gg/fortnite/beginner-guides/pirate-token-leaving-fortnite-date"
+        },
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "F03",
+      "thema": "Fristen 2026",
+      "aussage": "Angabe 'Mi 16.12.2026 19 Uhr EST' entspricht Do 17.12.2026 01:00 MEZ und liegt 24 h nach der In-Game-Frist; wahrscheinlich Umrechnungsfehler.",
+      "wert": "Do 17.12.2026 01:00 MEZ (vermutlich falsch)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Bewertung: In-Game-Screenshot glaubwürdiger."
+    },
+    {
+      "id": "F04",
+      "thema": "Fristen 2026",
+      "aussage": "Der 14-Tage-Timer startet erst beim Klick auf Aktivieren; im Spiel wird ein Countdown angezeigt.",
+      "wert": "Start = Aktivierungsklick",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "timesaver.gg (Boosting-Anbieter): Fortnite Pirate Shop (zitiert In-Game-Screenshot von Beebom)",
+          "url": "https://timesaver.gg/blog/fortnite-pirate-shop"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "F05",
+      "thema": "Fristen 2026",
+      "aussage": "Beebom: Aktivierung bis 15.12. 7 PM ET ergibt Gratis-Cosmetics 'until December 31' – die 14 Tage laufen also über die Aktivierungsfrist hinaus (keine Kappung).",
+      "wert": "keine Kappung am 15./16.12.",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Beebom: How Much Longer Is the Pirate Token in Fortnite?",
+          "url": "https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Rechnerisch endet eine Aktivierung genau zur Frist am 30.12.2026 01:00 MEZ, nicht am 31.12. (Beebom wohl gerundet)."
+    },
+    {
+      "id": "F06",
+      "thema": "Fristen 2026",
+      "aussage": "Fenster-Ende des Nutzers bei exakt 14×24 h ab Aktivierung (05.12.2026 ca. 19:25 MEZ); keine Zeitumstellung dazwischen.",
+      "wert": "Sa 19.12.2026 ca. 19:25 MEZ (18:25 UTC)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        },
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "timesaver.gg (Boosting-Anbieter): Fortnite Pirate Shop (zitiert In-Game-Screenshot von Beebom)",
+          "url": "https://timesaver.gg/blog/fortnite-pirate-shop"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Wahrscheinlichstes Szenario; In-Game-Countdown ist maßgeblich."
+    },
+    {
+      "id": "F07",
+      "thema": "Fristen 2026",
+      "aussage": "Alternative Fenster-Enden: aufgerundet auf Shop-Reset bzw. konservativ 14 Shop-Tage inkl. Aktivierungstag.",
+      "wert": "B: So 20.12.2026 01:00 MEZ; C: Sa 19.12.2026 01:00 MEZ",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Nicht belegt; als Planungspuffer C (19.12. 01:00 MEZ) verwenden."
+    },
+    {
+      "id": "F08",
+      "thema": "Fristen 2026",
+      "aussage": "Kappung des Nutzer-Fensters durch globales Datum 16.12.2026 01:00 MEZ ist unwahrscheinlich.",
+      "wert": "unwahrscheinlich",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "timesaver.gg (Boosting-Anbieter): Fortnite Pirate Shop (zitiert In-Game-Screenshot von Beebom)",
+          "url": "https://timesaver.gg/blog/fortnite-pirate-shop"
+        },
+        {
+          "titel": "Beebom: How Much Longer Is the Pirate Token in Fortnite?",
+          "url": "https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "F09",
+      "thema": "Fristen 2026",
+      "aussage": "Item-Shop-Reset täglich ca. 00:00 UTC = 01:00 MEZ; einzelne Angebote können aber eigene Ablaufzeiten haben.",
+      "wert": "01:00 MEZ (Näherung)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "EarlyGame: The End Of Predictable Item Shop Resets",
+          "url": "https://earlygame.com/general-news/end-predictable-item-shop-resets"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "F10",
+      "thema": "Fristen 2026",
+      "aussage": "Theoretisch spätestes Ende eines 2026-Fensters (Aktivierung genau zur Frist).",
+      "wert": "Mi 30.12.2026 01:00 MEZ",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "J01",
+      "thema": "2027",
+      "aussage": "Jeder Fund ergibt zwei Aktivierungen: eine 2026, eine 2027 (laut zitiertem In-Game-Text 'once in 2026 and once in 2027').",
+      "wert": "2 Aktivierungen",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "IBTimes AU: Pirate Shop Token ... and Your Squad Gets It Too",
+          "url": "https://www.ibtimes.com.au/fortnite-pirate-shop-token-free-item-shop-rewards-1877730"
+        },
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "Dot Esports: Fortnite Pirate Shop Access free skins",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "J02",
+      "thema": "2027",
+      "aussage": "2027-Aktivierungszeitraum laut Presse 01.01.2027 bis 15.12.2027.",
+      "wert": "01.01.–15.12.2027",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dot Esports: Fortnite Pirate Shop Access free skins",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        },
+        {
+          "titel": "GodisaGeek: Treasure Hunt Chests Can Hand Out Two Free Item Shop Windows",
+          "url": "https://godisageek.com/2026/11/fortnite-chests-free-item-shop/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Uhrzeiten nicht veröffentlicht gefunden."
+    },
+    {
+      "id": "J03",
+      "thema": "2027",
+      "aussage": "Mögliche Startzeitpunkte 01.01.2027 je nach Zeitbasis.",
+      "wert": "00:00 UTC = 01:00 MEZ; 00:00 ET = 06:00 MEZ; 00:00 MEZ lokal",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "J04",
+      "thema": "2027",
+      "aussage": "Analog zu 2026 vermutliche 2027-Aktivierungsfrist 15.12.2027 7 PM ET.",
+      "wert": "Do 16.12.2027 01:00 MEZ",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "J05",
+      "thema": "2027",
+      "aussage": "Analog zu 2026 laufen die 14 Tage vermutlich über die Frist hinaus; spätestes Ende bei Aktivierung zur Frist.",
+      "wert": "Do 30.12.2027 01:00 MEZ",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        },
+        {
+          "titel": "Beebom: How Much Longer Is the Pirate Token in Fortnite?",
+          "url": "https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "J06",
+      "thema": "2027",
+      "aussage": "Aktivierung erfolgt selbst per Klick; Tag innerhalb des Zeitraums frei wählbar.",
+      "wert": "frei wählbar",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "timesaver.gg (Boosting-Anbieter): Fortnite Pirate Shop (zitiert In-Game-Screenshot von Beebom)",
+          "url": "https://timesaver.gg/blog/fortnite-pirate-shop"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "J07",
+      "thema": "2027",
+      "aussage": "Läuft ein 2027-Fenster über eine Zeitumstellung (28.03./31.10.2027), verschiebt sich die Berliner Uhrzeit des Endes um ±1 h (bei exakt 336 h).",
+      "wert": "±1 h",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "J08",
+      "thema": "2027",
+      "aussage": "2027-Aktivierung bleibt am Account; bei Cheating/Account-Sperre droht Verlust; keine offiziellen Nutzungsbedingungen gefunden.",
+      "wert": "accountgebunden",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Player.One: Fortnite's Rare Pirate Token Is Fueling Account Scams",
+          "url": "https://www.player.one/fortnites-rare-pirate-token-fueling-account-scams-164421"
+        },
+        {
+          "titel": "MassivelyOP: Fortnite takes a hardline stance against players trying to cheat (25.11.2026)",
+          "url": "https://massivelyop.com/2026/11/25/fortnite-takes-a-hardline-stance-against-players-trying-to-cheat-their-way-to-a-valuable-in-game-token/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "D01",
+      "thema": "Drop-Raten",
+      "aussage": "Pirate Shop Access: 1:137.500 pro geöffneter Kiste in einem normalen Match; Raten seit Season-Start konstant außer in Treasure Hours.",
+      "wert": "1:137.500",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Hilfe: What are the drop rates of treasure in chests in Fortnite Battle Royale's Pirate Treasure event",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627"
+        },
+        {
+          "titel": "GGRecon: Pirate Shop Access drop rate is 1 in 137,500",
+          "url": "https://www.ggrecon.com/articles/fortnite-pirate-shop-access-drop-rate/"
+        },
+        {
+          "titel": "GameRiv: Fortnite Reveals Official Treasure Drop Rates",
+          "url": "https://gameriv.com/fortnite-reveals-official-treasure-drop-rates-and-the-odds-are-insane/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "D02",
+      "thema": "Drop-Raten",
+      "aussage": "Treasure Hours laut Epic-Hilfe: Pirate Shop Access 1,5x (Gold Outfit 7,5x, Vehicle & Decal 10x); künftige Treasure Hours könnten höher sein.",
+      "wert": "1,5x ≈ 1:91.667",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Hilfe: What are the drop rates of treasure in chests in Fortnite Battle Royale's Pirate Treasure event",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "D03",
+      "thema": "Drop-Raten",
+      "aussage": "Community-Quote ~1:700.000 hat keine offizielle Quelle und ist durch Epics Angabe überholt (≈5,1x seltener).",
+      "wert": "1:700.000 (unbelegt)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Player.One: Fortnite's Rare Pirate Token Is Fueling Account Scams",
+          "url": "https://www.player.one/fortnites-rare-pirate-token-fueling-account-scams-164421"
+        },
+        {
+          "titel": "Beebom: Fortnite Responds to Pirate Shop Token Scams",
+          "url": "https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Als unzuverlässig markiert."
+    },
+    {
+      "id": "D04",
+      "thema": "Drop-Raten",
+      "aussage": "Erste Treasure Hour 07.11.2026: 1,5x (GameRiv) vs. 2,0x (Esportnow/Playnews; Abendsession 21–23 Uhr ET = 08.11. 03:00–05:00 MEZ).",
+      "wert": "1,5x wahrscheinlicher",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "GameRiv: Fortnite Reveals Official Treasure Drop Rates",
+          "url": "https://gameriv.com/fortnite-reveals-official-treasure-drop-rates-and-the-odds-are-insane/"
+        },
+        {
+          "titel": "Playnews: Pirate Shop Access odds 1 in 137,500 per chest, boosted in Treasure Hours",
+          "url": "https://www.playnews.gg/en/news/fortnite-pirate-shop-access-odds-1-in-137-500-per-chest-2x-in-treasure-hours"
+        },
+        {
+          "titel": "Esportnow: Fortnite's last Treasure Hours boosts Pirate Shop tokens 10x",
+          "url": "https://esportnow.gg/games/news/fortnites-last-treasure-hours-is-here-and-it-boosts-pirate-shop-tokens-10x"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Playnews fand keinen Epic-Post für 2x."
+    },
+    {
+      "id": "D05",
+      "thema": "Drop-Raten",
+      "aussage": "Treasure Hours 'Cursed' am 14.11.2026 (Epic-Community-Thread), Multiplikator unbekannt.",
+      "wert": "unbekannt",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Community: Treasure Hours: Cursed - November 14",
+          "url": "https://communities.epicgames.com/thread/treasure-hours-cursed-november-14/hPrI"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Thread nur als Suchtreffer gesehen."
+    },
+    {
+      "id": "D06",
+      "thema": "Drop-Raten",
+      "aussage": "Mindestens eine Treasure-Hours-Session lief ohne Pirate-Shop-Boost.",
+      "wert": "1x",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "InGameNews: Treasure Hours live without Pirate Shop token boosts",
+          "url": "https://ingamenews.com/gaming-news/fortnite-treasure-hours-are-live-now-without-pirate-shop-token-boosts/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Datum unbekannt."
+    },
+    {
+      "id": "D07",
+      "thema": "Drop-Raten",
+      "aussage": "Golden Week ab 28.11.2026: Chance auf irgendein Schatz-Item pro Kiste von 1:62 auf 1:21 (ohne besessene Duplikate); Treasure Hours 28.11.: Pirate Shop Access 1,5x.",
+      "wert": "1:21 (Schätze allgemein); PSA 1,5x",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Community: Golden Week Starts November 28",
+          "url": "https://communities.epicgames.com/thread/golden-week-starts-november-28/MuNA"
+        },
+        {
+          "titel": "Epic Community: Treasure Hours: Gold (28.11.)",
+          "url": "https://communities.epicgames.com/thread/treasure-hours-gold-november-28/fS9y"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Aus Suchauszügen der Epic-Community-Threads."
+    },
+    {
+      "id": "D08",
+      "thema": "Drop-Raten",
+      "aussage": "Finale Treasure Hours 05.12.2026: Pirate Shop Access 10x (≈1:13.750), Gold-Fahrzeuge 10x, Gold-Outfits 20x (10x × 2x Golden Week).",
+      "wert": "10x = 1:13.750",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Beebom: Fortnite Boosts Pirate Token Drop Rate 10x Right Before Live Event",
+          "url": "https://beebom.com/fortnite-pirate-token-10x-drop-rate-saturday/"
+        },
+        {
+          "titel": "KeenGamer: Fortnite players can farm Pirate tokens faster with new 10x drop rate boost",
+          "url": "https://www.keengamer.com/articles/news/fortnite-players-can-farm-pirate-tokens-faster-with-new-10x-drop-rate-boost/"
+        },
+        {
+          "titel": "esports.gg: Fortnite Special Treasure Hour odds",
+          "url": "https://esports.gg/news/fortnite/fortnite-special-treasure-hour-odds/"
+        },
+        {
+          "titel": "Digg: final Treasure Hours 10x",
+          "url": "https://digg.com/gaming/2p4r04bm"
+        },
+        {
+          "titel": "Esportnow: Fortnite's last Treasure Hours boosts Pirate Shop tokens 10x",
+          "url": "https://esportnow.gg/games/news/fortnites-last-treasure-hours-is-here-and-it-boosts-pirate-shop-tokens-10x"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Epic (fortnite.com) bestätigt qualitativ 'highest boosts of the season'; Beebom beruft sich auf offiziellen X-Account, Esportnow auf Leaker."
+    },
+    {
+      "id": "D09",
+      "thema": "Drop-Raten",
+      "aussage": "Zeitfenster finale Treasure Hours 05.12.2026.",
+      "wert": "Start 17:20 MEZ (11:20 ET) oder 17:00 MEZ (11:00 ET); Ende 19:20 MEZ (13:20 ET)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Digg: final Treasure Hours 10x",
+          "url": "https://digg.com/gaming/2p4r04bm"
+        },
+        {
+          "titel": "KeenGamer: Fortnite players can farm Pirate tokens faster with new 10x drop rate boost",
+          "url": "https://www.keengamer.com/articles/news/fortnite-players-can-farm-pirate-tokens-faster-with-new-10x-drop-rate-boost/"
+        },
+        {
+          "titel": "esports.gg: Fortnite Special Treasure Hour odds",
+          "url": "https://esports.gg/news/fortnite/fortnite-special-treasure-hour-odds/"
+        },
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Startzeit widersprüchlich; Ende übereinstimmend."
+    },
+    {
+      "id": "D10",
+      "thema": "Drop-Raten",
+      "aussage": "'Captain's Days' o. ä. Events: in keiner Quelle gefunden.",
+      "wert": "nicht belegt",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "D11",
+      "thema": "Drop-Ende",
+      "aussage": "Out of Time: Doors 1:20 PM ET (19:20 MEZ), Start 2 PM ET (20:00 MEZ); ab Pre-Show alle anderen By-Epic-Playlists nicht verfügbar.",
+      "wert": "BR geschlossen ab 05.12.2026 19:20 MEZ",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "fortnite.com News: Out of Time Chapter Finale Event (28.11.2026)",
+          "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "D12",
+      "thema": "Drop-Ende",
+      "aussage": "Treasure Hunters endete mit dem Live-Event am 05.12.2026; danach Chapter-8-Downtime; letzter möglicher Token-Fund ca. 19:20 MEZ.",
+      "wert": "05.12.2026 ca. 19:20 MEZ",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "fortnite.com News: Out of Time Chapter Finale Event (28.11.2026)",
+          "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"
+        },
+        {
+          "titel": "Beebom: How Much Longer Is the Pirate Token in Fortnite?",
+          "url": "https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/"
+        },
+        {
+          "titel": "The Spike: When is the Pirate Token leaving Fortnite?",
+          "url": "https://www.thespike.gg/fortnite/beginner-guides/pirate-token-leaving-fortnite-date"
+        },
+        {
+          "titel": "Prima Games: When Does The Pirate Access Token Leave Fortnite?",
+          "url": "https://primagames.com/gaming/when-does-the-pirate-access-token-leave-fortnite-end-date-reward-details"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Ob laufende Matches noch beendet werden konnten, unbekannt."
+    },
+    {
+      "id": "D13",
+      "thema": "Drop-Ende",
+      "aussage": "Serverausfall am 05.12.2026: keine Meldung gefunden (Suchbudget erschöpft, @FortniteStatus nicht geprüft).",
+      "wert": "offen",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "D14",
+      "thema": "Squad",
+      "aussage": "Findet ein Spieler in Duo/Trio/Squad den Token, erhält das ganze Team Zugang.",
+      "wert": "ganzes Team",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "IBTimes AU: Pirate Shop Token ... and Your Squad Gets It Too",
+          "url": "https://www.ibtimes.com.au/fortnite-pirate-shop-token-free-item-shop-rewards-1877730"
+        },
+        {
+          "titel": "Dexerto: Fortnite adds rare reward that makes entire Item Shop free for 14 days, but there's limits",
+          "url": "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"
+        },
+        {
+          "titel": "GodisaGeek: Treasure Hunt Chests Can Hand Out Two Free Item Shop Windows",
+          "url": "https://godisageek.com/2026/11/fortnite-chests-free-item-shop/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Indirekt gestützt durch Epics Squad-Fill-Aussage (25.11.) und Golden-Week-Post ('for your squad'). Ob tote/eliminierte Mitspieler profitieren: offen."
+    },
+    {
+      "id": "D15",
+      "thema": "Kisten/Modi",
+      "aussage": "Token droppt aus normalen Kisten ('each chest opened in a normal match'; 'from chests like any other'); 'nur Treasure Hunt Chests' ist vermutlich ungenau.",
+      "wert": "normale Kisten in BR",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Hilfe: What are the drop rates of treasure in chests in Fortnite Battle Royale's Pirate Treasure event",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627"
+        },
+        {
+          "titel": "Beebom: Fortnite Responds to Pirate Shop Token Scams",
+          "url": "https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "D16",
+      "thema": "Kisten/Modi",
+      "aussage": "Ob Zero Build, Reload oder Ranked zählen, ist nicht belegt.",
+      "wert": "offen",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "D17",
+      "thema": "Drop-Raten",
+      "aussage": "Die Nutzerquote 1:13.750 entspricht exakt der 10x-Rate; Aktivierung 5 min nach Ende der finalen Treasure Hours.",
+      "wert": "konsistent",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        },
+        {
+          "titel": "KeenGamer: Fortnite players can farm Pirate tokens faster with new 10x drop rate boost",
+          "url": "https://www.keengamer.com/articles/news/fortnite-players-can-farm-pirate-tokens-faster-with-new-10x-drop-rate-boost/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "D18",
+      "thema": "Drop-Raten",
+      "aussage": "Kisten für 50 % Fundchance: normal ≈95.307, 1,5x ≈63.538, 10x ≈9.530.",
+      "wert": "s. Wert",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung: agent1_zeiten.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent1_zeiten.py"
+        },
+        {
+          "titel": "Epic Hilfe: What are the drop rates of treasure in chests in Fortnite Battle Royale's Pirate Treasure event",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "Z01",
+      "thema": "Fundzahlen",
+      "aussage": "Keine offiziellen Epic-Zahlen zur Anzahl gefundener Tokens gefunden; Medien nennen nur Marktpreise (eBay-Accounts bis 10.000 USD).",
+      "wert": "keine",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Dexerto: Pirate coin hunt sparks paid carries, AFK tools and a $10,000 eBay listing",
+          "url": "https://www.dexerto.com/fortnite/fortnites-ultra-rare-pirate-coin-hunt-sparks-paid-carries-afk-tools-and-a-10000-ebay-listing-3424507/"
+        },
+        {
+          "titel": "TweakTown: accounts with token selling on eBay for $10,000",
+          "url": "https://tweaktown.com/news/114514/fortnites-pirate-shop-token-is-so-rare-that-accounts-with-one-are-reportedly-selling-on-ebay-for-dollars10000"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "erstellt": "2026-12-06T00:35+01:00",
+  "modellformel": "Halter = Saettigung( Summe_i N_i * c_i/10 * T_i * s_i * p_basis * mult_i * m_squad ) ; m_squad = Summe_mod anteil_mod*(1+(k_mod-1)*f_bleib)",
+  "zeit": {
+    "season_minuten": 49220.0,
+    "normal_minuten": 47960.0
+  },
+  "parameter_basis": {
+    "p_basis": 7.272727272727272e-06,
+    "N_normal": 1300000.0,
+    "N_th_nachmittag": 4000000.0,
+    "N_th_abend": 2800000.0,
+    "N_dez4": 4000000.0,
+    "N_finale": 11000000.0,
+    "c_normal": 4.0,
+    "c_th": 6.0,
+    "c_finale": 9.0,
+    "s_normal": 0.98,
+    "s_th": 0.97,
+    "s_finale": 0.85,
+    "anteil_normal": [
+      0.2,
+      0.25,
+      0.15,
+      0.4
+    ],
+    "anteil_boost": [
+      0.12,
+      0.22,
+      0.16,
+      0.5
+    ],
+    "k_modus": [
+      1.0,
+      1.95,
+      2.8,
+      3.5
+    ],
+    "f_bleib": 0.85,
+    "mult_nov14_abend": 1.5,
+    "U_vor_finale": 60000000.0,
+    "kappa_vor_finale": 0.4,
+    "S_finale_min": 90.0,
+    "kappa_finale": 1.0,
+    "ueberlapp_anreicherung": 2.5
+  },
+  "mc_verteilungen_p10_p90": {
+    "N_normal": [
+      800000.0,
+      2100000.0
+    ],
+    "N_th_nachmittag": [
+      2600000.0,
+      6200000.0
+    ],
+    "N_th_abend": [
+      1800000.0,
+      4400000.0
+    ],
+    "N_dez4": [
+      2600000.0,
+      6200000.0
+    ],
+    "N_finale": [
+      8800000.0,
+      13750000.0
+    ],
+    "c_normal": [
+      2.3,
+      7.0
+    ],
+    "c_th": [
+      3.5,
+      10.3
+    ],
+    "c_finale": [
+      5.2,
+      15.6
+    ],
+    "U_vor_finale": [
+      40000000.0,
+      90000000.0
+    ]
+  },
+  "basis": {
+    "m_squad_normal": 2.281375,
+    "m_squad_boost": 2.48495,
+    "empfaenger_normal": 405510.93856,
+    "empfaenger_samstag_th": 55030.781009454535,
+    "empfaenger_dez4": 22719.129774545454,
+    "empfaenger_finale_linear": 182494.728,
+    "halter_vor_finale": 476557.11630782747,
+    "halter_finale": 180251.88580422685,
+    "U_finale": 14666666.666666666,
+    "ueberlapp": 0.019856546512826145,
+    "halter_gesamt": 653229.822157558,
+    "kisten_gesamt": 27768904000.0,
+    "funde_gesamt": 282476.8
+  },
+  "phasen": [
+    {
+      "name": "normal (1.11.-5.12., ohne Boost-Fenster)",
+      "typ": "normal",
+      "minuten": 47960.0,
+      "mult": 1.0,
+      "N": 1300000.0,
+      "c": 4.0,
+      "s": 0.98,
+      "m": 2.2814,
+      "kisten": 24440416000.0,
+      "funde": 177748.48,
+      "empfaenger": 405510.9386
+    },
+    {
+      "name": "Sa 07.11. 2-4 PM ET, 1,5x",
+      "typ": "th_nachmittag",
+      "minuten": 120,
+      "mult": 1.5,
+      "N": 4000000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 279360000.0,
+      "funde": 3047.5636,
+      "empfaenger": 7573.0433,
+      "start_mez": "Sat 07.11. 20:00 MEZ"
+    },
+    {
+      "name": "Sa 07.11. 9-11 PM ET, 2x (Vice/Pocket Tactics)",
+      "typ": "th_abend",
+      "minuten": 120,
+      "mult": 2.0,
+      "N": 2800000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 195552000.0,
+      "funde": 2844.3927,
+      "empfaenger": 7068.1737,
+      "start_mez": "Sun 08.11. 03:00 MEZ"
+    },
+    {
+      "name": "Sa 14.11. 2-4 PM ET, 1,5x",
+      "typ": "th_nachmittag",
+      "minuten": 120,
+      "mult": 1.5,
+      "N": 4000000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 279360000.0,
+      "funde": 3047.5636,
+      "empfaenger": 7573.0433,
+      "start_mez": "Sat 14.11. 20:00 MEZ"
+    },
+    {
+      "name": "Sa 14.11. 9-11 PM ET, 1,5x oder 2x (MC: 50/50)",
+      "typ": "th_abend",
+      "minuten": 120,
+      "mult": 1.5,
+      "N": 2800000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 195552000.0,
+      "funde": 2133.2945,
+      "empfaenger": 5301.1303,
+      "start_mez": "Sun 15.11. 03:00 MEZ"
+    },
+    {
+      "name": "Sa 21.11. 2-4 PM ET, 1,5x",
+      "typ": "th_nachmittag",
+      "minuten": 120,
+      "mult": 1.5,
+      "N": 4000000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 279360000.0,
+      "funde": 3047.5636,
+      "empfaenger": 7573.0433,
+      "start_mez": "Sat 21.11. 20:00 MEZ"
+    },
+    {
+      "name": "Sa 21.11. 9-11 PM ET, 2x (Vice)",
+      "typ": "th_abend",
+      "minuten": 120,
+      "mult": 2.0,
+      "N": 2800000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 195552000.0,
+      "funde": 2844.3927,
+      "empfaenger": 7068.1737,
+      "start_mez": "Sun 22.11. 03:00 MEZ"
+    },
+    {
+      "name": "Sa 28.11. Golden Week, 1,5x",
+      "typ": "th_nachmittag",
+      "minuten": 120,
+      "mult": 1.5,
+      "N": 4000000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 279360000.0,
+      "funde": 3047.5636,
+      "empfaenger": 7573.0433,
+      "start_mez": "Sat 28.11. 20:00 MEZ"
+    },
+    {
+      "name": "Sa 28.11. Golden Week, 1,5x",
+      "typ": "th_abend",
+      "minuten": 120,
+      "mult": 1.5,
+      "N": 2800000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 195552000.0,
+      "funde": 2133.2945,
+      "empfaenger": 5301.1303,
+      "start_mez": "Sun 29.11. 03:00 MEZ"
+    },
+    {
+      "name": "Fr 04.12. 6-9 PM ET Ueberraschung, 3x (Vice, HYPEX)",
+      "typ": "dez4",
+      "minuten": 180,
+      "mult": 3.0,
+      "N": 4000000.0,
+      "c": 6.0,
+      "s": 0.97,
+      "m": 2.4849,
+      "kisten": 419040000.0,
+      "funde": 9142.6909,
+      "empfaenger": 22719.1298,
+      "start_mez": "Sat 05.12. 00:00 MEZ"
+    },
+    {
+      "name": "Sa 05.12. 11:20 AM-1:20 PM ET, 10x",
+      "typ": "finale",
+      "minuten": 120,
+      "mult": 10.0,
+      "N": 11000000.0,
+      "c": 9.0,
+      "s": 0.85,
+      "m": 2.4849,
+      "kisten": 1009800000.0,
+      "funde": 73440.0,
+      "empfaenger": 182494.728,
+      "start_mez": "Sat 05.12. 17:20 MEZ"
+    }
+  ],
+  "sensitivitaet": {
+    "c_pro_10min": [
+      3,
+      5,
+      10,
+      20,
+      35
+    ],
+    "N_finale": [
+      8000000.0,
+      10000000.0,
+      12000000.0,
+      14000000.0
+    ],
+    "finale": [
+      [
+        44058,
+        55073,
+        66088,
+        77102
+      ],
+      [
+        73229,
+        91536,
+        109844,
+        128151
+      ],
+      [
+        145459,
+        181824,
+        218189,
+        254554
+      ],
+      [
+        287005,
+        358756,
+        430508,
+        502259
+      ],
+      [
+        492324,
+        615405,
+        738486,
+        861567
+      ]
+    ],
+    "gesamt": [
+      [
+        519741,
+        530537,
+        541332,
+        552128
+      ],
+      [
+        548332,
+        566276,
+        584220,
+        602163
+      ],
+      [
+        619128,
+        654771,
+        690414,
+        726057
+      ],
+      [
+        757863,
+        828190,
+        898516,
+        968843
+      ],
+      [
+        959105,
+        1079742,
+        1200379,
+        1321016
+      ]
+    ],
+    "finale_nutzerannahmen": [
+      [
+        82913,
+        103642,
+        124370,
+        145099
+      ],
+      [
+        137241,
+        171551,
+        205861,
+        240172
+      ],
+      [
+        269852,
+        337316,
+        404779,
+        472242
+      ],
+      [
+        522094,
+        652617,
+        783141,
+        913664
+      ],
+      [
+        871030,
+        1088788,
+        1306546,
+        1524303
+      ]
+    ]
+  },
+  "montecarlo": {
+    "laeufe": 200000,
+    "seed": 20261205,
+    "normal_linear": {
+      "p10": 182796.8368277969,
+      "p50": 384578.5072482097,
+      "p90": 812774.7215033136,
+      "mittel": 456361.0393224289
+    },
+    "samstag_th_linear": {
+      "p10": 27204.605371681508,
+      "p50": 53274.76330560347,
+      "p90": 104078.55820275334,
+      "mittel": 61087.46889704803
+    },
+    "dez4_linear": {
+      "p10": 10580.702892572463,
+      "p50": 21300.023747875726,
+      "p90": 43107.00373539237,
+      "mittel": 24784.445938579796
+    },
+    "halter_vor_finale": {
+      "p10": 233591.2896526678,
+      "p50": 459731.7620161859,
+      "p90": 913049.7500886952,
+      "mittel": 531184.6121563208
+    },
+    "halter_finale": {
+      "p10": 88253.32937942675,
+      "p50": 162850.67104566394,
+      "p90": 299999.4756244905,
+      "mittel": 182336.51286399388
+    },
+    "halter_gesamt": {
+      "p10": 345615.8662182076,
+      "p50": 631281.3023686751,
+      "p90": 1161298.3784074814,
+      "mittel": 707646.1865906406
+    },
+    "anteil_finale_an_gesamt": {
+      "p10": 0.15636998470063573,
+      "p50": 0.2564831951767375,
+      "p90": 0.3858181257232519,
+      "mittel": 0.2652367408961948
+    },
+    "m_squad_boost": {
+      "p10": 2.10037254967964,
+      "p50": 2.3767559496447195,
+      "p90": 2.6626209774622858,
+      "mittel": 2.3801562031549404
+    }
+  },
+  "nutzer_rechnung": {
+    "kisten_pro_spieler": 420.0,
+    "kisten_pro_squad": 1680.0,
+    "lambda_linear": 0.12218181818181818,
+    "p_squad_exakt": 0.1150164850938381,
+    "p_squad_poisson": 0.11501255293470847,
+    "jeder_n_te_squad_linear": 8.18452380952381,
+    "jeder_n_te_squad_exakt": 8.69440584264189,
+    "halter_10mio_linear": 1221818.1818181819,
+    "halter_10mio_exakt": 1150164.8509383812,
+    "halter_10mio_wenn_35_pro_squad": 300847.3342151397,
+    "korrekturschritte": [
+      [
+        "Nutzerannahmen (35/10 Min., volle 4er-Squads, 10 Mio. x 2 h, kein Ausfall)",
+        1150125
+      ],
+      [
+        "+ Kisten realistisch: 9.0/10 Min. statt 35",
+        309298
+      ],
+      [
+        "+ Modusmix Solo/Duo/Trio/Squad, Squads nicht immer voll",
+        213453
+      ],
+      [
+        "+ nur 85% der Mitspieler noch im Match",
+        193289
+      ],
+      [
+        "+ Serverstoerung (Faktor 0.85)",
+        164536
+      ],
+      [
+        "+ Ø 11 Mio. in BR statt 10 Mio.",
+        180989
+      ],
+      [
+        "+ Rotation/Heterogenitaet (Saettigung)",
+        180252
+      ]
+    ]
+  },
+  "checks": {
+    "typical_gamer_lambda_basis": 1.4340363636363636,
+    "typical_gamer_p_kein_token_bis_197k": 0.23834493123008585,
+    "typical_gamer_lambda_700k": 0.28168571428571426,
+    "typical_gamer_kisten_pro_h_8h_tag": [
+      970,
+      659
+    ],
+    "typical_gamer_pro_10min_zaehler_8h_tag": [
+      161.7,
+      109.8
+    ],
+    "typical_gamer_pro_10min_pro_spieler_wenn_squadzaehler_8h_tag": [
+      40.4,
+      27.5
+    ],
+    "typical_gamer_kisten_pro_h_12h_tag": [
+      647,
+      439
+    ],
+    "typical_gamer_pro_10min_zaehler_12h_tag": [
+      107.8,
+      73.2
+    ],
+    "typical_gamer_pro_10min_pro_spieler_wenn_squadzaehler_12h_tag": [
+      26.9,
+      18.3
+    ],
+    "typical_gamer_p_kein_token_wenn_zaehler_nur_eigene": 0.003227183658206921,
+    "modell_bis_26_11": 348056.9462145455,
+    "modell_pro_normalem_tag": 12175.474385454547,
+    "beebom_implizierte_kisten_pro_tag_bei_1zu137500": 60270670.100268476,
+    "beebom_implizierte_c_pro_10min_bei_1zu137500": 0.32195870780057945,
+    "beebom_implizierte_kisten_pro_tag_bei_1zu700000": 306832502.3286395,
+    "beebom_implizierte_c_pro_10min_bei_1zu700000": 1.6390625124393137,
+    "szenario_1zu700000": {
+      "halter_vor_finale": 94664.24653432614,
+      "halter_finale": 35759.77731917031,
+      "halter_gesamt": 130282.97500449001
+    },
+    "kisten_pro_match_noetig_bei_35_pro_10min_und_14min_zyklus": 4900.0,
+    "kisten_pro_match_noetig_bei_9_pro_10min_und_14min_zyklus": 1260.0
+  }
+}
