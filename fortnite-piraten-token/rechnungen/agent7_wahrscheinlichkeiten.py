@@ -504,6 +504,11 @@ Q = {
 }
 
 
+def dp(x):
+    """Prozent im deutschen Format, z. B. 0.7617 -> '76,2 %'."""
+    return f"{100*x:.1f} %".replace(".", ",")
+
+
 def qs(*keys):
     return [Q[k] for k in keys]
 
@@ -608,14 +613,14 @@ fakten = [
                  "verpasste Squad-Funde am 19.11. und 29.11.; VICE: >97.000 Kisten ohne Fund (Mitte Nov.).",
          wert="65.000 / >97.000 ohne eigenen Fund", label="PRESSE",
          quellen=qs("dexerto_tg", "esportsgg_tg", "vice_drop_rates", "tiktok_xen"), vertrauen="mittel",
-         anmerkung=f"P(kein Fund in 65.000 | Basis) = {tgb['basis_1x']['meilensteine_p_kein_fund']['8.11._ca_65000_ohne_eigenen_Fund']:.1%}; "
-                   f"in 97.000: {tgb['basis_1x']['meilensteine_p_kein_fund']['Mitte_Nov_ueber_97000_ohne_Fund']:.1%} - beides unauffällig."),
+         anmerkung=f"P(kein Fund in 65.000 | Basis) = {dp(tgb['basis_1x']['meilensteine_p_kein_fund']['8.11._ca_65000_ohne_eigenen_Fund'])}; "
+                   f"in 97.000: {dp(tgb['basis_1x']['meilensteine_p_kein_fund']['Mitte_Nov_ueber_97000_ohne_Fund'])} - beides unauffällig."),
     dict(id="T04_tg_wahrscheinlichkeit", thema="Typical Gamer",
          aussage="P(mind. 1 Fund in 197.180 Kisten) je Quote.",
-         wert="; ".join(f"{q['name']}: {tgb[q['id']]['p_mind_1_bei_197180']:.1%}" for q in QUOTEN),
+         wert="; ".join(f"{q['name']}: {dp(tgb[q['id']]['p_mind_1_bei_197180'])}" for q in QUOTEN),
          label="SCHÄTZUNG", quellen=qs("agent7_py"), vertrauen="hoch",
-         anmerkung=f"Unter Epics Basisquote fanden {tgb['basis_1x']['p_mind_1_bei_197180']:.1%} aller Jäger früher -> er lag im "
-                   f"Pech-Bereich (nur {tgb['basis_1x']['p_kein_fund_197180']:.1%} brauchen so lange oder länger), aber nicht "
+         anmerkung=f"Unter Epics Basisquote fanden {dp(tgb['basis_1x']['p_mind_1_bei_197180'])} aller Jäger früher -> er lag im "
+                   f"Pech-Bereich (nur {dp(tgb['basis_1x']['p_kein_fund_197180'])} brauchen so lange oder länger), aber nicht "
                    f"extrem. Erwartete Funde: {tgb['basis_1x']['erwartete_funde_197180']:.2f}."),
     dict(id="T05_tg_evidenz", thema="Typical Gamer",
          aussage="Was verrät sein Ergebnis über die wahre Quote? Likelihood-Verhältnis (erster Fund bei 197.180) "
