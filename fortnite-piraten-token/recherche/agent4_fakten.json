@@ -1,0 +1,613 @@
+{
+  "fakten": [
+    {
+      "id": "a4-01",
+      "thema": "Shop-Reset",
+      "aussage": "Täglicher Item-Shop-Reset um 00:00 UTC",
+      "wert": "01:00 MEZ (Winter)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "allthings.how – Item Shop Reset Time",
+          "url": "https://allthings.how/fortnite-item-shop-reset-time-daily-refresh-in-your-time-zone/"
+        },
+        {
+          "titel": "esports.net – Item Shop change time",
+          "url": "https://www.esports.net/news/fortnite/fortnite-item-shop-change-time/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Mehrere Quellen übereinstimmend; im Sommer 02:00 MESZ"
+    },
+    {
+      "id": "a4-02",
+      "thema": "Event",
+      "aussage": "Out of Time Chapter-7-Finale",
+      "wert": "Sa 05.12.2026 20:00 MEZ (Pre-Show 19:20)",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "fortnite.com – Out of Time Chapter Finale Event",
+          "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Nur per Suchtreffer gesehen (WebFetch blockiert)"
+    },
+    {
+      "id": "a4-03",
+      "thema": "Downtime",
+      "aussage": "v44.00-Wartung (Fortnite Infinite) laut Epic-Statusseite",
+      "wert": "05.12. 21:37 – 06.12. 01:07 MEZ",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Games Public Status",
+          "url": "https://status.epicgames.com/"
+        },
+        {
+          "titel": "nacionale.com – downtime extended 7:07 pm ET",
+          "url": "https://www.nacionale.com/en/articles/fortnite-downtime-extended-when-will-servers-be-back-v44-00-7-07-pm-et"
+        },
+        {
+          "titel": "sureno.ai – Fortnite Downtime",
+          "url": "https://sureno.ai/news/2026-12-05/fortnite-downtime-when-servers-will-be-back-up-for-new-season"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Frühere Angabe Ende 00:37 MEZ; Statusseite hat Vorrang"
+    },
+    {
+      "id": "a4-04",
+      "thema": "Season",
+      "aussage": "Neue Season nach Treasure Hunters: Fortnite Infinite (Chapter 8) Season 1, Karte Barrier Bay, v44.00",
+      "wert": "Start 05./06.12.2026",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Communities – v44.00 Update Notes",
+          "url": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80"
+        },
+        {
+          "titel": "GameSpot – Everything New In Fortnite Infinite",
+          "url": "https://www.gamespot.com/articles/everything-new-in-fortnite-infinite-chapter-8/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "a4-05",
+      "thema": "Battle Pass",
+      "aussage": "Infinite-S1-Battle-Pass: Rosie, Aria, Asher, Brite Warden, Peely Warden, Shakira, Vexx, Doomsday Thor (nicht per Token)",
+      "wert": "8 Skins",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "VICE – Full Fortnite Infinite Battle Pass",
+          "url": "https://www.vice.com/en/article/fortnite-infinite-season-1-battle-pass-skins-and-styles/"
+        },
+        {
+          "titel": "Destructoid – Infinite BP skins",
+          "url": "https://www.destructoid.com/all-fortnite-infinite-chapter-8-battle-pass-skins/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Battle Pass vom Token ausgeschlossen"
+    },
+    {
+      "id": "a4-06",
+      "thema": "Token-Fenster",
+      "aussage": "Fensterende bei 14×24 h ab Aktivierung 05.12. 19:25 MEZ (Variante A)",
+      "wert": "Sa 19.12.2026 19:25 MEZ",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "agent4_zeiten.py",
+          "url": "rechnungen/agent4_zeiten.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Letzter Shop-Reset im Fenster: 19.12. 01:00 MEZ; 15 Shop-Rotationen berührt; von Agent 1 als wahrscheinlichstes Szenario bestätigt"
+    },
+    {
+      "id": "a4-07",
+      "thema": "Token-Fenster",
+      "aussage": "Mögliche globale Kappung (Variante B) 15./16.12.",
+      "wert": "16.12. 00:59 MEZ bis 17.12. 05:59 MEZ je nach Auslegung",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "claimcodes.gg – Deadline 15.12.",
+          "url": "https://claimcodes.gg/blog/fortnite-pirate-shop/"
+        },
+        {
+          "titel": "GamesRadar – Pirate Shop Token",
+          "url": "https://www.gamesradar.com/games/fortnite/fortnite-pirate-shop-token/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Agent 1 (agent1_regeln_fristen.md): 15.12. ist Aktivierungsfrist (Dec 15, 6 PM GMT-6 = 16.12. 01:00 MEZ), Kappung unwahrscheinlich; konservativ wichtigste Claims bis 19.12. 01:00 MEZ. Bei B fiele Winterfest raus."
+    },
+    {
+      "id": "a4-08",
+      "thema": "Shop",
+      "aussage": "Lil Uzi Vert (2 Outfits je 1.500, Bundle 3.200, 3 Jam-Tracks) bis 12.12. im Shop",
+      "wert": "seit 13.11. bis 12.12.2026",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg – Lil Uzi Vert until December 12",
+          "url": "https://itemshop.gg/news/lil-uzi-vert-reaches-the-fortnite-item-shop-for-the-first-time-two-outfits-a-3-200-v-bucks-bundle-and-three-jam-tracks-until-december-12"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Sofort am 06.12. holen"
+    },
+    {
+      "id": "a4-09",
+      "thema": "Shop",
+      "aussage": "Drake (Captain X): 2 Bundles, 3 Outfits, Mikrofon, Jam-Track nach v44.00-Downtime",
+      "wert": "05./06.12.2026",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "FN_Assist via ShiinaBR",
+          "url": "https://x.com/FN_Assist/status/2129306595494383926"
+        },
+        {
+          "titel": "theclick.gg – Drake skins",
+          "url": "https://www.theclick.gg/fortnite-drake-skins/"
+        },
+        {
+          "titel": "fortnitetools – Drake Captain X",
+          "url": "https://www.fortnitetools.com/leaks/fortnite-drake-captain-x"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Preise unbestätigt"
+    },
+    {
+      "id": "a4-10",
+      "thema": "Sidekick",
+      "aussage": "The Elf on the Shelf – Scout Elf Sidekick (anpassbar, + Spitzhacke, Emote)",
+      "wert": "ab 05.12.2026; Preis unbestätigt (Schätzung 1.200–1.500)",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "GameSpot – Elf On A Shelf",
+          "url": "https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/"
+        },
+        {
+          "titel": "Bleeding Cool",
+          "url": "https://bleedingcool.com/games/elf-on-the-shelf-is-coming-to-fortnite-as-a-sidekick/"
+        },
+        {
+          "titel": "playday.one 03.12.2026",
+          "url": "https://playday.one/2026/12/03/the-elf-on-the-shelf-arrives-in-fortnite-this-week/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Offiziell = Partner-Ankündigung (Lumistella), per Presse"
+    },
+    {
+      "id": "a4-11",
+      "thema": "Shop",
+      "aussage": "hololive Shirakami Fubuki & Usada Pekora + 4 Jam-Tracks",
+      "wert": "06.12.2026 ab 01:00 MEZ",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "FNLK Release Dates",
+          "url": "https://x.com/FortniteFNLK/status/2128965829450690713"
+        },
+        {
+          "titel": "fortnitetools – hololive",
+          "url": "https://www.fortnitetools.com/leaks/hololive-fubuki-pekora-fortnite-collab"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Teaser der VTuber am 02.12."
+    },
+    {
+      "id": "a4-12",
+      "thema": "Shop",
+      "aussage": "Chill Vibez Pack (Rückkehr nach ~1000 Tagen), Starterpaket mit Echtgeld",
+      "wert": "07.12.2026",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "Threads rinoa_snow",
+          "url": "https://www.threads.com/@rinoa_snow/post/Dgd7jTSkZRx/upcoming-fortnite-shops-dec-elf-on-the-shelf-dec-fubuki-pekora-dec-chill-vibez/"
+        },
+        {
+          "titel": "FNLK",
+          "url": "https://x.com/FortniteFNLK/status/2128567672677769620"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Echtgeld-Angebote vermutlich vom Token ausgeschlossen"
+    },
+    {
+      "id": "a4-13",
+      "thema": "Shop/Sidekick",
+      "aussage": "Game of Thrones Skin + Direwolf Pup Sidekick (1.500 V-Bucks, 6 Stile)",
+      "wert": "08.12.2026",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "FNLK",
+          "url": "https://x.com/FortniteFNLK/status/2128965829450690713"
+        },
+        {
+          "titel": "Fortnite Wiki – Direwolf Pup",
+          "url": "https://fortnite.weirdgloop.org/w/Direwolf_Pup"
+        },
+        {
+          "titel": "beebom – Direwolf Pup",
+          "url": "https://beebom.com/how-to-get-direwolf-pup-sidekick-in-fortnite/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Direwolf Pup bisher nur 22.–29.08.2026"
+    },
+    {
+      "id": "a4-14",
+      "thema": "Shop",
+      "aussage": "Doki Doki Literature Club seit 27.11.; Ende 04.12. oder evtl. 09.12.",
+      "wert": "27.11.–04.12. (09.12.?)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Gamers Heroes – DDLC live",
+          "url": "https://www.gamersheroes.com/gaming-news/doki-doki-literature-club-x-fortnite-outfits-live/"
+        },
+        {
+          "titel": "Noisy Pixel – DDLC",
+          "url": "https://noisypixel.net/doki-doki-literature-club-fortnite-crossover/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Verlängerung auf 09.12. nur einzelne Leak-Notiz"
+    },
+    {
+      "id": "a4-15",
+      "thema": "Twitch",
+      "aussage": "Gilded Buccaneer Jones gratis per Twitch-Drops",
+      "wert": "05.12. 15:00 – 07.12. 15:00 MEZ",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "FNLK",
+          "url": "https://x.com/FortniteFNLK/status/2128965829450690713"
+        },
+        {
+          "titel": "fixgamingchannel – Out of Time",
+          "url": "https://www.fixgamingchannel.com/fortnite-live-event-time-out-of-time/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Nicht Token-bezogen, aber gratis"
+    },
+    {
+      "id": "a4-16",
+      "thema": "Shop",
+      "aussage": "Undatierte Dezember-Leaks: Hello Neighbor, Metal Sonic, Ken Karson, League of Legends, Night Lotus, Porsche 911 Turbo RLE",
+      "wert": "Dezember 2026, ohne Tag",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "FNLK",
+          "url": "https://x.com/FortniteFNLK/status/2128261710041567396"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Nur ~10 von 97 Einträgen datiert"
+    },
+    {
+      "id": "a4-17",
+      "thema": "Update",
+      "aussage": "v44.10 Zieltermin laut Epic-Staff-Forumspost",
+      "wert": "Do 17.12.2026",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "unplayed.gg – Winterfest 2026",
+          "url": "https://unplayed.gg/blog/fortnite-winterfest-2026"
+        },
+        {
+          "titel": "swikblog – Winterfest 2026",
+          "url": "https://swikblog.com/fortnite-winterfest-2026-release-date/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Widerspruch: alte Trello-Roadmap 10.12. (t-minuscountdown/beebom) – überholt"
+    },
+    {
+      "id": "a4-18",
+      "thema": "Event",
+      "aussage": "Winterfest 2026 17.12.2026 – 07.01.2027 mit 2 Gratis-Skins (Namen unbekannt) und weiteren Geschenken",
+      "wert": "17.12.2026",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "esportnow.gg – Winterfest 2026",
+          "url": "https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks"
+        },
+        {
+          "titel": "gamsgo – Winterfest 2026",
+          "url": "https://www.gamsgo.com/blog/fortnite-winterfest-2026"
+        },
+        {
+          "titel": "theclick.gg – Lobby",
+          "url": "https://www.theclick.gg/fortnite-winterfest-2026-lobby/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "HYPEX: am 05.11. in Playtesting"
+    },
+    {
+      "id": "a4-19",
+      "thema": "Kollab",
+      "aussage": "Avengers: Doomsday – Thor (BP), Cyclops (Bezug offen), Doctor Doom/Gambit nur Leak; Kinostart 18.12.2026 (Vorwissen)",
+      "wert": "um 17./18.12. mögliche Shop-Items",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "GameSpot",
+          "url": "https://www.gamespot.com/articles/everything-new-in-fortnite-infinite-chapter-8/"
+        },
+        {
+          "titel": "happygamer – Doctor Doom Leak",
+          "url": "https://happygamer.com/fortnite-avengers-doomsday-doctor-doom-skin-leak-191098/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Kinostart nicht live verifiziert"
+    },
+    {
+      "id": "a4-20",
+      "thema": "Sidekick-Regel",
+      "aussage": "Token erlaubt meist berichtet nur 1 Gratis-Sidekick (Gegenposition VICE: je 1 Kopie)",
+      "wert": "1 Sidekick",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "fortnitetools – Pirate Shop Access",
+          "url": "https://www.fortnitetools.com/guides/how-to/how-to-get-pirate-shop-access-fortnite"
+        },
+        {
+          "titel": "islanddispatch – korrigiert",
+          "url": "https://islanddispatch.co.uk/articles/fortnite-pirate-shop-token-how-to-get/"
+        },
+        {
+          "titel": "VICE – Gegenposition",
+          "url": "https://www.vice.com/en/article/fortnite-pirate-shop-token-how-to-get/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Ingame-Text prüfen"
+    },
+    {
+      "id": "a4-21",
+      "thema": "Sidekick",
+      "aussage": "Sidekick-Preise meist 1.000–1.800 V-Bucks; SpongeBob mit 1.800 am teuersten, 2025 im Winterfest-Shop",
+      "wert": "1.000–1.800",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "ofzenandcomputing – Sidekicks",
+          "url": "https://www.ofzenandcomputing.com/all-fortnite-sidekicks-list/"
+        },
+        {
+          "titel": "esports.net – Tierlist",
+          "url": "https://www.esports.net/wiki/guides/fortnite-sidekicks-tier-list"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "SpongeBob-Rückkehr 2026 nicht geleakt"
+    },
+    {
+      "id": "a4-22",
+      "thema": "Shop-Statistik",
+      "aussage": "Shop am 04.12.: 288 Angebote (61 neu, 57 verlassen bald), 131 Jam-Tracks, Wert 350.800 V-Bucks",
+      "wert": "288 Angebote",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "FireMonkey 04.12.2026",
+          "url": "https://x.com/FireMonkey/status/2128640679287152724"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": ""
+    },
+    {
+      "id": "a4-23",
+      "thema": "Autos/LEGO",
+      "aussage": "Karosserien per Token unklar (claimcodes: ja); LEGO-Pass neu ab 05.12. (Pässe vermutlich ausgeschlossen)",
+      "wert": "unklar",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "claimcodes.gg",
+          "url": "https://claimcodes.gg/blog/fortnite-pirate-shop/"
+        },
+        {
+          "titel": "dotesports – Pirate Shop Access",
+          "url": "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Testweise prüfen ob 0 V-Bucks angezeigt"
+    },
+    {
+      "id": "a4-24",
+      "thema": "Recherche-Grenze",
+      "aussage": "Websuch-Budget erschöpft, WebFetch für alle Quellen gesperrt; Shop-Leaks ab 09.12. und 2027-Leaks nicht recherchiert",
+      "wert": "-",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "hoch",
+      "anmerkung": "Nachrecherche in neuer Runde empfohlen"
+    }
+  ],
+  "tagesplan": [
+    {
+      "datum": "2026-12-06",
+      "wochentag": "So",
+      "erwartet": "Drake-Bundles, hololive Fubuki/Pekora + Jam-Tracks, Scout Elf (Sidekick), Lil Uzi Vert (bis 12.12.), evtl. DDLC/Suisei; Server ab ca. 01:07 MEZ",
+      "prioritaet": 3,
+      "label": "LEAK/PRESSE",
+      "quelle": "FNLK, FN_Assist, GameSpot, itemshop.gg"
+    },
+    {
+      "datum": "2026-12-07",
+      "wochentag": "Mo",
+      "erwartet": "Chill Vibez Pack (Echtgeld, vermutlich nicht per Token); Twitch-Drop endet 15:00 MEZ",
+      "prioritaet": 2,
+      "label": "LEAK",
+      "quelle": "Threads rinoa_snow, FNLK"
+    },
+    {
+      "datum": "2026-12-08",
+      "wochentag": "Di",
+      "erwartet": "Game of Thrones Skin + Direwolf Pup Sidekick – Sidekick-Entscheidung",
+      "prioritaet": 3,
+      "label": "LEAK",
+      "quelle": "FNLK"
+    },
+    {
+      "datum": "2026-12-09",
+      "wochentag": "Mi",
+      "erwartet": "evtl. letzter DDLC-Tag (unbestätigt)",
+      "prioritaet": 2,
+      "label": "LEAK",
+      "quelle": "Leak-Notiz (niedrig)"
+    },
+    {
+      "datum": "2026-12-10",
+      "wochentag": "Do",
+      "erwartet": "keine Leaks (alte Roadmap-Update 10.12. überholt)",
+      "prioritaet": 2,
+      "label": "SCHÄTZUNG",
+      "quelle": "t-minuscountdown (alt)"
+    },
+    {
+      "datum": "2026-12-11",
+      "wochentag": "Fr",
+      "erwartet": "keine Leaks; Lil Uzi spätestens holen",
+      "prioritaet": 2,
+      "label": "TRACKER",
+      "quelle": "itemshop.gg"
+    },
+    {
+      "datum": "2026-12-12",
+      "wochentag": "Sa",
+      "erwartet": "Lil Uzi verlässt Shop; Wochenend-Rotation",
+      "prioritaet": 2,
+      "label": "TRACKER",
+      "quelle": "itemshop.gg"
+    },
+    {
+      "datum": "2026-12-13",
+      "wochentag": "So",
+      "erwartet": "keine Leaks",
+      "prioritaet": 2,
+      "label": "SCHÄTZUNG",
+      "quelle": "-"
+    },
+    {
+      "datum": "2026-12-14",
+      "wochentag": "Mo",
+      "erwartet": "keine Leaks",
+      "prioritaet": 2,
+      "label": "SCHÄTZUNG",
+      "quelle": "-"
+    },
+    {
+      "datum": "2026-12-15",
+      "wochentag": "Di",
+      "erwartet": "Variante B: evtl. letzter Tag – alles holen, Sidekick wählen",
+      "prioritaet": 3,
+      "label": "SCHÄTZUNG",
+      "quelle": "claimcodes.gg / gamesradar"
+    },
+    {
+      "datum": "2026-12-16",
+      "wochentag": "Mi",
+      "erwartet": "Tag vor v44.10; bei Variante B evtl. bereits zu",
+      "prioritaet": 2,
+      "label": "SCHÄTZUNG",
+      "quelle": "agent4_zeiten.py"
+    },
+    {
+      "datum": "2026-12-17",
+      "wochentag": "Do",
+      "erwartet": "Winterfest-Start + v44.10 (Downtime ca. 10–14 MEZ geschätzt), Gratis-Geschenke",
+      "prioritaet": 3,
+      "label": "LEAK/PRESSE",
+      "quelle": "esportnow.gg, unplayed.gg"
+    },
+    {
+      "datum": "2026-12-18",
+      "wochentag": "Fr",
+      "erwartet": "Kinostart Avengers: Doomsday – mögliche Marvel-Shop-Items",
+      "prioritaet": 3,
+      "label": "SCHÄTZUNG",
+      "quelle": "GameSpot (Cyclops), Vorwissen"
+    },
+    {
+      "datum": "2026-12-19",
+      "wochentag": "Sa",
+      "erwartet": "LETZTER TAG Variante A: Shop 01:00–19:25 MEZ, bis ~19:00 alles holen",
+      "prioritaet": 3,
+      "label": "SCHÄTZUNG",
+      "quelle": "agent4_zeiten.py"
+    }
+  ],
+  "nach_fenster": [
+    {
+      "zeitraum": "20.12.2026–07.01.2027",
+      "erwartet": "Rest von Winterfest 2026 inkl. Weihnachts-/Silvester-Shops (außerhalb Variante A)",
+      "label": "LEAK",
+      "quelle": "https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks",
+      "vertrauen": "mittel"
+    },
+    {
+      "zeitraum": "Dezember 2026 (undatiert)",
+      "erwartet": "Hello Neighbor, Metal Sonic, Ken Karson, League of Legends, Night Lotus, Porsche 911 Turbo RLE – evtl. nach dem Fenster",
+      "label": "LEAK",
+      "quelle": "https://x.com/FortniteFNLK/status/2128261710041567396",
+      "vertrauen": "niedrig"
+    },
+    {
+      "zeitraum": "ca. Ende Feb./März 2027",
+      "erwartet": "Fortnite Infinite Season 2 (kein Leak gefunden; historisches Muster)",
+      "label": "SCHÄTZUNG",
+      "quelle": "-",
+      "vertrauen": "niedrig"
+    },
+    {
+      "zeitraum": "2027",
+      "erwartet": "Kollab-Kandidaten laut Kinokalender (Vorwissen, nicht geprüft): Star Wars: Starfighter (28.05.27), Shrek 5 (30.06.27), Spider-Man: Beyond the Spider-Verse (Juni 27), The Batman Part II (01.10.27), Avengers: Secret Wars (17.12.27)",
+      "label": "SCHÄTZUNG",
+      "quelle": "-",
+      "vertrauen": "niedrig"
+    },
+    {
+      "zeitraum": "Mai/Okt./Dez. 2027",
+      "erwartet": "Wiederkehrende Events: Star-Wars-Event (4. Mai), Fortnitemares (Okt., viele Kollabs), Winterfest 2027 (Mitte Dez.)",
+      "label": "SCHÄTZUNG",
+      "quelle": "-",
+      "vertrauen": "mittel"
+    },
+    {
+      "zeitraum": "Tipp 2027-Aktivierung",
+      "erwartet": "Nicht am 01.01. aktivieren; auf Woche mit gebündelten Kollab-Leaks legen (Season-Start, Fortnitemares, Winterfest). Bei globaler Kappung am 15.12. spätestens 01.12.2027 aktivieren, sonst 13.–15.12.2027 für Winterfest 2027",
+      "label": "SCHÄTZUNG",
+      "quelle": "agent4_zeiten.py",
+      "vertrauen": "mittel"
+    }
+  ]
+}

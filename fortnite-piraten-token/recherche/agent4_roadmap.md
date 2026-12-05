@@ -36,6 +36,12 @@ Stand: So, 06.12.2026, ca. 00:40 MEZ. Zeitrechnungen: `rechnungen/agent4_zeiten.
 | **Fensterende, Variante A** (14 × 24 h) | **Sa 19.12.2026, 19:25 MEZ** | SCHÄTZUNG (Rechnung) | agent4_zeiten.py |
 | **Fensterende, Variante B** (globale Kappung, wird von einem anderen Agenten geprüft) | 16.12. 00:59 MEZ (bei „15.12. 23:59 UTC“) bis 17.12. 05:59 MEZ (bei „16.12. 23:59 ET“) | SCHÄTZUNG | Konfliktquellen: 15.12. laut [claimcodes.gg](https://claimcodes.gg/blog/fortnite-pirate-shop/), 16.12. laut [gamesradar](https://www.gamesradar.com/games/fortnite/fortnite-pirate-shop-token/) (Nov. 2026) |
 
+**Abgleich mit Agent 1** (`recherche/agent1_regeln_fristen.md`, nur gelesen):
+- „15.12.“ ist laut Ingame-Screenshot die **Aktivierungsfrist**: „Dec 15, 6 PM GMT-6“ = Mi 16.12. 01:00 MEZ. Ein Fensterende ist das nicht.
+- Eine Kappung (Variante B) hält Agent 1 für **unwahrscheinlich**. Variante A ist am wahrscheinlichsten.
+- Als **konservative Planung** empfiehlt Agent 1 trotzdem, die wichtigsten Claims bis **Sa 19.12. 01:00 MEZ** erledigt zu haben (Szenario C: 14 Shop-Tage).
+- Dieser Bericht behält Variante B als Sicherheitsnetz bei, gewichtet sie aber niedriger.
+
 **Wichtig zum Start des Fensters:** Zwischen Aktivierung (19:25) und Wartungsbeginn (21:37) lagen nur rund 2 Stunden mit dem Shop vom 05.12. Die Server sollen um **01:07 MEZ** zurück sein, also ungefähr zeitgleich mit dem Shop-Reset für den 06.12. (01:00).
 
 **Rechnung Variante A:**

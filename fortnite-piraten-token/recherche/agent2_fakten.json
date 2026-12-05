@@ -1,0 +1,1133 @@
+{
+  "agent": "Agent 2 - Item-Shop-Daten",
+  "stand": "06.12.2026 00:43 CET",
+  "fakten": [
+    {
+      "id": "A2-01",
+      "thema": "Reset-Zeit",
+      "aussage": "Item Shop und Webshop aktualisieren sich laut Epic-Hilfeseite gegen 0:00 GMT; lokale Zeit unter 'About Shop' im Shop einsehbar.",
+      "wert": "ca. 00:00 GMT/UTC",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Epic Games Help - When does Fortnite's Item Shop refresh?",
+          "url": "https://www.epicgames.com/help/en-US/c-202300000001636/c-202300000001721/a202300000017505?lang=en-US"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Seite selbst nicht abrufbar (Netzwerksperre); Wortlaut aus Suchauszug. Durch mehrere Tracker bestaetigt (A2-03)."
+    },
+    {
+      "id": "A2-02",
+      "thema": "Reset-Zeit",
+      "aussage": "Umrechnung des 00:00-UTC-Resets in deutsche Zeit (zoneinfo Europe/Berlin).",
+      "wert": "Winter 01:00 MEZ; Sommer 02:00 MESZ (z. B. 6.12.2026 01:00 MEZ, 1.7.2027 02:00 MESZ)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Reine Zeitzonen-Umrechnung; Zeitumstellung 2027: 28.3. (ab dann 02:00) und 31.10. (ab dann 01:00)."
+    },
+    {
+      "id": "A2-03",
+      "thema": "Reset-Zeit",
+      "aussage": "Tracker nennen Rotation um 00:00 UTC; Ablaufzeiten von Angeboten werden als 23:59 UTC angegeben.",
+      "wert": "00:00 UTC / 'leaves ... 23:59 UTC'",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fndb.gg - Fortnite Item Shop History (Every Tracked Day)",
+          "url": "https://fndb.gg/item-shop/history/"
+        },
+        {
+          "titel": "Gaming Route - Fortnite Boundless Skins",
+          "url": "https://gamingroute.com/fortnite-boundless-skins"
+        },
+        {
+          "titel": "Gaming Route - Get Your Kicks shoes",
+          "url": "https://gamingroute.com/fortnite-get-your-kicks-shoes"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Gaming Route = PRESSE-artige Seite; fndb.gg = TRACKER."
+    },
+    {
+      "id": "A2-04",
+      "thema": "Reset-Zeit",
+      "aussage": "Zusaetzliche Mid-Day-Updates des Shops: In dieser Recherche keine Quelle gefunden (weder Bestaetigung noch Dementi).",
+      "wert": "unbekannt",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "niedrig",
+      "anmerkung": "Datenluecke. Praxis-Tipp: im Fenster nach Updates/Kollab-Starts zusaetzlich nachsehen; nicht verifiziert."
+    },
+    {
+      "id": "A2-05",
+      "thema": "Shop-Groesse",
+      "aussage": "Angebote (Offers) pro Shop-Tag im November 2026 laut fndb.gg-Historie.",
+      "wert": "Mittel 394.3, Median 355.0, Min 277 (1.11.), Max 559 (28.11.); Summe 11830",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fndb.gg - Fortnite Item Shop History (Every Tracked Day)",
+          "url": "https://fndb.gg/item-shop/history/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Werte aus Suchauszug der History-Seite (30 Tage). Statistik = eigene Rechnung."
+    },
+    {
+      "id": "A2-06",
+      "thema": "Shop-Groesse",
+      "aussage": "Shop wuchs im November deutlich: 1.-16.11. vs. 17.-30.11. (Black-Friday-Phase).",
+      "wert": "327.9 vs. 470.3 Angebote/Tag",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "fndb.gg - Fortnite Item Shop History (Every Tracked Day)",
+          "url": "https://fndb.gg/item-shop/history/"
+        },
+        {
+          "titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "A2-07",
+      "thema": "Shop-Groesse",
+      "aussage": "Spannweite der Tagesangebote seit Beginn der fndb.gg-Tagesarchivierung (5.8.2026).",
+      "wert": "ca. 254 bis 559 Angebote/Tag",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fndb.gg - Fortnite Item Shop Calendar",
+          "url": "https://fndb.gg/item-shop/calendar/"
+        },
+        {
+          "titel": "fndb.gg - Fortnite Item Shop History (Every Tracked Day)",
+          "url": "https://fndb.gg/item-shop/history/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Kalender-Auszug unvollstaendig; August-Oktober nicht tageweise verfuegbar."
+    },
+    {
+      "id": "A2-08",
+      "thema": "Shop-Tag 1.12.",
+      "aussage": "Shop 1.12.2026: 468 Angebote, 509 Cosmetics, billigstes 200, teuerstes 4.500 V-Bucks, keine erstmals angebotenen Items, keine Rueckkehrer nach 30+ Tagen.",
+      "wert": "468 Offers / 509 Cosmetics",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fndb.gg - Fortnite Item Shop 1 Dec 2026",
+          "url": "https://fndb.gg/item-shop/2026-12-01/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Cosmetics pro Offer = 1.088 (Bundles enthalten mehrere Cosmetics)."
+    },
+    {
+      "id": "A2-09",
+      "thema": "Rotation",
+      "aussage": "itemshop.gg zaehlt am 1.12.2026 166 neue von 473 Items gegenueber dem Vortag.",
+      "wert": "166/473 = 35.1 %",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg - Item Shop Tracker",
+          "url": "https://itemshop.gg/fortnite/tracker"
+        },
+        {
+          "titel": "itemshop.gg - Item Shop December 1, 2026",
+          "url": "https://itemshop.gg/fortnite/2026-12-01"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Enthaelt auch Rueckkehrer; Obergrenze fuer die Netto-Neu-Quote im Fenster. Zaehlweise (473) weicht von fndb (468) ab."
+    },
+    {
+      "id": "A2-10",
+      "thema": "Shop-Tag 2.12.",
+      "aussage": "Shop 2.12.2026: 474 Angebote.",
+      "wert": "474",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fndb.gg - Fortnite Item Shop 2 Dec 2026",
+          "url": "https://fndb.gg/item-shop/2026-12-02/"
+        },
+        {
+          "titel": "fndb.gg - Fortnite Item Shop History (Every Tracked Day)",
+          "url": "https://fndb.gg/item-shop/history/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "A2-11",
+      "thema": "Shop-Tag 5.12.",
+      "aussage": "Shop 5.12.2026 (Aktivierungstag): 414 Angebote laut fndb.gg.",
+      "wert": "414",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fndb.gg - Fortnite Item Shop Today 5 December 2026",
+          "url": "https://fndb.gg/item-shop/"
+        },
+        {
+          "titel": "fndb.gg - Fortnite Item Shop History (Every Tracked Day)",
+          "url": "https://fndb.gg/item-shop/history/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": ""
+    },
+    {
+      "id": "A2-12",
+      "thema": "Shop-Tag 5.12.",
+      "aussage": "pirateshoptoken.org (Daten von fortnite-api.com, dedupliziert): 385 zaehlbare Angebote, Gesamtwert 297.900 V-Bucks, davon 65.000 V-Bucks Jam Tracks (232.900 ohne).",
+      "wert": "385 Offers / 297.900 V-Bucks",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "pirateshoptoken.org - Today's Free Value",
+          "url": "https://pirateshoptoken.org/"
+        },
+        {
+          "titel": "pirateshoptoken.org - Pirate Token Worth",
+          "url": "https://pirateshoptoken.org/pirate-token-worth/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Einzelseite, selbstveroeffentlicht; Methodik: Abzug Duplikate/Bundles nach eigenen Regeln."
+    },
+    {
+      "id": "A2-13",
+      "thema": "Shop-Tag 5.12.",
+      "aussage": "itemshop.gg: Wert des heutigen Shops (5.12.).",
+      "wert": "255.000 V-Bucks",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg - How Much Is the Fortnite Pirate Token Worth?",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Widerspruch zu A2-12 (297.900): unterschiedliche Zaehlweise (Jam Tracks/Bundles); beide Tracker gleich glaubwuerdig, Spanne angeben."
+    },
+    {
+      "id": "A2-14",
+      "thema": "Shop-Tag 5.12.",
+      "aussage": "metabot.gg: 77 Skins im Item Shop vom 5.12.2026 (u. a. Monika, Natsuki, Sayori, Yuri, Ramona Flowers).",
+      "wert": "77 Skins",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "metabot.gg - All Fortnite Skins (2026)",
+          "url": "https://metabot.gg/en/fortnite/skins"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "= 18.6 % der fndb-Angebote bzw. 20.0 % der zaehlbaren Angebote."
+    },
+    {
+      "id": "A2-15",
+      "thema": "Kategorien",
+      "aussage": "Zusammensetzung 5.12. (Naeherung): ~130 Jam Tracks (65.000/500), 77 Skins, ~178 sonstige Angebote (Spitzhacken, Ruecken-Accessoires, Gleiter, Emotes, Wraps, Schuhe, Autos, LEGO, Sidekicks, Bundles ...).",
+      "wert": "Jam Tracks 34 % / Skins 20 % / Rest 46 %",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "pirateshoptoken.org - Pirate Token Worth",
+          "url": "https://pirateshoptoken.org/pirate-token-worth/"
+        },
+        {
+          "titel": "metabot.gg - All Fortnite Skins (2026)",
+          "url": "https://metabot.gg/en/fortnite/skins"
+        },
+        {
+          "titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Annahme 500 V-Bucks je Jam Track; feinere Aufteilung (Spitzhacken, Gleiter ...) nicht abrufbar (pirateshoptoken.org hat Typ-Aufschluesselung, Auszug fehlte)."
+    },
+    {
+      "id": "A2-16",
+      "thema": "Kategorien",
+      "aussage": "Shop 26.7.2026 laut allthings.how: 336 Items, davon 41 Outfits, 26 Bundles, 123 Musik-Tracks, 6 Auto-Karosserien.",
+      "wert": "Outfits 12.2 % aller Items (19.2 % ohne Musik); Musik 36.6 %",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "allthings.how - Fortnite item shop today",
+          "url": "https://allthings.how/fortnite-item-shop-today/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Seitendatum laut Suchauszug 26.7.2026; Aktualitaet unsicher."
+    },
+    {
+      "id": "A2-17",
+      "thema": "Preise",
+      "aussage": "Durchschnittspreis pro zaehlbarem Angebot am 5.12. (pirateshoptoken-Werte).",
+      "wert": "774 V-Bucks (inkl. Jam Tracks); 913 V-Bucks ohne Jam Tracks",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "pirateshoptoken.org - Pirate Token Worth",
+          "url": "https://pirateshoptoken.org/pirate-token-worth/"
+        },
+        {
+          "titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Mit itemshop.gg-Wert / fndb-Angeboten: 616 V-Bucks (andere Zaehlweise)."
+    },
+    {
+      "id": "A2-18",
+      "thema": "Preise",
+      "aussage": "Einzelpreis Outfit (Stichprobe 4./5.12.: Boundless 9x1.800, Cap'n Hatsune Miku 1.500, Scorpius Operative 800).",
+      "wert": "1367 V-Bucks (Preisstufen ungewichtet) / 1682 (gewichtet, n=11)",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Gaming Route - Fortnite Boundless Skins",
+          "url": "https://gamingroute.com/fortnite-boundless-skins"
+        },
+        {
+          "titel": "fnbr.co - December 5th 2026 Item Shop",
+          "url": "https://fnbr.co/shop/december-5-2026"
+        },
+        {
+          "titel": "skinrotation.com - Item Shop today (4.12.)",
+          "url": "https://skinrotation.com/"
+        },
+        {
+          "titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Sehr kleine, verzerrte Stichprobe; Prognose nutzt 1.200/1.400/1.600."
+    },
+    {
+      "id": "A2-19",
+      "thema": "Bundles",
+      "aussage": "Bundles separat: z. B. Winter-Legends-Bundle (Alpine Lexa/Chilly) 2.200 statt 4.500 V-Bucks; Solo-Leveling-Bundle 4.500 (Feb. 2026); teuerstes Angebot 1.12.: 4.500.",
+      "wert": "2.200-4.500 V-Bucks",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fortnite.com - Item Shop",
+          "url": "https://www.fortnite.com/item-shop"
+        },
+        {
+          "titel": "itemshop.gg - Item Shop Today December 5, 2026",
+          "url": "https://itemshop.gg/fortnite"
+        },
+        {
+          "titel": "fndb.gg - Fortnite Item Shop 1 Dec 2026",
+          "url": "https://fndb.gg/item-shop/2026-12-01/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "fortnite.com-Preis nur aus Suchauszug."
+    },
+    {
+      "id": "A2-20",
+      "thema": "Tageswerte",
+      "aussage": "Tageswerte des Shops laut pirateshoptoken.org (seit 3.11.2026 erfasst).",
+      "wert": "7.11.: 248.900 | 9.11.: 239.800 | 21.11.: 249.600 (184.600 ohne JT) | 26.11.: 408.000 (Spitze) | 5.12.: 297.900",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "pirateshoptoken.org - Item Shop Value History",
+          "url": "https://pirateshoptoken.org/shop-history/"
+        },
+        {
+          "titel": "pirateshoptoken.org - Pirate Token Worth",
+          "url": "https://pirateshoptoken.org/pirate-token-worth/"
+        },
+        {
+          "titel": "pirateshoptoken.org - Item Shop Today",
+          "url": "https://pirateshoptoken.org/item-shop/"
+        },
+        {
+          "titel": "HonestGamers - Pirate Shop Token generator trap",
+          "url": "https://www.honestgamers.com/pirateshoptoken/searching-pirate-shop-token-should-not-lead-you-generator-trap"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "7./9.11. ueber HonestGamers zitiert. Ein weiterer Auszug nennt 226.700 ohne JT + 66.000 JT (Datum unklar, ~16.11.)."
+    },
+    {
+      "id": "A2-21",
+      "thema": "14-Tage-Wert",
+      "aussage": "itemshop.gg: Token am 5.12. aktiviert ~831.000 V-Bucks (~9.338 USD) ueber 14 Tage; Aktivierung 15.12. projiziert ~939.000; bester 14-Tage-Zeitraum bisher 20.11.-3.12.2026: 970.700.",
+      "wert": "831.000 / 939.000 / 970.700 V-Bucks",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg - How Much Is the Fortnite Pirate Token Worth?",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "831.000 enthaelt Prognose kuenftiger Shop-Tage; Methodik (Deduplizierung, Jam Tracks) nicht einsehbar."
+    },
+    {
+      "id": "A2-22",
+      "thema": "14-Tage-Wert",
+      "aussage": "fortnitenews.com: Aktivierung zum Artikelzeitpunkt (~Anfang Nov. 2026) ~668.000 V-Bucks (~7.500 USD), 205.800 im damaligen Tagesshop; bester Zeitraum 23.4.-6.5.2026: 785.000; Rueckrechnung Maerz-Okt. 2026 im Mittel ~8 % Abweichung.",
+      "wert": "668.000 / 785.000 V-Bucks",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "fortnitenews.com - Pirate Shop Token Worth, every two weeks since 2017",
+          "url": "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/"
+        },
+        {
+          "titel": "X/@FortniteBR - Pirate Shop Token worth",
+          "url": "https://x.com/FortniteBR/status/2119023537008574714"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Widerspruch Rekord 785.000 (fortnitenews, vor Nov.) vs. 970.700 (itemshop.gg, inkl. Black-Friday 20.11.-3.12.) - kein echter Widerspruch, unterschiedliche Zeitpunkte/Methoden."
+    },
+    {
+      "id": "A2-23",
+      "thema": "Timing",
+      "aussage": "fortnitenews.com: In 3 von 5 Jahren war eine Aktivierung am 15.12. mehr wert als jede fruehere; Ausnahmen 2023 und 2025 (Ende November besser).",
+      "wert": "3 von 5 Jahren",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "fortnitenews.com - Pirate Shop Token Worth, every two weeks since 2017",
+          "url": "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Relevant fuer Einordnung des 5.12.-Starts; Rueckrechnung auf historische Shops."
+    },
+    {
+      "id": "A2-24",
+      "thema": "Rotation",
+      "aussage": "Verhaeltnis 14-Tage-Wert zu Tageswert bei beiden Bewertungs-Trackern nahezu identisch -> implizite wertgewichtete Netto-Neu-Quote pro Tag.",
+      "wert": "3.259 (itemshop.gg) / 3.246 (fortnitenews) -> 0.174; ohne Jam Tracks ~0.233",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "itemshop.gg - How Much Is the Fortnite Pirate Token Worth?",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
+        },
+        {
+          "titel": "fortnitenews.com - Pirate Shop Token Worth, every two weeks since 2017",
+          "url": "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/"
+        },
+        {
+          "titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Basis fuer Prognose-Parameter r."
+    },
+    {
+      "id": "A2-25",
+      "thema": "Fenster",
+      "aussage": "Fenster 5.12. 19:25 bis 19.12. 19:25 MEZ (14x24 h): 14 Shop-Resets (6.-19.12., je 01:00 MEZ) und 15 Shop-Tage (13 volle + 5.12. mit 5,6 h + 19.12. mit 18,4 h).",
+      "wert": "15 Shop-Tage / 14 Resets",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Nur bei 14x24 h ohne Kappung; bei Kappung Ende 15.12. UTC: 11 Shop-Tage, 10 Resets; bei 15.12. 00:00 MEZ: 10 Shop-Tage, 9 Resets."
+    },
+    {
+      "id": "A2-26",
+      "thema": "Shop-Tag 5.12.",
+      "aussage": "Auffaellige Inhalte 5.12.: Lionel-Messi-Outfit + GOATed Glaive (letzter Tag), Comebacks Crazy Feet und Snow Sniper, neuer Olivia-Rodrigo-Jam-Track, Winter Legends (Alpine Lexa, Chilly, Sleetskull), One Piece (u. a. Tony Tony Chopper), Cap'n Hatsune Miku (1.500), Boundless (9 Outfits je 1.800 + Wrap 500), Get Your Kicks (12 Schuhe 600-1.200), Doki Doki Literature Club (Monika, Natsuki, Sayori, Yuri), Ramona Flowers.",
+      "wert": "s. Aussage",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fndb.gg - Fortnite Item Shop Today 5 December 2026",
+          "url": "https://fndb.gg/item-shop/"
+        },
+        {
+          "titel": "fnbr.co - December 5th 2026 Item Shop",
+          "url": "https://fnbr.co/shop/december-5-2026"
+        },
+        {
+          "titel": "itemshop.gg - Item Shop Today December 5, 2026",
+          "url": "https://itemshop.gg/fortnite"
+        },
+        {
+          "titel": "Gaming Route - Fortnite Boundless Skins",
+          "url": "https://gamingroute.com/fortnite-boundless-skins"
+        },
+        {
+          "titel": "Gaming Route - Get Your Kicks shoes",
+          "url": "https://gamingroute.com/fortnite-get-your-kicks-shoes"
+        },
+        {
+          "titel": "metabot.gg - All Fortnite Skins (2026)",
+          "url": "https://metabot.gg/en/fortnite/skins"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Messi-Items liefen mit dem Reset 6.12. 01:00 MEZ aus. Boundless laeuft bis 7.12. 23:59 UTC (= 8.12. 00:59 MEZ); 8 Schuhe bis 6.12. 23:59 UTC, 4 bis 8.12."
+    },
+    {
+      "id": "A2-27",
+      "thema": "Shop-Tag 6.12.",
+      "aussage": "Shop 6.12. war zum Recherchezeitpunkt (00:40 MEZ) noch nicht live (Reset 01:00 MEZ). Leak-Liste nennt fuer 6.12. Shirakami Fubuki und Usada Pekora (hololive), fuer 8.12. einen Game-of-Thrones-Skin; fuer 5.12. Drake-Skin/Emote und Elf-on-the-Shelf-Sidekick.",
+      "wert": "nicht abrufbar",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "X/@FortniteFNLK - Item Shop release dates (Leak)",
+          "url": "https://x.com/FortniteFNLK/status/2128567672677769620"
+        },
+        {
+          "titel": "X/@FortniteFNLK - Item Shop release dates (Leak)",
+          "url": "https://x.com/FortniteFNLK/status/2128965829450690713"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Inoffizielle Leak-Accounts; Termine widersprechen sich zwischen Posts teils (z. B. LEGO Pass 5.12. vs. 6.12.)."
+    },
+    {
+      "id": "A2-28",
+      "thema": "Waehrung",
+      "aussage": "Umrechnung V-Bucks -> USD zur Orientierung: itemshop.gg impliziert 11,24 USD je 1.000 V-Bucks; pirateshoptoken.org Untergrenze ~7,20 USD je 1.000.",
+      "wert": "7,20-11,24 USD / 1.000 V-Bucks",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "itemshop.gg - How Much Is the Fortnite Pirate Token Worth?",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
+        },
+        {
+          "titel": "pirateshoptoken.org - Today's Free Value",
+          "url": "https://pirateshoptoken.org/"
+        },
+        {
+          "titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Kein realer Geldwert; Items sind nicht handelbar."
+    },
+    {
+      "id": "A2-29",
+      "thema": "Datenluecke",
+      "aussage": "fortnite-api.com, fortnite.gg und epicgames.com waren in dieser Sitzung gesperrt (Netzwerk nur Paket-Registries); Websuche-Kontingent erschoepft. Keine API-Rohdaten, keine selbst gezaehlten Kategorien, 3./4.12. und Aug.-Okt. fehlen.",
+      "wert": "-",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "hoch",
+      "anmerkung": "Fuer echte Zaehlung muss fortnite-api.com (und ggf. fortnite.gg) in den Netzwerkeinstellungen erlaubt werden."
+    },
+    {
+      "id": "A2-30",
+      "thema": "Widerspruch",
+      "aussage": "Zaehlweisen der Tracker weichen ab: 29.11. itemshop.gg 544 vs. fndb.gg 539; 1.12. 473 vs. 468; Jam-Track-Wert 65.000 vs. 66.000 (pirateshoptoken, verschiedene Tage).",
+      "wert": "Abweichung ~1 %",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg - Item Shop History",
+          "url": "https://itemshop.gg/fortnite/history"
+        },
+        {
+          "titel": "fndb.gg - Fortnite Item Shop History (Every Tracked Day)",
+          "url": "https://fndb.gg/item-shop/history/"
+        },
+        {
+          "titel": "pirateshoptoken.org - Item Shop Value History",
+          "url": "https://pirateshoptoken.org/shop-history/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Geringe Abweichung, fuer Prognose unerheblich."
+    }
+  ],
+  "prognose": {
+    "modell": "Verschiedene Items = J + j*(D-1) + (N-J)*(1+(D-1)*r); Skins = S*(1+(D-1)*r); Wert = 65.000 + j*(D-1)*500 + W*(1+(D-1)*r_wert)",
+    "label": "SCHÄTZUNG",
+    "parameter": {
+      "niedrig": {
+        "N": 385,
+        "J": 130,
+        "j": 1,
+        "r": 0.18,
+        "r_wert": 0.18,
+        "S": 55,
+        "skinpreis": 1200,
+        "W": 170000,
+        "JT_wert": 65000
+      },
+      "mittel": {
+        "N": 414,
+        "J": 130,
+        "j": 2,
+        "r": 0.23,
+        "r_wert": 0.23,
+        "S": 70,
+        "skinpreis": 1400,
+        "W": 190000,
+        "JT_wert": 65000
+      },
+      "hoch": {
+        "N": 491,
+        "J": 130,
+        "j": 3,
+        "r": 0.28,
+        "r_wert": 0.25,
+        "S": 80,
+        "skinpreis": 1600,
+        "W": 215000,
+        "JT_wert": 65000
+      }
+    },
+    "parameter_begruendung": {
+      "N": "Angebote/Tag: niedrig = 385 'countable offers' 5.12. (pirateshoptoken.org, dedupliziert); mittel = 414 Angebote 5.12. (fndb.gg); hoch = 491 = Mittel der letzten 12 erfassten Tage 22.11.-5.12. (fndb.gg, inkl. Black-Friday-Spitze)",
+      "J": "Jam Tracks im Shop ~130 = 65.000 V-Bucks / 500 V-Bucks (pirateshoptoken.org 5.12.; Preis 500 je Track angenommen); Juli 2026: 123 Musiktracks (allthings.how)",
+      "j": "neue Jam Tracks pro Tag: keine Daten -> 1/2/3 angenommen",
+      "r": "Netto-Neu-Quote je weiterem Shop-Tag (Items, die im Fenster noch nicht da waren): Obergrenze 0,35 = 166 neue von 473 Items am 1.12. ggue. Vortag (itemshop.gg; enthaelt auch Rueckkehrer); wertgewichtet implizit 0,17 (itemshop.gg & fortnitenews 14d/1d) bzw. ~0,23 ohne Jam Tracks -> 0,18/0,23/0,28",
+      "S": "Skins/Tag: 77 am 5.12. (metabot.gg); 41 am 26.7. (allthings.how) -> 55/70/80",
+      "skinpreis": "Einzelpreis Outfit: Stichprobe 4./5.12. (800 / 1.500 / 9x1.800) -> 1.200/1.400/1.600",
+      "r_wert": "Netto-Neu-Quote wertgewichtet: implizit 0,233 ohne Jam Tracks (itemshop.gg 831.000/255.000, Annahme 65.000 JT statisch); hoch auf 0,25 begrenzt, weil 14-Tage-Rekord 970.700 (20.11.-3.12., Black-Friday-Phase) sonst deutlich ueberschritten wuerde",
+      "W": "Tageswert ohne Jam Tracks: itemshop.gg 255.000 - 65.000 = 190.000 (mittel, kalibriert auf 831.000 fuer 14 Tage); pirateshoptoken 232.900 ohne JT; niedrig 170.000 (Shop schrumpft nach Black Friday weiter); hoch 215.000"
+    },
+    "kalibrierung": "Mittel-Szenario mit D=14 ergibt 836000 V-Bucks vs. itemshop.gg 831.000 (14 Tage ab 5.12.)",
+    "fenster": {
+      "A_14x24h_bis_19_12_19_25": {
+        "start_mez": "05.12.2026 19:25",
+        "ende_mez": "19.12.2026 19:25",
+        "anzahl_shop_tage": 15,
+        "volle_shop_tage": 13,
+        "anzahl_resets_im_fenster": 14,
+        "resets_mez": [
+          "06.12.2026 01:00",
+          "07.12.2026 01:00",
+          "08.12.2026 01:00",
+          "09.12.2026 01:00",
+          "10.12.2026 01:00",
+          "11.12.2026 01:00",
+          "12.12.2026 01:00",
+          "13.12.2026 01:00",
+          "14.12.2026 01:00",
+          "15.12.2026 01:00",
+          "16.12.2026 01:00",
+          "17.12.2026 01:00",
+          "18.12.2026 01:00",
+          "19.12.2026 01:00"
+        ]
+      },
+      "B_Kappung_Ende_15_12_UTC_(16.12._01:00_MEZ)": {
+        "start_mez": "05.12.2026 19:25",
+        "ende_mez": "16.12.2026 01:00",
+        "anzahl_shop_tage": 11,
+        "volle_shop_tage": 10,
+        "anzahl_resets_im_fenster": 10,
+        "resets_mez": [
+          "06.12.2026 01:00",
+          "07.12.2026 01:00",
+          "08.12.2026 01:00",
+          "09.12.2026 01:00",
+          "10.12.2026 01:00",
+          "11.12.2026 01:00",
+          "12.12.2026 01:00",
+          "13.12.2026 01:00",
+          "14.12.2026 01:00",
+          "15.12.2026 01:00"
+        ]
+      },
+      "C_Kappung_15_12_00:00_MEZ": {
+        "start_mez": "05.12.2026 19:25",
+        "ende_mez": "15.12.2026 00:00",
+        "anzahl_shop_tage": 10,
+        "volle_shop_tage": 8,
+        "anzahl_resets_im_fenster": 9,
+        "resets_mez": [
+          "06.12.2026 01:00",
+          "07.12.2026 01:00",
+          "08.12.2026 01:00",
+          "09.12.2026 01:00",
+          "10.12.2026 01:00",
+          "11.12.2026 01:00",
+          "12.12.2026 01:00",
+          "13.12.2026 01:00",
+          "14.12.2026 01:00"
+        ]
+      }
+    },
+    "szenario_A_14x24h": {
+      "niedrig": {
+        "shop_tage_D": 15,
+        "multiplikator": 3.52,
+        "multiplikator_wert": 3.52,
+        "verschiedene_items": 1042,
+        "verschiedene_items_ohne_jamtracks": 898,
+        "verschiedene_skins": 194,
+        "skin_wert_vbucks": 232000.0,
+        "gesamtwert_vbucks": 670000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 598000.0
+      },
+      "mittel": {
+        "shop_tage_D": 15,
+        "multiplikator": 4.22,
+        "multiplikator_wert": 4.22,
+        "verschiedene_items": 1356,
+        "verschiedene_items_ohne_jamtracks": 1198,
+        "verschiedene_skins": 295,
+        "skin_wert_vbucks": 414000.0,
+        "gesamtwert_vbucks": 881000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 802000.0
+      },
+      "hoch": {
+        "shop_tage_D": 15,
+        "multiplikator": 4.92,
+        "multiplikator_wert": 4.5,
+        "verschiedene_items": 1948,
+        "verschiedene_items_ohne_jamtracks": 1776,
+        "verschiedene_skins": 394,
+        "skin_wert_vbucks": 630000.0,
+        "gesamtwert_vbucks": 1054000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 968000.0
+      }
+    },
+    "szenario_B_kappung_ende_15_12_utc": {
+      "niedrig": {
+        "shop_tage_D": 11,
+        "multiplikator": 2.8,
+        "multiplikator_wert": 2.8,
+        "verschiedene_items": 854,
+        "verschiedene_items_ohne_jamtracks": 714,
+        "verschiedene_skins": 154,
+        "skin_wert_vbucks": 185000.0,
+        "gesamtwert_vbucks": 546000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 476000.0
+      },
+      "mittel": {
+        "shop_tage_D": 11,
+        "multiplikator": 3.3,
+        "multiplikator_wert": 3.3,
+        "verschiedene_items": 1087,
+        "verschiedene_items_ohne_jamtracks": 937,
+        "verschiedene_skins": 231,
+        "skin_wert_vbucks": 323000.0,
+        "gesamtwert_vbucks": 702000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 627000.0
+      },
+      "hoch": {
+        "shop_tage_D": 11,
+        "multiplikator": 3.8,
+        "multiplikator_wert": 3.5,
+        "verschiedene_items": 1532,
+        "verschiedene_items_ohne_jamtracks": 1372,
+        "verschiedene_skins": 304,
+        "skin_wert_vbucks": 486000.0,
+        "gesamtwert_vbucks": 832000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 752000.0
+      }
+    },
+    "szenario_C_kappung_15_12_0000_mez": {
+      "niedrig": {
+        "shop_tage_D": 10,
+        "multiplikator": 2.62,
+        "multiplikator_wert": 2.62,
+        "verschiedene_items": 807,
+        "verschiedene_items_ohne_jamtracks": 668,
+        "verschiedene_skins": 144,
+        "skin_wert_vbucks": 173000.0,
+        "gesamtwert_vbucks": 515000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 445000.0
+      },
+      "mittel": {
+        "shop_tage_D": 10,
+        "multiplikator": 3.07,
+        "multiplikator_wert": 3.07,
+        "verschiedene_items": 1020,
+        "verschiedene_items_ohne_jamtracks": 872,
+        "verschiedene_skins": 215,
+        "skin_wert_vbucks": 301000.0,
+        "gesamtwert_vbucks": 657000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 583000.0
+      },
+      "hoch": {
+        "shop_tage_D": 10,
+        "multiplikator": 3.52,
+        "multiplikator_wert": 3.25,
+        "verschiedene_items": 1428,
+        "verschiedene_items_ohne_jamtracks": 1271,
+        "verschiedene_skins": 282,
+        "skin_wert_vbucks": 451000.0,
+        "gesamtwert_vbucks": 777000.0,
+        "gesamtwert_ohne_jamtracks_vbucks": 699000.0
+      }
+    },
+    "tracker_vergleich": {
+      "itemshop_gg_14_tage_ab_5_12": 831000,
+      "itemshop_gg_plus_19_12_eigene_ergaenzung": 875700,
+      "rekord_14_tage_itemshop_gg": 970700
+    },
+    "usd_orientierung_A": {
+      "niedrig": {
+        "usd_isgg_kurs": 7530.0,
+        "usd_niedriger_kurs_pst": 4820.0
+      },
+      "mittel": {
+        "usd_isgg_kurs": 9900.0,
+        "usd_niedriger_kurs_pst": 6340.0
+      },
+      "hoch": {
+        "usd_isgg_kurs": 11840.0,
+        "usd_niedriger_kurs_pst": 7590.0
+      }
+    },
+    "usd_orientierung_B": {
+      "niedrig": {
+        "usd_isgg_kurs": 6140.0,
+        "usd_niedriger_kurs_pst": 3930.0
+      },
+      "mittel": {
+        "usd_isgg_kurs": 7890.0,
+        "usd_niedriger_kurs_pst": 5050.0
+      },
+      "hoch": {
+        "usd_isgg_kurs": 9350.0,
+        "usd_niedriger_kurs_pst": 5990.0
+      }
+    }
+  },
+  "tagesdaten": [
+    {
+      "datum_shop_utc": "2026-07-26",
+      "items_allthings": 336,
+      "outfits_allthings": 41,
+      "bundles_allthings": 26,
+      "musiktracks_allthings": 123,
+      "autokarosserien_allthings": 6,
+      "label": "PRESSE",
+      "quellen": [
+        "https://allthings.how/fortnite-item-shop-today/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-01",
+      "offers_fndb": 277,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-02",
+      "offers_fndb": 312,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-03",
+      "offers_fndb": 326,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-04",
+      "offers_fndb": 350,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-05",
+      "offers_fndb": 348,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-06",
+      "offers_fndb": 360,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-07",
+      "offers_fndb": 348,
+      "wert_vbucks_pst": 248900,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/",
+        "https://www.honestgamers.com/pirateshoptoken/searching-pirate-shop-token-should-not-lead-you-generator-trap"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-08",
+      "offers_fndb": 334,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-09",
+      "offers_fndb": 326,
+      "wert_vbucks_pst": 239800,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/",
+        "https://www.honestgamers.com/pirateshoptoken/searching-pirate-shop-token-should-not-lead-you-generator-trap"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-10",
+      "offers_fndb": 336,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-11",
+      "offers_fndb": 338,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-12",
+      "offers_fndb": 309,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-13",
+      "offers_fndb": 323,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-14",
+      "offers_fndb": 318,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-15",
+      "offers_fndb": 313,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-16",
+      "offers_fndb": 328,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-17",
+      "offers_fndb": 374,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-18",
+      "offers_fndb": 411,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-19",
+      "offers_fndb": 425,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-20",
+      "offers_fndb": 468,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-21",
+      "offers_fndb": 367,
+      "wert_vbucks_pst": 249600,
+      "wert_ohne_jamtracks_pst": 184600,
+      "jamtracks_vbucks_pst": 65000,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/",
+        "https://pirateshoptoken.org/item-shop/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-22",
+      "offers_fndb": 400,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-23",
+      "offers_fndb": 467,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-24",
+      "offers_fndb": 490,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-25",
+      "offers_fndb": 496,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-26",
+      "offers_fndb": 550,
+      "wert_vbucks_pst": 408000,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/",
+        "https://pirateshoptoken.org/pirate-token-worth/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-27",
+      "offers_fndb": 541,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-28",
+      "offers_fndb": 559,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-29",
+      "offers_fndb": 539,
+      "items_isgg": 544,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/",
+        "https://itemshop.gg/fortnite/history"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-11-30",
+      "offers_fndb": 497,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/history/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-12-01",
+      "offers_fndb": 468,
+      "cosmetics_fndb": 509,
+      "first_ever_fndb": 0,
+      "rueckkehr_30plus_fndb": 0,
+      "billigstes_vbucks": 200,
+      "teuerstes_vbucks": 4500,
+      "items_isgg": 473,
+      "neu_ggue_vortag_isgg": 166,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/2026-12-01/",
+        "https://fndb.gg/item-shop/2026-12-01/",
+        "https://itemshop.gg/fortnite/tracker"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-12-02",
+      "offers_fndb": 474,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/2026-12-02/"
+      ]
+    },
+    {
+      "datum_shop_utc": "2026-12-05",
+      "offers_fndb": 414,
+      "countable_offers_pst": 385,
+      "wert_vbucks_pst": 297900,
+      "jamtracks_vbucks_pst": 65000,
+      "wert_ohne_jamtracks_pst": 232900,
+      "wert_vbucks_isgg": 255000,
+      "skins_metabot": 77,
+      "label": "TRACKER",
+      "quellen": [
+        "https://fndb.gg/item-shop/",
+        "https://pirateshoptoken.org/",
+        "https://pirateshoptoken.org/pirate-token-worth/",
+        "https://itemshop.gg/fortnite/pirate-token",
+        "https://metabot.gg/en/fortnite/skins"
+      ]
+    }
+  ]
+}

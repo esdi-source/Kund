@@ -375,3 +375,135 @@ if __name__ == "__main__":
             print("   ", t)
         for sz, v in progn[fk].items():
             print("  ", sz, v)
+
+
+# ---------------------------------------------------------------------------
+# 6) Fakten-JSON fuer recherche/agent2_fakten.json
+# ---------------------------------------------------------------------------
+A = progn["A_14x24h_bis_19_12_19_25"]
+B = progn["B_Kappung_Ende_15_12_UTC_(16.12._01:00_MEZ)"]
+C = progn["C_Kappung_15_12_00:00_MEZ"]
+
+
+def f(id_, thema, aussage, wert, label, quellen, vertrauen, anmerkung=""):
+    return {"id": id_, "thema": thema, "aussage": aussage, "wert": wert, "label": label,
+            "quellen": quellen, "vertrauen": vertrauen, "anmerkung": anmerkung}
+
+
+EIGEN = [{"titel": "Eigene Rechnung agent2_shop.py",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/agent2_shop.py"}]
+fakten = [
+    f("A2-01", "Reset-Zeit", "Item Shop und Webshop aktualisieren sich laut Epic-Hilfeseite gegen 0:00 GMT; lokale Zeit unter 'About Shop' im Shop einsehbar.",
+      "ca. 00:00 GMT/UTC", "OFFIZIELL", q("epic_help"), "hoch",
+      "Seite selbst nicht abrufbar (Netzwerksperre); Wortlaut aus Suchauszug. Durch mehrere Tracker bestaetigt (A2-03)."),
+    f("A2-02", "Reset-Zeit", "Umrechnung des 00:00-UTC-Resets in deutsche Zeit (zoneinfo Europe/Berlin).",
+      "Winter 01:00 MEZ; Sommer 02:00 MESZ (z. B. 6.12.2026 01:00 MEZ, 1.7.2027 02:00 MESZ)", "SCHÄTZUNG", EIGEN, "hoch",
+      "Reine Zeitzonen-Umrechnung; Zeitumstellung 2027: 28.3. (ab dann 02:00) und 31.10. (ab dann 01:00)."),
+    f("A2-03", "Reset-Zeit", "Tracker nennen Rotation um 00:00 UTC; Ablaufzeiten von Angeboten werden als 23:59 UTC angegeben.",
+      "00:00 UTC / 'leaves ... 23:59 UTC'", "TRACKER", q("fndb_hist", "gr_boundless", "gr_kicks"), "hoch",
+      "Gaming Route = PRESSE-artige Seite; fndb.gg = TRACKER."),
+    f("A2-04", "Reset-Zeit", "Zusaetzliche Mid-Day-Updates des Shops: In dieser Recherche keine Quelle gefunden (weder Bestaetigung noch Dementi).",
+      "unbekannt", "SCHÄTZUNG", [], "niedrig",
+      "Datenluecke. Praxis-Tipp: im Fenster nach Updates/Kollab-Starts zusaetzlich nachsehen; nicht verifiziert."),
+    f("A2-05", "Shop-Groesse", "Angebote (Offers) pro Shop-Tag im November 2026 laut fndb.gg-Historie.",
+      f"Mittel {stat['nov_mittel_offers']}, Median {stat['nov_median_offers']}, Min {stat['nov_min']} (1.11.), Max {stat['nov_max']} (28.11.); Summe {stat['nov_summe_offers']}",
+      "TRACKER", q("fndb_hist"), "mittel",
+      "Werte aus Suchauszug der History-Seite (30 Tage). Statistik = eigene Rechnung."),
+    f("A2-06", "Shop-Groesse", "Shop wuchs im November deutlich: 1.-16.11. vs. 17.-30.11. (Black-Friday-Phase).",
+      f"{stat['nov_1_16_mittel']} vs. {stat['nov_17_30_mittel']} Angebote/Tag", "SCHÄTZUNG", q("fndb_hist") + EIGEN, "mittel", ""),
+    f("A2-07", "Shop-Groesse", "Spannweite der Tagesangebote seit Beginn der fndb.gg-Tagesarchivierung (5.8.2026).",
+      "ca. 254 bis 559 Angebote/Tag", "TRACKER", q("fndb_cal", "fndb_hist"), "mittel",
+      "Kalender-Auszug unvollstaendig; August-Oktober nicht tageweise verfuegbar."),
+    f("A2-08", "Shop-Tag 1.12.", "Shop 1.12.2026: 468 Angebote, 509 Cosmetics, billigstes 200, teuerstes 4.500 V-Bucks, keine erstmals angebotenen Items, keine Rueckkehrer nach 30+ Tagen.",
+      "468 Offers / 509 Cosmetics", "TRACKER", q("fndb_1201"), "mittel",
+      f"Cosmetics pro Offer = {stat['cosmetics_pro_offer_1_12_fndb']} (Bundles enthalten mehrere Cosmetics)."),
+    f("A2-09", "Rotation", "itemshop.gg zaehlt am 1.12.2026 166 neue von 473 Items gegenueber dem Vortag.",
+      f"166/473 = {stat['neu_ggue_vortag_anteil_1_12_isgg']*100:.1f} %", "TRACKER", q("isgg_tracker", "isgg_1201"), "mittel",
+      "Enthaelt auch Rueckkehrer; Obergrenze fuer die Netto-Neu-Quote im Fenster. Zaehlweise (473) weicht von fndb (468) ab."),
+    f("A2-10", "Shop-Tag 2.12.", "Shop 2.12.2026: 474 Angebote.", "474", "TRACKER", q("fndb_1202", "fndb_hist"), "mittel", ""),
+    f("A2-11", "Shop-Tag 5.12.", "Shop 5.12.2026 (Aktivierungstag): 414 Angebote laut fndb.gg.", "414", "TRACKER", q("fndb_today", "fndb_hist"), "mittel", ""),
+    f("A2-12", "Shop-Tag 5.12.", "pirateshoptoken.org (Daten von fortnite-api.com, dedupliziert): 385 zaehlbare Angebote, Gesamtwert 297.900 V-Bucks, davon 65.000 V-Bucks Jam Tracks (232.900 ohne).",
+      "385 Offers / 297.900 V-Bucks", "TRACKER", q("pst_home", "pst_worth"), "mittel",
+      "Einzelseite, selbstveroeffentlicht; Methodik: Abzug Duplikate/Bundles nach eigenen Regeln."),
+    f("A2-13", "Shop-Tag 5.12.", "itemshop.gg: Wert des heutigen Shops (5.12.).", "255.000 V-Bucks", "TRACKER", q("isgg_token"), "mittel",
+      "Widerspruch zu A2-12 (297.900): unterschiedliche Zaehlweise (Jam Tracks/Bundles); beide Tracker gleich glaubwuerdig, Spanne angeben."),
+    f("A2-14", "Shop-Tag 5.12.", "metabot.gg: 77 Skins im Item Shop vom 5.12.2026 (u. a. Monika, Natsuki, Sayori, Yuri, Ramona Flowers).",
+      "77 Skins", "TRACKER", q("metabot"), "mittel", f"= {zus['skins_anteil_an_fndb_offers']*100:.1f} % der fndb-Angebote bzw. {zus['skins_anteil_an_countable_offers']*100:.1f} % der zaehlbaren Angebote."),
+    f("A2-15", "Kategorien", "Zusammensetzung 5.12. (Naeherung): ~130 Jam Tracks (65.000/500), 77 Skins, ~178 sonstige Angebote (Spitzhacken, Ruecken-Accessoires, Gleiter, Emotes, Wraps, Schuhe, Autos, LEGO, Sidekicks, Bundles ...).",
+      f"Jam Tracks {zus['jamtracks_anteil_an_offers']*100:.0f} % / Skins {zus['skins_anteil_an_countable_offers']*100:.0f} % / Rest {zus['sonstige_offers_(rest)']/385*100:.0f} %",
+      "SCHÄTZUNG", q("pst_worth", "metabot") + EIGEN, "niedrig",
+      "Annahme 500 V-Bucks je Jam Track; feinere Aufteilung (Spitzhacken, Gleiter ...) nicht abrufbar (pirateshoptoken.org hat Typ-Aufschluesselung, Auszug fehlte)."),
+    f("A2-16", "Kategorien", "Shop 26.7.2026 laut allthings.how: 336 Items, davon 41 Outfits, 26 Bundles, 123 Musik-Tracks, 6 Auto-Karosserien.",
+      f"Outfits {zus_juli['outfit_anteil']*100:.1f} % aller Items ({zus_juli['outfit_anteil_ohne_musik']*100:.1f} % ohne Musik); Musik {zus_juli['musik_anteil']*100:.1f} %",
+      "PRESSE", q("allthings"), "niedrig", "Seitendatum laut Suchauszug 26.7.2026; Aktualitaet unsicher."),
+    f("A2-17", "Preise", "Durchschnittspreis pro zaehlbarem Angebot am 5.12. (pirateshoptoken-Werte).",
+      f"{zus['durchschnittspreis_pro_offer_pst']} V-Bucks (inkl. Jam Tracks); {zus['durchschnittspreis_pro_offer_ohne_jt_pst']} V-Bucks ohne Jam Tracks",
+      "SCHÄTZUNG", q("pst_worth") + EIGEN, "mittel",
+      f"Mit itemshop.gg-Wert / fndb-Angeboten: {zus['durchschnittspreis_pro_offer_isgg_wert_fndb_offers']} V-Bucks (andere Zaehlweise)."),
+    f("A2-18", "Preise", "Einzelpreis Outfit (Stichprobe 4./5.12.: Boundless 9x1.800, Cap'n Hatsune Miku 1.500, Scorpius Operative 800).",
+      f"{skinpreis['mittel_ungewichtet_preisstufen']} V-Bucks (Preisstufen ungewichtet) / {skinpreis['mittel_gewichtet']} (gewichtet, n=11)",
+      "SCHÄTZUNG", q("gr_boundless", "fnbr_1205", "skinrot") + EIGEN, "niedrig", "Sehr kleine, verzerrte Stichprobe; Prognose nutzt 1.200/1.400/1.600."),
+    f("A2-19", "Bundles", "Bundles separat: z. B. Winter-Legends-Bundle (Alpine Lexa/Chilly) 2.200 statt 4.500 V-Bucks; Solo-Leveling-Bundle 4.500 (Feb. 2026); teuerstes Angebot 1.12.: 4.500.",
+      "2.200-4.500 V-Bucks", "TRACKER", q("fn_com", "itemshopgg_today", "fndb_1201"), "mittel", "fortnite.com-Preis nur aus Suchauszug."),
+    f("A2-20", "Tageswerte", "Tageswerte des Shops laut pirateshoptoken.org (seit 3.11.2026 erfasst).",
+      "7.11.: 248.900 | 9.11.: 239.800 | 21.11.: 249.600 (184.600 ohne JT) | 26.11.: 408.000 (Spitze) | 5.12.: 297.900",
+      "TRACKER", q("pst_hist", "pst_worth", "pst_shop", "honest"), "mittel",
+      "7./9.11. ueber HonestGamers zitiert. Ein weiterer Auszug nennt 226.700 ohne JT + 66.000 JT (Datum unklar, ~16.11.)."),
+    f("A2-21", "14-Tage-Wert", "itemshop.gg: Token am 5.12. aktiviert ~831.000 V-Bucks (~9.338 USD) ueber 14 Tage; Aktivierung 15.12. projiziert ~939.000; bester 14-Tage-Zeitraum bisher 20.11.-3.12.2026: 970.700.",
+      "831.000 / 939.000 / 970.700 V-Bucks", "TRACKER", q("isgg_token"), "mittel",
+      "831.000 enthaelt Prognose kuenftiger Shop-Tage; Methodik (Deduplizierung, Jam Tracks) nicht einsehbar."),
+    f("A2-22", "14-Tage-Wert", "fortnitenews.com: Aktivierung zum Artikelzeitpunkt (~Anfang Nov. 2026) ~668.000 V-Bucks (~7.500 USD), 205.800 im damaligen Tagesshop; bester Zeitraum 23.4.-6.5.2026: 785.000; Rueckrechnung Maerz-Okt. 2026 im Mittel ~8 % Abweichung.",
+      "668.000 / 785.000 V-Bucks", "PRESSE", q("fnnews", "fnbr_x"), "mittel",
+      "Widerspruch Rekord 785.000 (fortnitenews, vor Nov.) vs. 970.700 (itemshop.gg, inkl. Black-Friday 20.11.-3.12.) - kein echter Widerspruch, unterschiedliche Zeitpunkte/Methoden."),
+    f("A2-23", "Timing", "fortnitenews.com: In 3 von 5 Jahren war eine Aktivierung am 15.12. mehr wert als jede fruehere; Ausnahmen 2023 und 2025 (Ende November besser).",
+      "3 von 5 Jahren", "PRESSE", q("fnnews"), "mittel", "Relevant fuer Einordnung des 5.12.-Starts; Rueckrechnung auf historische Shops."),
+    f("A2-24", "Rotation", "Verhaeltnis 14-Tage-Wert zu Tageswert bei beiden Bewertungs-Trackern nahezu identisch -> implizite wertgewichtete Netto-Neu-Quote pro Tag.",
+      f"{stat['wert_multiplikator_14d_isgg']} (itemshop.gg) / {stat['wert_multiplikator_14d_fnnews']} (fortnitenews) -> {stat['implizite_neu_quote_wert_isgg']}; ohne Jam Tracks ~{stat['implizite_neu_quote_wert_ohne_jt_isgg_(Annahme)']}",
+      "SCHÄTZUNG", q("isgg_token", "fnnews") + EIGEN, "mittel", "Basis fuer Prognose-Parameter r."),
+    f("A2-25", "Fenster", "Fenster 5.12. 19:25 bis 19.12. 19:25 MEZ (14x24 h): 14 Shop-Resets (6.-19.12., je 01:00 MEZ) und 15 Shop-Tage (13 volle + 5.12. mit 5,6 h + 19.12. mit 18,4 h).",
+      "15 Shop-Tage / 14 Resets", "SCHÄTZUNG", EIGEN, "hoch", "Nur bei 14x24 h ohne Kappung; bei Kappung Ende 15.12. UTC: 11 Shop-Tage, 10 Resets; bei 15.12. 00:00 MEZ: 10 Shop-Tage, 9 Resets."),
+    f("A2-26", "Shop-Tag 5.12.", "Auffaellige Inhalte 5.12.: Lionel-Messi-Outfit + GOATed Glaive (letzter Tag), Comebacks Crazy Feet und Snow Sniper, neuer Olivia-Rodrigo-Jam-Track, Winter Legends (Alpine Lexa, Chilly, Sleetskull), One Piece (u. a. Tony Tony Chopper), Cap'n Hatsune Miku (1.500), Boundless (9 Outfits je 1.800 + Wrap 500), Get Your Kicks (12 Schuhe 600-1.200), Doki Doki Literature Club (Monika, Natsuki, Sayori, Yuri), Ramona Flowers.",
+      "s. Aussage", "TRACKER", q("fndb_today", "fnbr_1205", "itemshopgg_today", "gr_boundless", "gr_kicks", "metabot"), "mittel",
+      "Messi-Items liefen mit dem Reset 6.12. 01:00 MEZ aus. Boundless laeuft bis 7.12. 23:59 UTC (= 8.12. 00:59 MEZ); 8 Schuhe bis 6.12. 23:59 UTC, 4 bis 8.12."),
+    f("A2-27", "Shop-Tag 6.12.", "Shop 6.12. war zum Recherchezeitpunkt (00:40 MEZ) noch nicht live (Reset 01:00 MEZ). Leak-Liste nennt fuer 6.12. Shirakami Fubuki und Usada Pekora (hololive), fuer 8.12. einen Game-of-Thrones-Skin; fuer 5.12. Drake-Skin/Emote und Elf-on-the-Shelf-Sidekick.",
+      "nicht abrufbar", "LEAK", q("fnlk_1", "fnlk_2"), "niedrig",
+      "Inoffizielle Leak-Accounts; Termine widersprechen sich zwischen Posts teils (z. B. LEGO Pass 5.12. vs. 6.12.)."),
+    f("A2-28", "Waehrung", "Umrechnung V-Bucks -> USD zur Orientierung: itemshop.gg impliziert 11,24 USD je 1.000 V-Bucks; pirateshoptoken.org Untergrenze ~7,20 USD je 1.000.",
+      "7,20-11,24 USD / 1.000 V-Bucks", "SCHÄTZUNG", q("isgg_token", "pst_home") + EIGEN, "mittel", "Kein realer Geldwert; Items sind nicht handelbar."),
+    f("A2-29", "Datenluecke", "fortnite-api.com, fortnite.gg und epicgames.com waren in dieser Sitzung gesperrt (Netzwerk nur Paket-Registries); Websuche-Kontingent erschoepft. Keine API-Rohdaten, keine selbst gezaehlten Kategorien, 3./4.12. und Aug.-Okt. fehlen.",
+      "-", "SCHÄTZUNG", [], "hoch", "Fuer echte Zaehlung muss fortnite-api.com (und ggf. fortnite.gg) in den Netzwerkeinstellungen erlaubt werden."),
+    f("A2-30", "Widerspruch", "Zaehlweisen der Tracker weichen ab: 29.11. itemshop.gg 544 vs. fndb.gg 539; 1.12. 473 vs. 468; Jam-Track-Wert 65.000 vs. 66.000 (pirateshoptoken, verschiedene Tage).",
+      "Abweichung ~1 %", "TRACKER", q("isgg_hist", "fndb_hist", "pst_hist"), "mittel", "Geringe Abweichung, fuer Prognose unerheblich."),
+]
+
+prognose_json = {
+    "modell": "Verschiedene Items = J + j*(D-1) + (N-J)*(1+(D-1)*r); Skins = S*(1+(D-1)*r); Wert = 65.000 + j*(D-1)*500 + W*(1+(D-1)*r_wert)",
+    "label": "SCHÄTZUNG",
+    "parameter": PARAM,
+    "parameter_begruendung": PARAM_BEGRUENDUNG,
+    "kalibrierung": f"Mittel-Szenario mit D=14 ergibt {kalib:.0f} V-Bucks vs. itemshop.gg 831.000 (14 Tage ab 5.12.)",
+    "fenster": {k: {kk: vv for kk, vv in v.items() if kk != "tage"} for k, v in fenster.items()},
+    "szenario_A_14x24h": A,
+    "szenario_B_kappung_ende_15_12_utc": B,
+    "szenario_C_kappung_15_12_0000_mez": C,
+    "tracker_vergleich": {"itemshop_gg_14_tage_ab_5_12": 831000, "itemshop_gg_plus_19_12_eigene_ergaenzung": isgg_plus,
+                          "rekord_14_tage_itemshop_gg": 970700},
+    "usd_orientierung_A": usd, "usd_orientierung_B": usd_B,
+}
+
+tagesdaten = []
+for d in sorted(set(FNDB_OFFERS) | set(EXTRA)):
+    row = {"datum_shop_utc": d}
+    if d in FNDB_OFFERS:
+        row["offers_fndb"] = FNDB_OFFERS[d]
+    if d in EXTRA:
+        row.update({k: v for k, v in EXTRA[d].items() if not k.startswith("_")})
+    srcs = ([SRC[FNDB_SRC[d]][1]] if d in FNDB_OFFERS else []) + ([SRC[s][1] for s in EXTRA[d]["_src"]] if d in EXTRA else [])
+    row["label"] = "TRACKER" if d != "2026-07-26" else "PRESSE"
+    row["quellen"] = srcs
+    tagesdaten.append(row)
+
+out = {"agent": "Agent 2 - Item-Shop-Daten", "stand": ergebnis["stand"], "fakten": fakten,
+       "prognose": prognose_json, "tagesdaten": tagesdaten}
+(BASE.parent / "recherche" / "agent2_fakten.json").write_text(json.dumps(out, ensure_ascii=False, indent=2))
+print("\nFakten:", len(fakten), "| Tagesdaten:", len(tagesdaten))
