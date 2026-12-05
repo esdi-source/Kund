@@ -36,7 +36,7 @@ BASIS = 137_500  # OFFIZIELL (Epic Help-Artikel + @FortniteStatus, 7.11.2026)
 QUOTEN = [
     dict(id="community_700k", name="Community-Schätzung 1:700.000", nenner=700_000.0, faktor=None,
          label="LEAK",
-         gueltig="nie offiziell; kursierte vor Epics Veroeffentlichung (7.11.2026), durch Epic-Angabe überholt"),
+         gueltig="nie offiziell; kursierte vor Epics Veröffentlichung (7.11.2026), durch Epic-Angabe überholt"),
     dict(id="basis_1x", name="Basis 1:137.500 (Epic)", nenner=BASIS / 1.0, faktor=1.0, label="OFFIZIELL",
          gueltig="normale Matches außerhalb der Treasure Hours, ganze Mini-Season"),
     dict(id="th_1_5x", name="Treasure Hours 1,5x", nenner=BASIS / 1.5, faktor=1.5, label="OFFIZIELL",
@@ -106,8 +106,8 @@ erg["boost_pruefung"] = {
 # ---------------------------------------------------------------------------
 N_KURVE = np.unique(np.round(np.logspace(np.log10(10), np.log10(5_000_000), 60)).astype(int))
 kurven = {
-    "beschreibung": "P(mind. 1 Token) in Abhaengigkeit von der Zahl geöffneter Kisten N; x-Achse logarithmisch",
-    "x_achse": {"name": "Geoeffnete Kisten N", "skala": "log10", "min": int(N_KURVE[0]), "max": int(N_KURVE[-1])},
+    "beschreibung": "P(mind. 1 Token) in Abhängigkeit von der Zahl geöffneter Kisten N; x-Achse logarithmisch",
+    "x_achse": {"name": "Geöffnete Kisten N", "skala": "log10", "min": int(N_KURVE[0]), "max": int(N_KURVE[-1])},
     "y_achse": {"name": "P(mindestens ein Token)", "skala": "linear", "min": 0, "max": 1},
     "n": [int(n) for n in N_KURVE],
     "serien": [],
@@ -548,7 +548,7 @@ fakten = [
          anmerkung="Laut VICE in Epics Blogpost bestätigt, laut timesaver.gg auch in der In-Game-News-Kachel. FN_Assist "
                    "('Power Hour #10') rechnet 10x = 1 in 13.750. Die Nutzerangabe 1:13.750 ist exakt dieser 10x-Wert."),
     dict(id="Q06_community_700k", thema="Drop-Quote",
-         aussage="Die Quote 1:700.000 ist eine Community-Schätzung aus der Zeit vor Epics Veroeffentlichung; sie ist nicht "
+         aussage="Die Quote 1:700.000 ist eine Community-Schätzung aus der Zeit vor Epics Veröffentlichung; sie ist nicht "
                  "offiziell und durch die Epic-Angabe überholt (Token wäre damit ~5,1x seltener als laut Epic).",
          wert="1:700.000", label="LEAK",
          quellen=qs("twominute", "tweaktown", "yoxic", "frvr"), vertrauen="niedrig",
@@ -653,7 +653,7 @@ fakten = [
          wert="40-60 Mio.", label="SCHÄTZUNG", quellen=qs("agent7_py", "nacionale_peak"), vertrauen="niedrig",
          anmerkung="Keine offizielle DAU-Zahl verfügbar."),
     dict(id="B01_besitzer_extern", thema="Token-Besitzer",
-         aussage="Epic nennt keine Zahl der Token-Besitzer; eine Modellschaetzung (Beebom/piratetokentracker) lag bei "
+         aussage="Epic nennt keine Zahl der Token-Besitzer; eine Modellschätzung (Beebom/piratetokentracker) lag bei "
                  "~13.000-28.500 Spielern zum 26.11. (vor 3x/10x-Boosts).",
          wert="13.000-28.500 (Stand 26.11.)", label="PRESSE",
          quellen=qs("pirtracker", "beebom_drop"), vertrauen="niedrig",

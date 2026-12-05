@@ -9,7 +9,7 @@
    "id": "community_700k",
    "name": "Community-Schätzung 1:700.000",
    "label": "LEAK",
-   "gueltig": "nie offiziell; kursierte vor Epics Veroeffentlichung (7.11.2026), durch Epic-Angabe überholt",
+   "gueltig": "nie offiziell; kursierte vor Epics Veröffentlichung (7.11.2026), durch Epic-Angabe überholt",
    "faktor": null,
    "quote": "1:700.000",
    "nenner": 700000.0,
@@ -217,9 +217,9 @@
   "verhaeltnis_700k_zu_basis": 5.090909090909091
  },
  "kurven": {
-  "beschreibung": "P(mind. 1 Token) in Abhaengigkeit von der Zahl geöffneter Kisten N; x-Achse logarithmisch",
+  "beschreibung": "P(mind. 1 Token) in Abhängigkeit von der Zahl geöffneter Kisten N; x-Achse logarithmisch",
   "x_achse": {
-   "name": "Geoeffnete Kisten N",
+   "name": "Geöffnete Kisten N",
    "skala": "log10",
    "min": 10,
    "max": 5000000

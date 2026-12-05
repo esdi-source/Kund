@@ -152,7 +152,7 @@
   {
    "id": "Q06_community_700k",
    "thema": "Drop-Quote",
-   "aussage": "Die Quote 1:700.000 ist eine Community-Schätzung aus der Zeit vor Epics Veroeffentlichung; sie ist nicht offiziell und durch die Epic-Angabe überholt (Token wäre damit ~5,1x seltener als laut Epic).",
+   "aussage": "Die Quote 1:700.000 ist eine Community-Schätzung aus der Zeit vor Epics Veröffentlichung; sie ist nicht offiziell und durch die Epic-Angabe überholt (Token wäre damit ~5,1x seltener als laut Epic).",
    "wert": "1:700.000",
    "label": "LEAK",
    "quellen": [
@@ -519,7 +519,7 @@
   {
    "id": "B01_besitzer_extern",
    "thema": "Token-Besitzer",
-   "aussage": "Epic nennt keine Zahl der Token-Besitzer; eine Modellschaetzung (Beebom/piratetokentracker) lag bei ~13.000-28.500 Spielern zum 26.11. (vor 3x/10x-Boosts).",
+   "aussage": "Epic nennt keine Zahl der Token-Besitzer; eine Modellschätzung (Beebom/piratetokentracker) lag bei ~13.000-28.500 Spielern zum 26.11. (vor 3x/10x-Boosts).",
    "wert": "13.000-28.500 (Stand 26.11.)",
    "label": "PRESSE",
    "quellen": [
@@ -625,7 +625,7 @@
     "id": "community_700k",
     "name": "Community-Schätzung 1:700.000",
     "label": "LEAK",
-    "gueltig": "nie offiziell; kursierte vor Epics Veroeffentlichung (7.11.2026), durch Epic-Angabe überholt",
+    "gueltig": "nie offiziell; kursierte vor Epics Veröffentlichung (7.11.2026), durch Epic-Angabe überholt",
     "quote": "1:700.000",
     "p": 1.4285714285714286e-06,
     "p_prozent": 0.0001429,
@@ -2467,9 +2467,9 @@
   ]
  },
  "kurven": {
-  "beschreibung": "P(mind. 1 Token) in Abhaengigkeit von der Zahl geöffneter Kisten N; x-Achse logarithmisch",
+  "beschreibung": "P(mind. 1 Token) in Abhängigkeit von der Zahl geöffneter Kisten N; x-Achse logarithmisch",
   "x_achse": {
-   "name": "Geoeffnete Kisten N",
+   "name": "Geöffnete Kisten N",
    "skala": "log10",
    "min": 10,
    "max": 5000000
