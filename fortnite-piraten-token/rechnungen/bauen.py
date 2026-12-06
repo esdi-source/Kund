@@ -38,10 +38,10 @@ if saisonindex is None:  # Fallback: Werte aus dem Lauf vom 06.12.2026
 ISG = "https://itemshop.gg/fortnite/pirate-token"
 FNLK = "https://x.com/FortniteFNLK/status/2128965829450690713"
 plan = [
-    ("So 06.12.", 3, "Drake-Bundles (Captain X), hololive Fubuki &amp; Pekora mit Jam-Tracks, <b>Scout Elf</b> (Sidekick, nicht sofort nehmen). Lil Uzi Vert bleibt bis 12.12.", lb("PR", "https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/") + " " + lb("TR", ISG)),
+    ("So 06.12.", 3, "Neu u. a. <b>LISA</b> (bis Mi 9.12.), Snowstrike (bis Di 8.12.), Ventura. Drake nur als Jam-Tracks (bis 26.12.). Lil Uzi Vert bis 12.12. Die angekündigten Drake-Outfits, hololive und der Scout Elf fehlen (Stand 01:00).", lb("TR", "https://fortnite-api.com/v2/shop")),
     ("Mo 07.12.", 2, "Chill Vibez Pack: Echtgeld, also vermutlich nicht per Token. Sonst normale Rotation.", lb("LK", FNLK)),
     ("Di 08.12.", 3, "<b>Game of Thrones Skin + Direwolf Pup</b> (Sidekick, 1.500 V-Bucks): Sidekick-Entscheidung.", lb("LK", FNLK)),
-    ("Mi 09.12.", 2, "Keine sicheren Leaks. Täglich „Verlässt den Shop bald“ prüfen.", lb("SC")),
+    ("Mi 09.12.", 3, "<b>Letzter Tag für Doki Doki Literature Club</b> (z. B. Monika) und LISA: bis Do 10.12., 00:59 Uhr.", lb("TR", "https://fortnite-api.com/v2/shop")),
     ("Do 10.12.", 2, "Keine Leaks.", lb("SC")),
     ("Fr 11.12.", 2, "Lil Uzi Vert spätestens jetzt holen.", lb("TR", ISG)),
     ("Sa 12.12.", 2, "Lil Uzi Vert verlässt den Shop. Wochenend-Rotation.", lb("TR", ISG)),
@@ -49,7 +49,7 @@ plan = [
     ("Mo 14.12.", 3, "<b>Cap'n Hatsune Miku letzter Tag.</b>", lb("TR", ISG)),
     ("Di 15.12.", 2, "Aktivierungsfrist für andere Token-Besitzer (bis Mi 01:00). Für dich nur relevant, falls Epic doch kappt: dann ist das dein letzter Shop.", lb("SC")),
     ("Mi 16.12.", 3, "<b>Angry Birds</b>: Insel offiziell, Shop-Items laut Leak.", lb("OF", "https://noisypixel.net/angry-birds-new-games-fortnite-roblox-nex-playground-mobile/") + " " + lb("LK", "https://happygamer.com/angry-birds-fortnite-crossover-december-16-191366/")),
-    ("Do 17.12.", 3, "<b>v44.10 + Winterfest-Start</b> (Wartung vermutlich ab ca. 10 Uhr). Neue Shop-Items wahrscheinlich.", lb("OF", "https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693") + " " + lb("LK", "https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks")),
+    ("Do 17.12.", 3, "<b>v44.10 + Winterfest-Start</b> (Wartung vermutlich ca. 10–12 Uhr). Neue Shop-Items wahrscheinlich.", lb("OF", "https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693") + " " + lb("LK", "https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks")),
     ("Fr 18.12.", 3, "Kinostart <b>Avengers: Doomsday</b>: Marvel-Items möglich.", lb("LK", "https://happygamer.com/fortnite-avengers-doomsday-doctor-doom-skin-leak-191098/")),
     ("Sa 19.12.", 3, "<b>Letzter Tag:</b> Shop ab 01:00, bis spätestens ca. 19:00 alles holen. Sicherheitsplan: Wichtiges schon in der Nacht nach 01:00.", lb("SC")),
 ]
@@ -88,8 +88,25 @@ sens = {"N": a6["N_finale"], "c": a6["c_pro_10min"], "finale": a6["finale"]}
 pruef_html = '<p>Die unabhängige Prüfung läuft noch. Diese Seite wird danach aktualisiert.</p>'
 kj = P / "recherche/korrekturen.json"
 if kj.exists():
-    from pruefung_html import render  # kleines Hilfsmodul, s. pruefung_html.py
-    pruef_html = render(json.load(open(kj)), lb)
+    kd = json.load(open(kj))
+    SW = {"hoch": "sc", "mittel": "tr", "niedrig": "pr"}
+    def esc(x): return html.escape(str(x))
+    teile = [f'<p>Ein separater Prüf-Agent hat am {esc(kd["stand"][8:10] + "." + kd["stand"][5:7] + "." + kd["stand"][:4])} um {esc(kd["stand"][11:16])} Uhr alle Kernzahlen gegen die Quellen gehalten, '
+             f'frische Daten geladen und die Rechnungen mit eigenem Code nachgerechnet (<code>rechnungen/pruefung.py</code>). '
+             f'Ergebnis: <b>{len(kd["bestaetigt"])} bestätigt</b>, <b>{len(kd["korrekturen"])} Korrekturen</b>, <b>{len(kd["nicht_pruefbar"])} nicht prüfbar</b>. '
+             'Alle Korrekturen sind in dieser Seite bereits eingearbeitet.</p>',
+             '<h3>Korrekturen</h3><ul class="korr">']
+    for x in kd["korrekturen"]:
+        teile.append(f'<li><span class="lb {SW.get(x["schwere"], "pr")}">{esc(x["id"])} · {esc(x["schwere"])}</span> '
+                     f'<b>Vorher:</b> {esc(x["aussage_alt"])}<br><b>Jetzt:</b> {esc(x["korrektur"])}</li>')
+    teile.append('</ul><h3>Bestätigt</h3><ul class="korr">')
+    for x in kd["bestaetigt"]:
+        teile.append(f'<li>✔ {esc(x["aussage"])}</li>' if isinstance(x, dict) else f'<li>✔ {esc(x)}</li>')
+    teile.append('</ul><h3>Nicht prüfbar</h3><ul class="korr">')
+    for x in kd["nicht_pruefbar"]:
+        teile.append(f'<li>? {esc(x if isinstance(x, str) else x.get("aussage", x))}</li>')
+    teile.append('</ul>')
+    pruef_html = "\n".join(teile)
 
 # ---------- Ersetzen ----------
 out = vorlage.replace("/*CSS*/", css)

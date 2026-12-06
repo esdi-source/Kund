@@ -1,0 +1,242 @@
+{
+ "stand": "2026-12-06T01:10+01:00",
+ "pruefer": "unabhängiger Prüf-Agent",
+ "korrekturen": [
+  {
+   "id": "K01",
+   "aussage_alt": "Shop 06.12. (Agent 4 Tagesplan ★★★, Agent 8): Drake-Bundles/Outfits, hololive Fubuki & Pekora (+4 Jam-Tracks) und Scout Elf (Sidekick, 'seit 05./06.12.') sind im Shop",
+   "korrektur": "Laut fortnite-api.com/v2/shop (Shop-Datum 2026-12-06T00:00Z, abgerufen 01:06 MEZ) sind weder Drake-Outfits noch Fubuki/Pekora noch Scout Elf im Shop; auch im Shop vom 05.12. (21:00Z) fehlt Scout Elf. Von Drake gibt es nur 3 Jam-Tracks plus Paket (seit 05.12., bis 26.12.). Neu am 06.12. u. a.: LISA (1.500, bis 09.12.), Ventura/Venturion, Snowstrike (2.300, bis 08.12.), Infinity. Sidekicks im Shop: Cuddle Team Jr., Lil' Dill, Miso, The Best Cat (bis 14.12.) u. a. VORLÄUFIG: Epic kann den Shop nach Ende der v44.00-Downtime noch ändern, deshalb nach 01:07 MEZ erneut prüfen. Die Sidekick-Empfehlung 'Scout Elf' ist bis dahin nicht umsetzbar.",
+   "schwere": "hoch",
+   "beleg": "https://fortnite-api.com/v2/shop (Download /tmp/claude-0/s/910739545036/scratchpad/pruefung/dl/shop_neu.json)"
+  },
+  {
+   "id": "K02",
+   "aussage_alt": "Agent 7: 10x-Finale, 2x am 07.11. (@FortniteStatus), 3x am 04.12. und '100 Mio. unique players' mit Label OFFIZIELL",
+   "korrektur": "Label PRESSE (3x und 100 Mio.: PRESSE/LEAK). Für keinen der Werte habe ich eine Epic-Primärquelle gefunden. Für 07.11. 2x gilt laut timesaver.gg u. a.: 'kein FortniteStatus-Post auffindbar'. Für 10x schreibt ein Teil der Presse 'Leakers revealed'.",
+   "schwere": "mittel",
+   "beleg": "WebSearch (esportnow.gg, games.gg, timesaver.gg, theclick.gg); keine Epic-Seite im Index"
+  },
+  {
+   "id": "K03",
+   "aussage_alt": "Agent 5 §5: 'Laut gameboost hat Epic nie offizielle Dropchancen veröffentlicht'; 1:137.500 und 1:13.750 seien 'LEAK bzw. Community-Schätzungen'",
+   "korrektur": "Falsch. 1:137.500 pro Kiste und 1,5x in Treasure Hours stehen im Epic-Hilfeartikel a14361627 (OFFIZIELL). 1:13.750 ist der 10x-Wert (PRESSE). Nur 1:700.000 ist eine Community-Zahl.",
+   "schwere": "mittel",
+   "beleg": "https://www.epicgames.com/help/c-34254770/c-33726977/a14361627"
+  },
+  {
+   "id": "K04",
+   "aussage_alt": "Agent 1: Erste Treasure Hours 07.11.: 1,5x glaubwürdiger, 2x ohne Beleg (Widerspruch zu Agent 7: 2x OFFIZIELL)",
+   "korrektur": "Laut übereinstimmender PRESSE galten zwei Sessions: Session 1 (14–16 ET = 07.11., 20–22 MEZ) mit 1,5x und Session 2 (21–23 ET = 08.11., 03–05 MEZ) mit 2x. Beide Agents haben teilweise recht. Label PRESSE.",
+   "schwere": "niedrig",
+   "beleg": "timesaver.gg/blog/fortnite-treasure-hours, theclick.gg (Suchauszüge); Zeitumrechnung pruefung.py"
+  },
+  {
+   "id": "K05",
+   "aussage_alt": "Agent 4: Doki Doki Literature Club 'Ende 04.12. oder 09.12.?', Verlängerung bis 9.12. nur LEAK, Vertrauen mittel/niedrig",
+   "korrektur": "Bestätigt laut API-Shopdaten: DDLC (z. B. Monika 1.200) mit outDate 09.12.2026 23:59 UTC, also verfügbar bis Do 10.12., 00:59 MEZ.",
+   "schwere": "mittel",
+   "beleg": "fortnite-api.com/v2/shop (05.12. und 06.12.)"
+  },
+  {
+   "id": "K06",
+   "aussage_alt": "Agent 2 und Agent 3 (shop-07, shop-08): itemshop.gg 5.12. = 255.000 V-Bucks, Aktivierung 5.12. ≈ 831.000, Projektion 15.12. ≈ 939.000",
+   "korrektur": "Rohdaten itemshop.gg: Tageswert 05.12. = 264.300 V-Bucks (370 Items); Aktivierung 05.12. ≈ 841.000; bester Tag 15.12. ≈ 933.000 (05.12., 23:45), frisch (06.12., 01:06) ≈ 945.000 (Spanne 758k–1.392k). Die Prognose der nächsten 13 Tage beträgt jetzt 415k–918k statt 419k–932k. In zentral.py ISG['bester_tag_15_12'] und 'rest_p_lo/hi' aktualisieren und als schwankende Prognose kennzeichnen.",
+   "schwere": "mittel",
+   "beleg": "https://itemshop.gg/fortnite/pirate-token (roh/itemshop_pirate.html und pruefung/dl/itemshop_pirate_neu.html)"
+  },
+  {
+   "id": "K07",
+   "aussage_alt": "Mehrere Agents nutzen pirateshoptoken.org (Agent 2: 'gleich glaubwürdig' wie itemshop.gg), ofzenandcomputing.com, rosenberryrooms.com, beatcopgame.com, two-minute-drill.com, fortnitetokencup.wiki, piratetokentracker.com, spritechecklist.org, gamertagmythras.com, accountshark.net und beinsure.com als Belege",
+   "korrektur": "Agent 1 und Agent 8 stufen diese Seiten als SEO-/KI-Spam bzw. Händlerseiten ein. Aussagen, die nur auf ihnen beruhen, als 'schwach belegt' kennzeichnen oder streichen. Betroffen: pirateshoptoken-Tageswerte (297.900, 408.000, 385 Offers), Herkunft der '35 Kisten', Squad-Zähler 122.950, SpongeBob-Winterfest-2025, Besitzerzahlen.",
+   "schwere": "mittel",
+   "beleg": "agent1_regeln_fristen.md §0; agent8_nachrecherche.md (Kopf)"
+  },
+  {
+   "id": "K08",
+   "aussage_alt": "Agent 6: Token-Besitzer gesamt P10–P90 376.000–1.215.000 (Finale 97.000–308.000)",
+   "korrektur": "Die Arithmetik ist korrekt: Mein eigenes MC des Finales ergibt 97.467 / 173.762 / 308.588. Die Spanne ist aber eher zu eng, weil die Kistenrate c (Haupttreiber, Spearman 0,77) keine Datengrundlage hat. Nur als 'Größenordnung einige 100.000 (SCHÄTZUNG)' kommunizieren.",
+   "schwere": "mittel",
+   "beleg": "pruefung.py Abschnitt G"
+  },
+  {
+   "id": "K09",
+   "aussage_alt": "konsolidiert.json token.beebom_26_11 = 13.000–28.500 (Beebom) und Agent 7 'Token-Besitzer ~13.000–28.500' als Bezugsgröße",
+   "korrektur": "Per gezielter Suche nicht auffindbar. Die Zahl ist mit der offiziellen Quote kaum vereinbar (Agent 6: Sie würde ca. 0,3 Kisten pro 10 Min. pro Spieler bedeuten). Nicht als Beleg verwenden, allenfalls als 'frühe Presseschätzung, vermutlich auf 1:700.000 basierend'.",
+   "schwere": "niedrig",
+   "beleg": "WebSearch ohne Treffer; agent6_tokenschaetzung.md §7"
+  },
+  {
+   "id": "K10",
+   "aussage_alt": "fndb_archiv_analyse.py: Auswertung '86 Tage, 11.09.–05.12.'",
+   "korrektur": "Im Rohordner liegen 92 lückenlose Tage (05.09.–05.12.), alle mit Karten. Die ersten 6 Tage fehlen in der Auswertung, vermutlich vor Ende des Downloads gelaufen. Mit 92 Tagen: 15-Tage-Wert P10/P50/P90 = 608.000 / 658.300 / 769.540 statt 611.650 / 661.650 / 792.670. Praktisch ohne Einfluss.",
+   "schwere": "niedrig",
+   "beleg": "pruefung.py Abschnitt F"
+  },
+  {
+   "id": "K11",
+   "aussage_alt": "Agent 6: Season-Start 01.11., 09:00 ET (15:00 MEZ) angenommen",
+   "korrektur": "Epic-Statusseite: Die v43.00-Downtime lief 01.11. von 05:00 bis 08:00 UTC (abgeschlossen 08:13 UTC), Start also ca. 09:13 MEZ. Die Normalphase wird um 347 min länger (+0,7 %); vernachlässigbarer Einfluss.",
+   "schwere": "niedrig",
+   "beleg": "https://status.epicgames.com/api/v2/scheduled-maintenances.json"
+  },
+  {
+   "id": "K12",
+   "aussage_alt": "Agent 4: Downtime v44.10 (17.12.) 'Dauer 2–4 h', im Tagesplan 'ca. 10:00–14:00 MEZ'",
+   "korrektur": "Muster 2026 laut Statusseite (v42.30, v42.40, v43.10, v43.11): Beginn 4 AM ET (10:00 MEZ), geplant 90 min, beendet nach ca. 1,5–2 h. Realistisch ist also ca. 10:00–12:00 MEZ (SCHÄTZUNG).",
+   "schwere": "niedrig",
+   "beleg": "https://status.epicgames.com/api/v2/scheduled-maintenances.json"
+  },
+  {
+   "id": "K13",
+   "aussage_alt": "Agent 2: Shop vom 05.12. war für den Nutzer '5,6 h nutzbar'",
+   "korrektur": "Nur ca. 2 h 12 min (19:25 bis Downtime-Beginn 21:37 MEZ); danach waren alle Dienste offline bis 01:07 MEZ. Was am 05.12., 23:59 UTC auslief, war nur in diesem Zeitraum holbar.",
+   "schwere": "niedrig",
+   "beleg": "status.epicgames.com scheduled-maintenances (20:37–00:07 UTC)"
+  },
+  {
+   "id": "K14",
+   "aussage_alt": "Agent 5 §2.3: 'Statusseite: 16:27 bis 11:38 ET = 16:38 UTC'; Label 'OFFIZIELL (Statusseite via PRESSE)'",
+   "korrektur": "Tippfehler. Richtig ist 16:27:19–16:38:47 UTC = 11:27–11:38 ET = 17:27–17:38 MEZ, 11,5 min. Jetzt direkt von der Statusseite belegt (OFFIZIELL).",
+   "schwere": "niedrig",
+   "beleg": "https://status.epicgames.com/api/v2/incidents.json"
+  },
+  {
+   "id": "K15",
+   "aussage_alt": "Agent 6: Typical-Gamer-Fund am '2./3.12.2026'",
+   "korrektur": "02.12.2026 (Beebom, esports.gg).",
+   "schwere": "niedrig",
+   "beleg": "https://beebom.com/typical-gamer-gets-fortnite-pirate-token-after-200k-chests/"
+  },
+  {
+   "id": "K16",
+   "aussage_alt": "konsolidiert.json wert_vbucks.mittel = 841.000 als Wert 'des Fensters des Nutzers'",
+   "korrektur": "Rechnerisch korrekt übernommen. Inhaltlich gilt der Wert für die Shops 05.–18.12. (Aktivierung 05.12.). Der Shop vom 19.12. (bis 19:25) fehlt (Agent 2: ca. +45.000), der Anteil vom 05.12. war nur ca. 2 h nutzbar. Als TRACKER-Prognose kennzeichnen (sicher sind nur 264.300).",
+   "schwere": "niedrig",
+   "beleg": "itemshop_pirate.html ('264,300 certain … ~577,000 expected from the next 13 days')"
+  },
+  {
+   "id": "K17",
+   "aussage_alt": "Agent 6: Die '35 Kisten pro 10 Min.' stammen vermutlich aus Rechnern mit '35 Kisten pro Match'",
+   "korrektur": "Spekulation auf Basis von spritechecklist.org (SEO-Seite); als Vermutung kennzeichnen. Die übrige Kritik an der Nutzerrechnung bleibt gültig.",
+   "schwere": "niedrig",
+   "beleg": "agent6_tokenschaetzung.md §3.2"
+  }
+ ],
+ "bestaetigt": [
+  {
+   "aussage": "Quote 1:137.500 pro Kiste; Treasure Hours 1,5x (OFFIZIELL)",
+   "beleg": "https://www.epicgames.com/help/c-34254770/c-33726977/a14361627 (Suchindex), GGRecon, esports.gg"
+  },
+  {
+   "aussage": "10x = 1:13.750 am 05.12., 11:20–13:20 ET = 17:20–19:20 MEZ (PRESSE)",
+   "beleg": "games.gg, esportnow.gg, beebom.com; Zeitumrechnung pruefung.py"
+  },
+  {
+   "aussage": "Ausfall Login/Matchmaking 05.12. 17:27–17:38 MEZ (11,5 min), OFFIZIELL",
+   "beleg": "https://status.epicgames.com/api/v2/incidents.json"
+  },
+  {
+   "aussage": "Ausfall 18.11. 38 min (anderer Vorfall)",
+   "beleg": "status.epicgames.com incidents (37,9 min)"
+  },
+  {
+   "aussage": "v44.00-Downtime 05.12. 21:37 bis 06.12. 01:07 MEZ",
+   "beleg": "https://status.epicgames.com/api/v2/scheduled-maintenances.json"
+  },
+  {
+   "aussage": "Aktivierungsfrist 15.12. 7 PM ET = 6 PM GMT-6 = Mi 16.12. 01:00 MEZ",
+   "beleg": "playnews.gg, techstory.in; Rechnung pruefung.py"
+  },
+  {
+   "aussage": "Fensterende bei 14 × 24 h ab 05.12. 19:25 MEZ = Sa 19.12. 19:25 MEZ; 14 Resets, 15 Shop-Tage (Rechnung)",
+   "beleg": "pruefung.py Abschnitt A"
+  },
+  {
+   "aussage": "Hope-Outfits bei Aktivierung bis 05.12. 20:00 UTC (21:00 MEZ); Nutzer 95 min davor; Gutschrift bis 72 h (spätestens Di 08.12. ca. 19:25 MEZ)",
+   "beleg": "tier1settings.com, theclick.gg, timesaver.gg (Suchauszüge); Rechnung"
+  },
+  {
+   "aussage": "Epic-Rekorde 8,3 / 10,7 / 12,3 / 15,3 Mio.; Zero Hour 10,5 Mio.; 44,7 Mio. an einem Tag (2023)",
+   "beleg": "pcgamer.com, variety.com, gamespot.com, gamesradar.com, pushsquare.com, fortune.com"
+  },
+  {
+   "aussage": "Fortnite.GG 6,1 Mio. (04.11.2023), 14,34 Mio. (30.11.2024)",
+   "beleg": "pcgamer.com, insider-gaming.com"
+  },
+  {
+   "aussage": "800 V-Bucks = 8,99 € seit 19.03.2026; Battle Pass 800 V-Bucks; 12.500 = 89,99 $",
+   "beleg": "pcgames.de, gosugamers.net, dotesports.com, vice.com"
+  },
+  {
+   "aussage": "Mindestlohn 13,90 € (2026), 14,60 € (2027)",
+   "beleg": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+  },
+  {
+   "aussage": "itemshop.gg: ~841.000 bei Aktivierung 05.12.; Rekord 970.700 (20.11.–03.12.2026); 933.000 für 15.12. (Stand 05.12. 23:45); Bundles nicht im Wert",
+   "beleg": "https://itemshop.gg/fortnite/pirate-token (Rohdatei + frischer Abruf)"
+  },
+  {
+   "aussage": "Typical Gamer 196.880 (Beebom) / 197.180 (esports.gg), Fund 02.12. durch LEGIQN, Squad-Teilung",
+   "beleg": "beebom.com, esports.gg"
+  },
+  {
+   "aussage": "Lil Uzi Vert bis 12.12. 23:59 UTC (= 13.12. 00:59 MEZ); Cap'n Hatsune Miku bis 14.12.",
+   "beleg": "fortnite-api.com/v2/shop; WebSearch (beebom, igeeksblog: 12.12.)"
+  },
+  {
+   "aussage": "v44.10 am 17.12. (Epic-Zielangabe)",
+   "beleg": "https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693"
+  },
+  {
+   "aussage": "Winterfest 17.12.2026–07.01.2027 als LEAK (HYPEX), nicht von Epic bestätigt",
+   "beleg": "gamsgo.com, esportnow.gg"
+  },
+  {
+   "aussage": "Shop-Reset 00:00 UTC = 01:00 MEZ",
+   "beleg": "fortnite-api.com shop date 2026-12-06T00:00:00Z"
+  },
+  {
+   "aussage": "Wahrscheinlichkeitstabelle, Median 95.308 / 9.531, N10/N90/N99, Typical-Gamer-Perzentil 76,2 %, Likelihood-Ratio 1,61, 95-%-KI 1:53.452–1:7.788.194",
+   "beleg": "pruefung.py Abschnitt B"
+  },
+  {
+   "aussage": "Nutzerrechnung: 420 Kisten pro Kopf, 1.680 pro Squad, P = 11,50 %, × 10 Mio. = 1.150.165 (linear 1,22 Mio.); keine Doppelzählung, solange 35 pro Kopf gilt",
+   "beleg": "pruefung.py Abschnitt C"
+  },
+  {
+   "aussage": "Euro-Umrechnungen und Vergleiche in konsolidiert.json (Abweichung < 0,5 €)",
+   "beleg": "pruefung.py Abschnitt D"
+  },
+  {
+   "aussage": "fndb-Fenster 21.11.–05.12.: Wert 917.300 / 302 Outfits / 1.287 Einzel; eigene Zählung 912.300 / 304 / 1.286; Quantile bestätigt; Trennung Bundles/Jam-Tracks/Outfits sinnvoll",
+   "beleg": "pruefung.py Abschnitt F"
+  },
+  {
+   "aussage": "Agent 6 Basislauf (m_squad 2,28/2,49; Finale 74.068 Funde, 184.056 Empfänger) und MC des Finales (97k/174k/309k); Einheiten konsistent, keine Doppelzählung",
+   "beleg": "pruefung.py Abschnitt G"
+  },
+  {
+   "aussage": "Lotto-Vergleichswerte (Agent 7)",
+   "beleg": "Kombinatorik C(49,6) = 13.983.816"
+  },
+  {
+   "aussage": "Direwolf Pup war 22.–29.08.2026 im Shop (1.500 V-Bucks, 6 Stile)",
+   "beleg": "beebom.com/how-to-get-direwolf-pup-sidekick-in-fortnite, allthings.how"
+  }
+ ],
+ "nicht_pruefbar": [
+  "Epic 'mehr als 18 Mio.' gleichzeitig beim Out-of-Time-Konzert (05.12.): kein Suchtreffer",
+  "Fortnite.GG-Allzeitpeak 19.436.387 und HYPEX '16 Mio.+' (05.12.): fortnite.gg liefert 403, kein Suchtreffer",
+  "Fortnite.GG 11,62 Mio. (Big Bang 2023): nicht selbst geprüft",
+  "3x-Bonus am 04.12. 18–21 ET (5.12. 00–03 MEZ): eigene Suche ohne Beleg",
+  "'100 Mio. Season-Spieler' (Treasure Hunters): nur allgemeine 100-Mio.-MAU-Meldungen gefunden",
+  "Euro-Preise 2.400 = 22,99 €, 4.500 = 36,99 €, 12.500 = 89,99 €: im Suchauszug nicht bestätigt (USD-Struktur bestätigt)",
+  "Direwolf Pup und Game of Thrones am 08.12.; Angry-Birds-Kosmetik am 16.12. (LEAK)",
+  "Scout-Elf-Preis und -Erscheinungstermin; Drake-Outfit-Preise",
+  "Exaktes Fensterende (Timer ab Klick, keine Kappung): nur Presse, im Spiel per Countdown prüfen",
+  "Sidekick-Regel (1 pro Aktivierung oder 1 je Sidekick); Squad-Teilung (nur Presse und indirekt Epic)",
+  "Kistenrate der Gesamtbevölkerung (Haupttreiber Agent 6); Zählweise des Typical-Gamer-Zählers (Spieler oder Squad)",
+  "Tatsächliche Gutschrift der Hope-Outfits beim Nutzer (bis ca. 08.12.)",
+  "Endgültiger Shop 06.12. nach Ende der Downtime (01:07 MEZ)"
+ ]
+}

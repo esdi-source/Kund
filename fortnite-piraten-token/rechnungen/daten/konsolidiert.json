@@ -1,5 +1,5 @@
 {
- "stand": "06.12.2026 01:03",
+ "stand": "06.12.2026 01:15",
  "fenster": {
   "aktivierung": "2026-12-05T19:25:00+01:00",
   "ende_wahrscheinlich": "2026-12-19T19:25:00+01:00",
@@ -9,28 +9,28 @@
   "shop_tage": 15
  },
  "wert_vbucks": {
-  "niedrig": 661650,
+  "niedrig": 658300,
   "mittel": 841000,
   "hoch": 917300,
   "itemshopgg_mittel": 841000,
   "itemshopgg_spanne": [
-   683300,
-   1196300
+   679300,
+   1182300
   ],
   "fndb_15tage_p10_p50_p90": [
-   611650,
-   661650,
-   792670
+   608540,
+   658300,
+   773290
   ],
   "fndb_15tage_letztes": 917300
  },
  "skins": {
-  "p10": 202,
-  "p50": 224,
+  "p10": 203,
+  "p50": 222,
   "letztes": 302
  },
  "items": {
-  "p50": 946,
+  "p50": 940,
   "letztes": 1287
  },
  "cent_pro_vbuck": {
@@ -41,8 +41,8 @@
  },
  "euro": {
   "niedrig": {
-   "gross": 4763,
-   "klein": 7435
+   "gross": 4739,
+   "klein": 7398
   },
   "mittel": {
    "gross": 6055,
@@ -68,6 +68,7 @@
   "nutzer_squad_check": 0.115
  },
  "token": {
+  "hinweis": "Größenordnung einige 100.000; P10–P90 eher zu eng (Prüfung K08)",
   "gesamt": [
    376000,
    673000,
@@ -78,7 +79,7 @@
    173000,
    308000
   ],
-  "beebom_26_11": [
+  "beebom_26_11_nicht_auffindbar": [
    13000,
    28500
   ],

@@ -23,8 +23,8 @@ shop_tage = len(resets) + 1  # + angebrochener Shop vom 5.12.
 
 # ---------- 2. Wert des Fensters ----------
 fndb = json.load(open(H / "daten/fndb_archiv_auswertung.json"))["zusammenfassung"]
-ISG = {"aktivierung_5_12": 841_000, "heute_sicher": 264_300, "rest_p_lo": 419_000, "rest_p_hi": 932_000,
-       "rest_mittel": 577_000, "bester_tag_15_12": 933_000, "rekord": 970_700}
+ISG = {"aktivierung_5_12": 841_000, "heute_sicher": 264_300, "rest_p_lo": 415_000, "rest_p_hi": 918_000,
+       "rest_mittel": 577_000, "bester_tag_15_12": 945_000, "rekord": 970_700}  # Stand 06.12. 01:06 (Prüf-Agent), schwankende Prognose
 wert = {
     "itemshopgg_mittel": ISG["aktivierung_5_12"],
     "itemshopgg_spanne": [ISG["heute_sicher"] + ISG["rest_p_lo"], ISG["heute_sicher"] + ISG["rest_p_hi"]],
@@ -66,8 +66,8 @@ wkt = {
 
 # ---------- 5. Token-Besitzer (Agent 6, Monte Carlo) ----------
 a6 = json.load(open(H / "agent6_ergebnisse.json"))
-token = {"gesamt": [376_000, 673_000, 1_215_000], "finale": [97_000, 173_000, 308_000],
-         "beebom_26_11": [13_000, 28_500], "nutzer_rechnung_exakt": round(10e6 * p_mind(1680, 10))}
+token = {"hinweis": "Größenordnung einige 100.000; P10–P90 eher zu eng (Prüfung K08)", "gesamt": [376_000, 673_000, 1_215_000], "finale": [97_000, 173_000, 308_000],
+         "beebom_26_11_nicht_auffindbar": [13_000, 28_500], "nutzer_rechnung_exakt": round(10e6 * p_mind(1680, 10))}
 
 out = {
     "stand": datetime.now(BER).strftime("%d.%m.%Y %H:%M"),
