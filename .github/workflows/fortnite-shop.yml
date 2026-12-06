@@ -1,0 +1,56 @@
+name: Fortnite Shop-Tracker
+
+# Holt alle 30 Minuten den Item-Shop, ergänzt die Historie und veröffentlicht die App auf GitHub Pages.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  push:
+    branches: [main, claude/relaxed-bohr-amc739]
+    paths: ['fortnite-shop/**', '.github/workflows/fortnite-shop.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fortnite-shop
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fortnite-shop
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: fortnite-shop/package-lock.json
+
+      - name: Bisherige Historie holen
+        run: |
+          git fetch --depth=1 origin gh-pages || true
+          git show origin/gh-pages:data/history.json > /tmp/prev.json 2>/dev/null || echo "Noch keine Historie"
+
+      - run: npm ci
+      - run: npm test
+
+      - name: Shop abrufen und Historie ergänzen
+        run: node scripts/update-history.ts /tmp/prev.json public/data/history.json
+
+      - run: npm run build
+
+      - name: Auf GitHub Pages veröffentlichen
+        run: |
+          cd dist
+          touch .nojekyll
+          git init -q -b gh-pages
+          git config user.name "shop-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Shop-Stand $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
