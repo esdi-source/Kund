@@ -69,6 +69,7 @@ for tag in tage:
     typen = Counter(x["typ"] for x in einzel)
     typen_gesamt.update(typen)
     neu = len(keys - vortag) if vortag is not None else None
+    preise_heute = {x["key"]: (x["preis"] or 0, x["typ"]) for x in einzel}
     zeile = {
         "tag": tag,
         "angebote_kopf": kopfwert(t, "Offers"), "cosmetics_kopf": kopfwert(t, "Cosmetics"),
@@ -82,19 +83,28 @@ for tag in tage:
         "wert_outfits": sum(x["preis"] or 0 for x in outfits),
         "o_preis_einzel": round(statistics.mean([x["preis"] for x in einzel if x["preis"]])) if einzel else None,
         "o_preis_outfit": round(statistics.mean([x["preis"] for x in outfits if x["preis"]])) if outfits else None,
-        "keys": sorted(keys), "outfit_keys": sorted(x["key"] for x in outfits),
+        "keys": sorted(keys), "outfit_keys": sorted(x["key"] for x in outfits), "preise": preise_heute,
         "outfit_namen": sorted({x["name"] for x in outfits}),
     }
     erg.append(zeile); vortag = keys; alle_keys |= keys
 
 # Fenster-Kennzahlen: verschiedene Angebote/Outfits in gleitenden 14 bzw. 15 Shop-Tagen
 def fenster(n):
+    """Jedes Einzelangebot zählt einmal, zum ersten im Fenster gesehenen Preis (wie itemshop.gg; Bundles nicht im Wert)."""
     res = []
     for i in range(len(erg) - n + 1):
         w = erg[i:i + n]
         ks = set().union(*[set(z["keys"]) for z in w])
         os_ = set().union(*[set(z["outfit_keys"]) for z in w])
-        res.append({"start": w[0]["tag"], "verschiedene_angebote": len(ks), "verschiedene_outfits": len(os_)})
+        wert = {}
+        for z in w:
+            for k_, (pr, ty) in z["preise"].items():
+                wert.setdefault(k_, (pr, ty))
+        res.append({"start": w[0]["tag"], "verschiedene_angebote": len(ks), "verschiedene_outfits": len(os_),
+                    "verschiedene_einzel": len(wert),
+                    "wert": sum(v[0] for v in wert.values()),
+                    "wert_ohne_jam": sum(v[0] for v in wert.values() if v[1] != "Jam-Track"),
+                    "wert_outfits": sum(v[0] for v in wert.values() if v[1] == "Outfit")})
     return res
 
 f15 = fenster(15)
@@ -122,7 +132,18 @@ zus = {
                                         "max": max(x["verschiedene_outfits"] for x in f15)},
     "verschiedene_angebote_gesamt": len(alle_keys),
 }
+def quantile(xs, q):
+    xs = sorted(xs); i = q * (len(xs) - 1); lo = int(i); hi = min(lo + 1, len(xs) - 1)
+    return round(xs[lo] + (xs[hi] - xs[lo]) * (i - lo))
+for n in (14, 15):
+    f = fenster(n)
+    for feld in ("verschiedene_einzel", "verschiedene_outfits", "wert", "wert_ohne_jam", "wert_outfits"):
+        xs = [x[feld] for x in f]
+        zus[f"fenster{n}_{feld}"] = {"p10": quantile(xs, .1), "p50": quantile(xs, .5), "p90": quantile(xs, .9),
+                                      "min": min(xs), "max": max(xs), "n_fenster": len(xs)}
+    letzte = f[-1]
+    zus[f"fenster{n}_letztes"] = letzte
 for z in erg:
-    z.pop("keys"); z.pop("outfit_keys")
+    z.pop("keys"); z.pop("outfit_keys"); z.pop("preise")
 json.dump({"zusammenfassung": zus, "tage": erg, "fenster15": f15}, open(ausgabe, "w"), ensure_ascii=False, indent=1)
 print(json.dumps(zus, ensure_ascii=False, indent=1))

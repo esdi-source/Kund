@@ -455,19 +455,81 @@
       "anmerkung": "Begünstigt Szenario mittel/hoch."
     },
     {
+      "id": "shop-07",
+      "thema": "Shop-Basisdaten",
+      "aussage": "14-Tage-Werte laut Trackern (Listensummen)",
+      "wert": "Aktivierung 05.12.2026: 831.000 VB (itemshop.gg); Projektion Aktivierung 15.12.: 939.000 VB; Rekord 20.11.–03.12.2026: 970.700 VB; Aktivierung ~07.11.: 668.000 VB, Rekord bis dahin 23.04.–06.05.2026: 785.000 VB (fortnitenews)",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg: How Much Is the Fortnite Pirate Token Worth? (via Agent-2-Suchauszug)",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
+        },
+        {
+          "titel": "fortnitenews.com: Pirate Shop Token worth every two weeks since 2017 (via Agent-2-Suchauszug)",
+          "url": "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/"
+        },
+        {
+          "titel": "Agent 2: Rohdaten aus WebSearch (lokal)",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/daten/agent2_rohdaten_websearch.json"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Nicht selbst abgerufen, sondern aus den WebSearch-Auszügen von Agent 2 übernommen (mein Suchbudget erschöpft). itemshop.gg rechnet $ zum 800er-Satz (9.338 $)."
+    },
+    {
+      "id": "shop-08",
+      "thema": "Shop-Basisdaten",
+      "aussage": "Shop-Größe Nov./Dez. 2026",
+      "wert": "fndb.gg: Nov. 2026 Ø 394 Angebote/Tag (277–559, Spitze 28.11.); 05.12.: 414 Angebote; pirateshoptoken.org 05.12.: 385 zählbare Angebote, 297.900 VB inkl. ~65.000 VB Jam Tracks; itemshop.gg 05.12.: 255.000 VB; metabot.gg 05.12.: 77 Skins",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "fndb.gg: Item Shop History (via Agent-2-Suchauszug)",
+          "url": "https://fndb.gg/item-shop/history/"
+        },
+        {
+          "titel": "fndb.gg: Item Shop 5 December 2026 (via Agent-2-Suchauszug)",
+          "url": "https://fndb.gg/item-shop/"
+        },
+        {
+          "titel": "pirateshoptoken.org: Today's Free Value (via Agent-2-Suchauszug)",
+          "url": "https://pirateshoptoken.org/"
+        },
+        {
+          "titel": "itemshop.gg: How Much Is the Fortnite Pirate Token Worth? (via Agent-2-Suchauszug)",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
+        },
+        {
+          "titel": "metabot.gg: All Fortnite Skins 2026 (via Agent-2-Suchauszug)",
+          "url": "https://metabot.gg/en/fortnite/skins"
+        },
+        {
+          "titel": "Agent 2: Rohdaten aus WebSearch (lokal)",
+          "url": "file:///home/user/Kund/fortnite-piraten-token/rechnungen/daten/agent2_rohdaten_websearch.json"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Zählweisen der Tracker unterscheiden sich (Bundles, Jam Tracks, Duplikate)."
+    },
+    {
       "id": "wert-01",
       "thema": "Wert 2026 (a)",
-      "aussage": "Alles einmal claimen – Listensumme brutto (games.gg-Methode, 14 Resets)",
-      "wert": "niedrig 614.712 VB / mittel 789.023 VB / hoch 1.116.829 VB = 4.425 € / 5.680 € / 8.040 € (12.500er-Satz); 6.908 € / 8.867 € / 12.550 € (800er-Satz)",
+      "aussage": "Alles einmal claimen – Listensumme brutto (Tracker-Methode, 14 Resets/15 Shop-Tage)",
+      "wert": "niedrig 659.250 VB / mittel 875.308 VB / hoch 1.008.082 VB = 4.746 € / 6.302 € / 7.257 € (12.500er-Satz); 7.408 € / 9.836 € / 11.328 € (800er-Satz)",
       "label": "SCHÄTZUNG",
       "quellen": [
         {
-          "titel": "games.gg: How much is a Pirate Token worth",
-          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+          "titel": "itemshop.gg: How Much Is the Fortnite Pirate Token Worth? (via Agent-2-Suchauszug)",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
         },
         {
-          "titel": "AllThingsHow: Fortnite item shop today",
-          "url": "https://allthings.how/fortnite-item-shop-today/"
+          "titel": "fndb.gg: Item Shop 5 December 2026 (via Agent-2-Suchauszug)",
+          "url": "https://fndb.gg/item-shop/"
+        },
+        {
+          "titel": "pirateshoptoken.org: Today's Free Value (via Agent-2-Suchauszug)",
+          "url": "https://pirateshoptoken.org/"
         },
         {
           "titel": "PC Games: Fortnite erhöht V-Bucks-Preise",
@@ -475,18 +537,18 @@
         }
       ],
       "vertrauen": "mittel",
-      "anmerkung": "Reale Paketkombi ≈ 12.500er-Satz (+ <10 €)."
+      "anmerkung": "Mittel kalibriert auf itemshop.gg 831.000 VB (+1 Reset). Reale Paketkombi ≈ 12.500er-Satz (+<20 €). Agent 2 kommt unabhängig auf 670.000/881.000/1.054.000 VB."
     },
     {
       "id": "wert-02",
       "thema": "Wert 2026 (a')",
       "aussage": "Alles einmal – netto ohne Bundle-Doppelzählung, nur claimbare Angebote",
-      "wert": "387.269 / 562.179 / 893.463 VB = 2.788 € / 4.047 € / 6.432 € (12.500er)",
+      "wert": "415.327 / 623.657 / 806.465 VB = 2.990 € / 4.490 € / 5.806 € (12.500er)",
       "label": "SCHÄTZUNG",
       "quellen": [
         {
-          "titel": "games.gg: How much is a Pirate Token worth",
-          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+          "titel": "itemshop.gg: How Much Is the Fortnite Pirate Token Worth? (via Agent-2-Suchauszug)",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
         },
         {
           "titel": "AllThingsHow: Fortnite item shop today",
@@ -494,15 +556,19 @@
         }
       ],
       "vertrauen": "niedrig",
-      "anmerkung": "Annahme Bundle-Anteil am Listenwert 20–30 %, claimbar 90–100 %."
+      "anmerkung": "Annahme Bundle-Anteil am Listenwert 20–30 %, claimbar 90–100 %. Jam Tracks (~65.000 VB/Tag) sind enthalten."
     },
     {
       "id": "wert-03",
       "thema": "Wert 2026 (b)",
       "aussage": "Nur Outfits",
-      "wert": "~113 / ~157 / ~250 Outfits = 146.575 / 231.180 / 400.356 VB = 1.055 € / 1.664 € / 2.882 € (12.500er)",
+      "wert": "~151 / ~250 / ~304 verschiedene Outfits = 196.625 / 369.164 / 485.818 VB = 1.416 € / 2.658 € / 3.498 € (12.500er)",
       "label": "SCHÄTZUNG",
       "quellen": [
+        {
+          "titel": "metabot.gg: All Fortnite Skins 2026 (via Agent-2-Suchauszug)",
+          "url": "https://metabot.gg/en/fortnite/skins"
+        },
         {
           "titel": "AllThingsHow: Fortnite item shop today",
           "url": "https://allthings.how/fortnite-item-shop-today/"
@@ -513,7 +579,7 @@
         }
       ],
       "vertrauen": "mittel",
-      "anmerkung": "Ø Outfitpreis 1.300 / 1.475 / 1.600 VB (Annahme Rarity-Mix)."
+      "anmerkung": "Outfits am Tag 1: 55/70/80 (metabot 77 am 05.12.); Ø Outfitpreis 1.300/1.475/1.600 VB. Agent 2: 194/295/394 Skins."
     },
     {
       "id": "wert-04",
@@ -533,23 +599,27 @@
     {
       "id": "wert-05",
       "thema": "Wert 2027",
-      "aussage": "Wert eines 2027-Fensters (mittleres Szenario x Monatsfaktor)",
-      "wert": "Jan ~651.800 VB (4.692 €) ... Okt/März/Juni ~754.700 VB (5.433 €) ... Dez 1–15 ~789.000 VB (5.680 €)",
+      "aussage": "Wert möglicher 2027-Fenster (Normalfenster 668.000 VB x Wertindex)",
+      "wert": "Ende Nov. 968.600 VB (6.973 €) | Dez 1–15 881.760 VB (6.348 €) | Apr/Mai 788.240 VB (5.675 €) | Okt 734.800 VB (5.290 €) | Jan 601.200 VB (4.328 €); ohne bereits 2026 Besessenes: Ende Nov. ~737.000 | Apr/Mai ~650.000 | Okt ~628.000 | Dez ~611.000 VB",
       "label": "SCHÄTZUNG",
       "quellen": [
         {
-          "titel": "games.gg: How much is a Pirate Token worth",
-          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+          "titel": "fortnitenews.com: Pirate Shop Token worth every two weeks since 2017 (via Agent-2-Suchauszug)",
+          "url": "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/"
+        },
+        {
+          "titel": "itemshop.gg: How Much Is the Fortnite Pirate Token Worth? (via Agent-2-Suchauszug)",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
         }
       ],
       "vertrauen": "niedrig",
-      "anmerkung": "Ohne bereits 2026 Besessenes: Okt ~663.000 VB vs. Dez ~590.000 VB."
+      "anmerkung": "Wertindizes Apr/Mai, Ende Nov., Dez aus 2026er Trackerwerten (ein Referenzjahr!), übrige Monate geschätzt. Shopwachstum 2027 nicht eingerechnet."
     },
     {
       "id": "ovl-01",
       "thema": "Überschneidung",
       "aussage": "Wahrscheinlichkeit, dass ein im 2027-Fenster wiederkehrendes Outfit schon im Dez-2026-Fenster war",
-      "wert": "≈13–17 % (Feb–Nov), ≈19 % (Jan), ≈28 % (Dez 1–15); Sensitivität 8–31 %",
+      "wert": "Apr/Mai ≈19 %, Okt ≈16 %, Ende Nov. ≈25 %, Dez 1–15 ≈33 %, Jan ≈29 %; Sensitivität 10–37 %",
       "label": "SCHÄTZUNG",
       "quellen": [
         {
@@ -557,22 +627,26 @@
           "url": "https://allthings.how/fortnite-item-shop-today/"
         },
         {
+          "titel": "metabot.gg: All Fortnite Skins 2026 (via Agent-2-Suchauszug)",
+          "url": "https://metabot.gg/en/fortnite/skins"
+        },
+        {
           "titel": "Beebom: Every Fortnite Skin 2026 – total count",
           "url": "https://beebom.com/how-many-fortnite-skins-total-count/"
         },
         {
-          "titel": "games.gg: How much is a Pirate Token worth",
-          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+          "titel": "itemshop.gg: How Much Is the Fortnite Pirate Token Worth? (via Agent-2-Suchauszug)",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
         }
       ],
       "vertrauen": "niedrig",
-      "anmerkung": "Gamma-Poisson-Rotationsmodell: Pool 1.850 Shop-Outfits, 48 Outfits/Tag, 6 Tage Verweildauer, Heterogenität k=0,6, Persistenz 0,7, saisonaler Zusatz."
+      "anmerkung": "Gamma-Poisson-Rotationsmodell: Pool 1.850 Shop-Outfits, 55 Outfits/Tag (Dez. 2026: 70), 6 Tage Verweildauer, Heterogenität k=0,6, Persistenz 0,7, saisonaler Zusatz (Winter-/Black-Friday-Rückkehrer)."
     },
     {
       "id": "ovl-02",
       "thema": "Überschneidung",
       "aussage": "Erwartete Zahl verschiedener Outfits aus beiden Fenstern zusammen",
-      "wert": "2026: ~180 (Pool-Modell) bzw. 113–250 (Szenarien); 2027 Okt: ~167 im Fenster, ~20 doppelt -> ~147 effektiv neu; zusammen ~327 (Dez-2027: ~311, davon ~44 doppelt)",
+      "wert": "2026-Fenster ~216 Outfits (Pool-Modell; Szenarien 151–304). 2027 Apr/Mai: ~184 im Fenster, ~32 doppelt -> ~152 neu -> zusammen ~368; Ende Nov.: ~225, ~54 doppelt -> ~171 neu -> ~387; Dez 1–15: ~215, ~66 doppelt -> ~149 neu -> ~365",
       "label": "SCHÄTZUNG",
       "quellen": [
         {
@@ -582,6 +656,10 @@
         {
           "titel": "Beebom: Every Fortnite Skin 2026 – total count",
           "url": "https://beebom.com/how-many-fortnite-skins-total-count/"
+        },
+        {
+          "titel": "metabot.gg: All Fortnite Skins 2026 (via Agent-2-Suchauszug)",
+          "url": "https://metabot.gg/en/fortnite/skins"
         }
       ],
       "vertrauen": "niedrig",
@@ -590,31 +668,31 @@
     {
       "id": "empf-01",
       "thema": "Empfehlung 2027",
-      "aussage": "Aktivierung 2027 zum Start von Fortnitemares (Mitte/Ende Oktober, so dass der 31.10. im Fenster liegt); Alternativen: Season-Start März oder Juni bzw. Start einer Wunsch-Kollab; Anfang Dezember meiden (höchste Überschneidung + Deadline-Risiko)",
-      "wert": "Okt ≈ 147 effektiv neue Outfits vs. Dez 1–15 ≈ 131 (Basis-Modell)",
+      "aussage": "Aktivierung 2027 Ende November (z. B. Fr 19.11.2027 abends -> bis 03.12.2027; Black Friday 26.11.2027 im Fenster, möglichst auch Kapitel-Finale). Alternative mit weniger Überschneidung: 22.04.–05.05.2027 (Star-Wars-Tag 4.5.). Meiden: 1.–15.12. und Anfang Januar (höchste Überschneidung mit Dez. 2026).",
+      "wert": "Ende Nov. ≈ 737.000 VB Wert ohne Doppelte / ≈171 neue Outfits vs. Apr/Mai ≈650.000 / ≈152 vs. Dez ≈611.000 / ≈149 (Basis-Modell)",
       "label": "SCHÄTZUNG",
       "quellen": [
         {
-          "titel": "games.gg: How much is a Pirate Token worth",
-          "url": "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+          "titel": "itemshop.gg: How Much Is the Fortnite Pirate Token Worth? (via Agent-2-Suchauszug)",
+          "url": "https://itemshop.gg/fortnite/pirate-token"
+        },
+        {
+          "titel": "fortnitenews.com: Pirate Shop Token worth every two weeks since 2017 (via Agent-2-Suchauszug)",
+          "url": "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/"
         },
         {
           "titel": "theclick.gg: Fortnite Chapter 8 Release Date – December 5",
           "url": "https://www.theclick.gg/?p=114518"
-        },
-        {
-          "titel": "VICE: Fortnite V-Bucks price increase confirmed",
-          "url": "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
         }
       ],
       "vertrauen": "niedrig",
-      "anmerkung": "Monatsmuster aus früheren Jahren, 2027-Termine nicht live verifiziert (Suchbudget erschöpft). Unterschiede zwischen Monaten ±10–15 % -> persönliche Kollab-Vorlieben können wichtiger sein."
+      "anmerkung": "Stützt sich auf je EIN 2026er Rekordfenster (TRACKER). 2027-Termine (Kapitel-Finale, Events, Token-Frist) nicht bestätigt. Persönliche Kollab-Vorlieben können wichtiger sein als ±15 % Modellunterschied."
     },
     {
       "id": "fun-01",
       "thema": "Vergleiche",
-      "aussage": "Mittleres Szenario 789.023 VB = 5.680 € (12.500er-Satz)",
-      "wert": "409 h Mindestlohn (13,90 €) = 51 Achtstundentage = 10,2 Vollzeitwochen; 9,4 Monate Minijob-Grenze; 986 Battle Passes; 65,8 Jahre Crew-V-Bucks (Core) bzw. 41,1 Jahre (Gold); 63 x 12.500er-Paket; ~474 Crew-Monate (Annahme 11,99 €)",
+      "aussage": "Mittleres Szenario 875.308 VB = 6.302 € (12.500er-Satz)",
+      "wert": "453 h Mindestlohn (13,90 €) = 57 Achtstundentage = 11,3 Vollzeitwochen; 10,5 Monate Minijob-Grenze; 1.094 Battle Passes; 72,9 Jahre Crew-V-Bucks (Core) bzw. 45,6 Jahre (Gold); 70 x 12.500er-Paket; ~526 Crew-Monate (Annahme 11,99 €)",
       "label": "SCHÄTZUNG",
       "quellen": [
         {
@@ -749,256 +827,340 @@
   ],
   "monats_saisonalitaet": [
     {
-      "monat": "Jan",
-      "anlass": "Winterfest-Ausklang, Lunar New Year (spaet Jan./Feb.)",
+      "kandidat": "Jan",
+      "zeitraum_2027": "02.01.-15.01.",
+      "anlass": "Winterfest-Ausklang (Winter-Skins wie Dez. 2026)",
+      "wertindex_vs_normalfenster": 0.9,
+      "label_wertindex": "SCHAETZUNG",
       "faktor_neue_outfits": 0.7,
       "faktor_shopgroesse": 0.95,
-      "saisonaler_anteil_wiederholungen": 0.1,
-      "p_saisonale_wdh_schon_dez2026": 0.4,
-      "modell_outfits_im_14d_fenster": 142,
+      "saisonaler_anteil_wiederholungen": 0.25,
+      "p_saisonale_wdh_schon_dez2026": 0.5,
+      "modell_wert_vb": 601200,
+      "modell_wert_eur_12500er": 4328,
+      "modell_wert_ohne_bereits_besessenes_vb": 433921,
+      "modell_outfits_im_14d_fenster": 159,
       "modell_neue_outfits": 7.1,
-      "modell_p_wdh_schon_2026_pct": 18.9,
-      "modell_erwartet_doppelt": 25.4,
-      "modell_effektiv_neu": 116,
+      "modell_p_wdh_schon_2026_pct": 29.1,
+      "modell_erwartet_doppelt": 44.2,
+      "modell_effektiv_neu": 115,
       "label": "SCHAETZUNG",
       "vertrauen": "niedrig",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Feb",
-      "anlass": "Valentinstag, Lunar New Year",
+      "kandidat": "Feb",
+      "zeitraum_2027": "Mitte Feb.",
+      "anlass": "Valentinstag / Lunar New Year",
+      "wertindex_vs_normalfenster": 0.95,
+      "label_wertindex": "SCHAETZUNG",
       "faktor_neue_outfits": 0.9,
       "faktor_shopgroesse": 1.0,
       "saisonaler_anteil_wiederholungen": 0.15,
       "p_saisonale_wdh_schon_dez2026": 0.03,
-      "modell_outfits_im_14d_fenster": 150,
+      "modell_wert_vb": 634600,
+      "modell_wert_eur_12500er": 4569,
+      "modell_wert_ohne_bereits_besessenes_vb": 519499,
+      "modell_outfits_im_14d_fenster": 168,
       "modell_neue_outfits": 9.1,
-      "modell_p_wdh_schon_2026_pct": 15.0,
-      "modell_erwartet_doppelt": 21.2,
-      "modell_effektiv_neu": 129,
+      "modell_p_wdh_schon_2026_pct": 19.2,
+      "modell_erwartet_doppelt": 30.4,
+      "modell_effektiv_neu": 137,
       "label": "SCHAETZUNG",
       "vertrauen": "niedrig",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Mrz",
-      "anlass": "Season-Start (2026: ~19./20.03.)",
+      "kandidat": "Mrz",
+      "zeitraum_2027": "Season-Start (2026: ~19./20.03.)",
+      "anlass": "Season-Start",
+      "wertindex_vs_normalfenster": 1.05,
+      "label_wertindex": "SCHAETZUNG",
       "faktor_neue_outfits": 1.3,
-      "faktor_shopgroesse": 1.1,
+      "faktor_shopgroesse": 1.05,
       "saisonaler_anteil_wiederholungen": 0.05,
       "p_saisonale_wdh_schon_dez2026": 0.02,
-      "modell_outfits_im_14d_fenster": 166,
+      "modell_wert_vb": 701400,
+      "modell_wert_eur_12500er": 5050,
+      "modell_wert_ohne_bereits_besessenes_vb": 567196,
+      "modell_outfits_im_14d_fenster": 179,
       "modell_neue_outfits": 13.2,
-      "modell_p_wdh_schon_2026_pct": 16.8,
-      "modell_erwartet_doppelt": 25.8,
-      "modell_effektiv_neu": 140,
+      "modell_p_wdh_schon_2026_pct": 20.7,
+      "modell_erwartet_doppelt": 34.2,
+      "modell_effektiv_neu": 144,
       "label": "SCHAETZUNG",
       "vertrauen": "niedrig",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Apr",
-      "anlass": "Fruehling/Ostern",
-      "faktor_neue_outfits": 0.8,
-      "faktor_shopgroesse": 1.0,
-      "saisonaler_anteil_wiederholungen": 0.1,
+      "kandidat": "AprMai",
+      "zeitraum_2027": "22.04.-05.05.",
+      "anlass": "Star-Wars-Zeitraum (4. Mai); 2026er Rekord bis Nov.",
+      "wertindex_vs_normalfenster": 1.18,
+      "label_wertindex": "TRACKER",
+      "faktor_neue_outfits": 1.2,
+      "faktor_shopgroesse": 1.1,
+      "saisonaler_anteil_wiederholungen": 0.15,
       "p_saisonale_wdh_schon_dez2026": 0.02,
-      "modell_outfits_im_14d_fenster": 149,
-      "modell_neue_outfits": 8.1,
-      "modell_p_wdh_schon_2026_pct": 15.5,
-      "modell_erwartet_doppelt": 21.8,
-      "modell_effektiv_neu": 127,
-      "label": "SCHAETZUNG",
-      "vertrauen": "niedrig",
+      "modell_wert_vb": 788240,
+      "modell_wert_eur_12500er": 5675,
+      "modell_wert_ohne_bereits_besessenes_vb": 649732,
+      "modell_outfits_im_14d_fenster": 184,
+      "modell_neue_outfits": 12.2,
+      "modell_p_wdh_schon_2026_pct": 18.8,
+      "modell_erwartet_doppelt": 32.4,
+      "modell_effektiv_neu": 152,
+      "label": "SCHAETZUNG (Wertindex TRACKER-verankert)",
+      "vertrauen": "mittel",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Mai",
-      "anlass": "Star-Wars-Monat (4. Mai), Mini-Season moeglich",
-      "faktor_neue_outfits": 1.1,
-      "faktor_shopgroesse": 1.05,
-      "saisonaler_anteil_wiederholungen": 0.1,
-      "p_saisonale_wdh_schon_dez2026": 0.02,
-      "modell_outfits_im_14d_fenster": 158,
-      "modell_neue_outfits": 11.2,
-      "modell_p_wdh_schon_2026_pct": 15.9,
-      "modell_erwartet_doppelt": 23.3,
-      "modell_effektiv_neu": 135,
-      "label": "SCHAETZUNG",
-      "vertrauen": "niedrig",
-      "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
-        "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
-      ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
-    },
-    {
-      "monat": "Jun",
+      "kandidat": "Jun",
+      "zeitraum_2027": "Season-Start Sommer",
       "anlass": "Season-Start Sommer",
+      "wertindex_vs_normalfenster": 1.05,
+      "label_wertindex": "SCHAETZUNG",
       "faktor_neue_outfits": 1.3,
-      "faktor_shopgroesse": 1.1,
+      "faktor_shopgroesse": 1.05,
       "saisonaler_anteil_wiederholungen": 0.05,
       "p_saisonale_wdh_schon_dez2026": 0.02,
-      "modell_outfits_im_14d_fenster": 166,
+      "modell_wert_vb": 701400,
+      "modell_wert_eur_12500er": 5050,
+      "modell_wert_ohne_bereits_besessenes_vb": 567196,
+      "modell_outfits_im_14d_fenster": 179,
       "modell_neue_outfits": 13.2,
-      "modell_p_wdh_schon_2026_pct": 16.8,
-      "modell_erwartet_doppelt": 25.8,
-      "modell_effektiv_neu": 140,
+      "modell_p_wdh_schon_2026_pct": 20.7,
+      "modell_erwartet_doppelt": 34.2,
+      "modell_effektiv_neu": 144,
       "label": "SCHAETZUNG",
       "vertrauen": "niedrig",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Jul",
+      "kandidat": "Jul",
+      "zeitraum_2027": "Juli",
       "anlass": "Sommer-Event",
+      "wertindex_vs_normalfenster": 1.0,
+      "label_wertindex": "SCHAETZUNG",
       "faktor_neue_outfits": 0.9,
       "faktor_shopgroesse": 1.0,
       "saisonaler_anteil_wiederholungen": 0.1,
       "p_saisonale_wdh_schon_dez2026": 0.02,
-      "modell_outfits_im_14d_fenster": 150,
+      "modell_wert_vb": 668000,
+      "modell_wert_eur_12500er": 4809,
+      "modell_wert_ohne_bereits_besessenes_vb": 542267,
+      "modell_outfits_im_14d_fenster": 168,
       "modell_neue_outfits": 9.1,
-      "modell_p_wdh_schon_2026_pct": 15.5,
-      "modell_erwartet_doppelt": 21.8,
-      "modell_effektiv_neu": 128,
+      "modell_p_wdh_schon_2026_pct": 19.9,
+      "modell_erwartet_doppelt": 31.6,
+      "modell_effektiv_neu": 136,
       "label": "SCHAETZUNG",
       "vertrauen": "niedrig",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Aug",
-      "anlass": "Season-Start Spaetsommer",
+      "kandidat": "Aug",
+      "zeitraum_2027": "Season-Start Spaetsommer",
+      "anlass": "Season-Start",
+      "wertindex_vs_normalfenster": 1.05,
+      "label_wertindex": "SCHAETZUNG",
       "faktor_neue_outfits": 1.1,
       "faktor_shopgroesse": 1.05,
       "saisonaler_anteil_wiederholungen": 0.05,
       "p_saisonale_wdh_schon_dez2026": 0.02,
-      "modell_outfits_im_14d_fenster": 158,
+      "modell_wert_vb": 701400,
+      "modell_wert_eur_12500er": 5050,
+      "modell_wert_ohne_bereits_besessenes_vb": 565650,
+      "modell_outfits_im_14d_fenster": 177,
       "modell_neue_outfits": 11.2,
-      "modell_p_wdh_schon_2026_pct": 16.5,
-      "modell_erwartet_doppelt": 24.2,
-      "modell_effektiv_neu": 134,
+      "modell_p_wdh_schon_2026_pct": 20.7,
+      "modell_erwartet_doppelt": 34.2,
+      "modell_effektiv_neu": 142,
       "label": "SCHAETZUNG",
       "vertrauen": "niedrig",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Sep",
-      "anlass": "Geburtstag, Schulstart",
+      "kandidat": "Sep",
+      "zeitraum_2027": "Sept.",
+      "anlass": "Geburtstag",
+      "wertindex_vs_normalfenster": 1.0,
+      "label_wertindex": "SCHAETZUNG",
       "faktor_neue_outfits": 0.9,
       "faktor_shopgroesse": 1.0,
       "saisonaler_anteil_wiederholungen": 0.1,
       "p_saisonale_wdh_schon_dez2026": 0.02,
-      "modell_outfits_im_14d_fenster": 150,
+      "modell_wert_vb": 668000,
+      "modell_wert_eur_12500er": 4809,
+      "modell_wert_ohne_bereits_besessenes_vb": 542267,
+      "modell_outfits_im_14d_fenster": 168,
       "modell_neue_outfits": 9.1,
-      "modell_p_wdh_schon_2026_pct": 15.5,
-      "modell_erwartet_doppelt": 21.8,
-      "modell_effektiv_neu": 128,
+      "modell_p_wdh_schon_2026_pct": 19.9,
+      "modell_erwartet_doppelt": 31.6,
+      "modell_effektiv_neu": 136,
       "label": "SCHAETZUNG",
       "vertrauen": "niedrig",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Okt",
-      "anlass": "Fortnitemares (Halloween-Skins kehren zurueck)",
+      "kandidat": "Okt",
+      "zeitraum_2027": "18.10.-31.10.",
+      "anlass": "Fortnitemares (Halloween-Rueckkehrer)",
+      "wertindex_vs_normalfenster": 1.1,
+      "label_wertindex": "SCHAETZUNG",
       "faktor_neue_outfits": 1.4,
       "faktor_shopgroesse": 1.1,
       "saisonaler_anteil_wiederholungen": 0.35,
       "p_saisonale_wdh_schon_dez2026": 0.03,
-      "modell_outfits_im_14d_fenster": 167,
+      "modell_wert_vb": 734800,
+      "modell_wert_eur_12500er": 5290,
+      "modell_wert_ohne_bereits_besessenes_vb": 628335,
+      "modell_outfits_im_14d_fenster": 186,
       "modell_neue_outfits": 14.2,
-      "modell_p_wdh_schon_2026_pct": 13.2,
-      "modell_erwartet_doppelt": 20.2,
-      "modell_effektiv_neu": 147,
+      "modell_p_wdh_schon_2026_pct": 15.7,
+      "modell_erwartet_doppelt": 27.0,
+      "modell_effektiv_neu": 159,
       "label": "SCHAETZUNG",
       "vertrauen": "niedrig",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Nov",
-      "anlass": "Kapitel-Finale-Vorlauf",
+      "kandidat": "NovAnf",
+      "zeitraum_2027": "Anf. Nov.",
+      "anlass": "Normalfenster (Referenz 668.000 VB)",
+      "wertindex_vs_normalfenster": 1.0,
+      "label_wertindex": "TRACKER",
       "faktor_neue_outfits": 0.8,
       "faktor_shopgroesse": 1.0,
       "saisonaler_anteil_wiederholungen": 0.1,
       "p_saisonale_wdh_schon_dez2026": 0.05,
-      "modell_outfits_im_14d_fenster": 149,
+      "modell_wert_vb": 668000,
+      "modell_wert_eur_12500er": 4809,
+      "modell_wert_ohne_bereits_besessenes_vb": 539637,
+      "modell_outfits_im_14d_fenster": 167,
       "modell_neue_outfits": 8.1,
-      "modell_p_wdh_schon_2026_pct": 15.8,
-      "modell_erwartet_doppelt": 22.2,
-      "modell_effektiv_neu": 127,
-      "label": "SCHAETZUNG",
-      "vertrauen": "niedrig",
+      "modell_p_wdh_schon_2026_pct": 20.2,
+      "modell_erwartet_doppelt": 32.0,
+      "modell_effektiv_neu": 135,
+      "label": "SCHAETZUNG (Wertindex TRACKER-verankert)",
+      "vertrauen": "mittel",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     },
     {
-      "monat": "Dez1-15",
-      "anlass": "Kapitelstart + Winter-Skins (Ueberschneidung mit Dez-2026!)",
-      "faktor_neue_outfits": 1.6,
-      "faktor_shopgroesse": 1.15,
+      "kandidat": "NovEnde",
+      "zeitraum_2027": "19.11.-02.12.",
+      "anlass": "Black Friday + Kapitel-Finale; 2026er Allzeitrekord",
+      "wertindex_vs_normalfenster": 1.45,
+      "label_wertindex": "TRACKER",
+      "faktor_neue_outfits": 1.3,
+      "faktor_shopgroesse": 1.4,
       "saisonaler_anteil_wiederholungen": 0.3,
-      "p_saisonale_wdh_schon_dez2026": 0.5,
-      "modell_outfits_im_14d_fenster": 175,
-      "modell_neue_outfits": 16.3,
-      "modell_p_wdh_schon_2026_pct": 27.9,
-      "modell_erwartet_doppelt": 44.3,
-      "modell_effektiv_neu": 131,
-      "label": "SCHAETZUNG",
-      "vertrauen": "niedrig",
+      "p_saisonale_wdh_schon_dez2026": 0.35,
+      "modell_wert_vb": 968600,
+      "modell_wert_eur_12500er": 6973,
+      "modell_wert_ohne_bereits_besessenes_vb": 736687,
+      "modell_outfits_im_14d_fenster": 225,
+      "modell_neue_outfits": 13.2,
+      "modell_p_wdh_schon_2026_pct": 25.4,
+      "modell_erwartet_doppelt": 53.8,
+      "modell_effektiv_neu": 171,
+      "label": "SCHAETZUNG (Wertindex TRACKER-verankert)",
+      "vertrauen": "mittel",
       "quellen": [
-        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/",
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
         "https://www.theclick.gg/?p=114518",
-        "https://games.gg/fortnite/guides/how-much-is-a-pirate-token-worth/"
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
       ],
-      "anmerkung": "Monatsmuster aus früheren Jahren (nicht live belegt); Modellwerte aus agent3_wert.py"
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
+    },
+    {
+      "kandidat": "Dez",
+      "zeitraum_2027": "Aktivierung 01.-15.12.",
+      "anlass": "Kapitelstart/Winterfest - wie Dez. 2026!",
+      "wertindex_vs_normalfenster": 1.32,
+      "label_wertindex": "TRACKER",
+      "faktor_neue_outfits": 1.6,
+      "faktor_shopgroesse": 1.3,
+      "saisonaler_anteil_wiederholungen": 0.35,
+      "p_saisonale_wdh_schon_dez2026": 0.55,
+      "modell_wert_vb": 881760,
+      "modell_wert_eur_12500er": 6348,
+      "modell_wert_ohne_bereits_besessenes_vb": 611103,
+      "modell_outfits_im_14d_fenster": 215,
+      "modell_neue_outfits": 16.3,
+      "modell_p_wdh_schon_2026_pct": 33.2,
+      "modell_erwartet_doppelt": 66.0,
+      "modell_effektiv_neu": 149,
+      "label": "SCHAETZUNG (Wertindex TRACKER-verankert)",
+      "vertrauen": "mittel",
+      "quellen": [
+        "https://fortnitenews.com/how-much-is-fortnites-pirate-shop-token-worth-every-two-weeks-since-2017-priced/",
+        "https://itemshop.gg/fortnite/pirate-token",
+        "https://www.theclick.gg/?p=114518",
+        "https://www.vice.com/en/article/fortnite-v-bucks-price-increase-confirmed-by-epic-games-new-prices-explained/"
+      ],
+      "anmerkung": "Wertindex TRACKER-verankert (2026er Werte) nur für AprMai, NovAnf, NovEnde, Dez; übrige Monate und alle Neu-/Überschneidungsfaktoren = Muster früherer Jahre, nicht live belegt. Modellwerte aus agent3_wert.py"
     }
   ]
 }

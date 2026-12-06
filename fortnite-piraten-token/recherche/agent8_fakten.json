@@ -1,0 +1,669 @@
+{
+  "stand": "2026-12-06T01:00+01:00",
+  "agent": "Agent 8 – Nachrecherche",
+  "fakten": [
+    {
+      "id": "A1_marshmello",
+      "thema": "Rekord gleichzeitig",
+      "aussage": "Marshmello-Konzert am 2.2.2019: Epic nennt rund 10,7 Mio. gleichzeitige Spieler (damals Rekord)",
+      "wert": "10.700.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Variety: Marshmello concert draws nearly 11 million players",
+          "url": "https://variety.com/2019/gaming/news/fortnite-in-game-marshmello-concert-draws-nearly-11-million-players-1203144953"
+        },
+        {
+          "titel": "PocketGamer.biz: surpasses concurrent record with 10.7m players",
+          "url": "https://pocketgamer.biz/news/70082/fortnites-dj-marshmello-concert-surpasses-games-concurrent-record-with-107-players/"
+        },
+        {
+          "titel": "Wikipedia: Fortnite Marshmello concert",
+          "url": "https://en.wikipedia.org/wiki/Fortnite_Marshmello_concert"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Vorheriger Rekord 8,3 Mio. (Schmetterlings-Event Nov. 2018, Epic). Epic sprach von rund +2,5 Mio., nachgerechnet +2,4 Mio. (SCHÄTZUNG)"
+    },
+    {
+      "id": "A2_the_end",
+      "thema": "Zuschauer statt Spieler",
+      "aussage": "'The End' (13.10.2019): Epic hat keine Zahl gleichzeitiger Spieler im Spiel veröffentlicht. Über 7 Mio. Zuschauer auf allen Plattformen; Twitch 1,7 Mio. gleichzeitig (Rekord für eine Spielkategorie), YouTube 4,3 Mio., Twitter-Spitze 1,4 Mio.",
+      "wert": "Spieler: nicht veröffentlicht; Zuschauer: >7 Mio.",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Fortnite Insider: Epic hat keine Spielerzahl genannt",
+          "url": "https://fortniteinsider.com/?p=32048"
+        },
+        {
+          "titel": "PocketGamer.biz: The End viewed by seven million people live",
+          "url": "https://www.pocketgamer.biz/fortnites-the-end-event-was-viewed-by-seven-million-people-live"
+        },
+        {
+          "titel": "Hypebeast: The End broke Twitch and Twitter records",
+          "url": "https://hypebeast.com/2019/10/fortnite-black-hole-twitch-twitter-records"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Eine Quelle nennt 10,7 Mio. Spieler; das ist eine Verwechslung mit Marshmello. SullyGnome (TRACKER) misst auf Twitch über 1,6 Mio."
+    },
+    {
+      "id": "A3_astronomical_peak",
+      "thema": "Rekord gleichzeitig",
+      "aussage": "Travis Scott 'Astronomical', erste Show (April 2020): 12,3 Mio. gleichzeitige Spieler laut Epic, damals Allzeitrekord",
+      "wert": "12.300.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "GameSpot: Travis Scott Event Draws Record-Breaking Numbers",
+          "url": "https://www.gamespot.com/articles/fortnite-travis-scott-event-draws-record-breaking-/1100-6476541/"
+        },
+        {
+          "titel": "Engadget: 12.3 million concurrent",
+          "url": "https://www.engadget.com/fortnite-travis-scott-astronomical-051908825.html"
+        },
+        {
+          "titel": "NPR (24.04.2020)",
+          "url": "https://www.npr.org/sections/coronavirus-live-updates/2020/04/24/843631981/travis-scotts-fortnite-event-draws-record-audience"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Den genauen Tag der ersten Show habe ich nicht live belegt; das Datum stammt aus den Berichten vom 24.04.2020"
+    },
+    {
+      "id": "A3_astronomical_unique",
+      "thema": "Spieler insgesamt",
+      "aussage": "'Astronomical', alle 5 Shows: mehr als 27,7 Mio. verschiedene Spieler und 45,8 Mio. Teilnahmen",
+      "wert": "27.700.000 verschiedene / 45.800.000 Teilnahmen",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "PocketGamer.biz (Update 28.04.2020)",
+          "url": "https://www.pocketgamer.biz/fortnites-astronomical-travis-scott-concert-player-record"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Kein Gleichzeitig-Wert. Im Schnitt 1,65 Teilnahmen pro Spieler (SCHÄTZUNG)"
+    },
+    {
+      "id": "A4_galactus",
+      "thema": "Rekord gleichzeitig",
+      "aussage": "Galactus-Event 'The Devourer of Worlds' am 1.12.2020: 15,3 Mio. gleichzeitige Spieler (Epic-Tweet vom 2.12.2020, Guinness-Rekord). Zusätzlich 3,4 Mio. Zuschauer auf YouTube und Twitch",
+      "wert": "15.300.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Guinness World Records: Most concurrently played videogame",
+          "url": "https://www.guinnessworldrecords.com/world-records/563750-most-concurrently-played-videogame"
+        },
+        {
+          "titel": "GameSpot: Galactus Event Sets New Concurrent Player Record",
+          "url": "https://gamespot.com/articles/fortnites-marvel-galactus-event-sets-new-concurrent-player-record/1100-6485054/"
+        },
+        {
+          "titel": "Game Informer (02.12.2020)",
+          "url": "https://gameinformer.com/2020/12/02/fortnite-sees-record-number-of-concurrent-players-for-galactus-showdown"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Bestätigt. Bis 5.12.2026 der höchste Epic-Wert. Den Original-Tweet habe ich nur über Zitate gesehen"
+    },
+    {
+      "id": "A5_og_peak",
+      "thema": "Rekord gleichzeitig (Tracker)",
+      "aussage": "Start Season OG am 4.11.2023: Fortnite.GG misst als Spitze 6.172.463 gleichzeitige Spieler, damals Tracker-Allzeitrekord",
+      "wert": "6.172.463",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "GamesRadar: smashing its concurrent player record",
+          "url": "https://www.gamesradar.com/fortnite-is-smashing-its-concurrent-player-record-thanks-to-the-return-of-the-original-chapter-1-map"
+        },
+        {
+          "titel": "PC Gamer: record-setting 6M concurrent players",
+          "url": "https://pcgamer.com/the-return-of-fortnites-original-map-brings-a-record-setting-6m-players-to-the-game"
+        },
+        {
+          "titel": "Dexerto: shatters peak player record",
+          "url": "https://dexerto.com/fortnite/fortnite-shatters-peak-player-record-with-season-og-launch-2368577"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Rekord nur in Tracker-Daten (Epic-API erst seit April 2023). Einzelne Quellen datieren den Wert auf den 5.11.2023"
+    },
+    {
+      "id": "A5_og_tag",
+      "thema": "Spieler pro Tag",
+      "aussage": "Start Season OG: 44,7 Mio. Spieler an einem Tag und 102 Mio. Spielstunden ('biggest day in Fortnite's history')",
+      "wert": "44.700.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "VGC: biggest ever day with 44m players",
+          "url": "https://videogameschronicle.com/news/fortnite-enjoys-its-biggest-day-in-history-following-its-return-to-the-original-map"
+        },
+        {
+          "titel": "Fortune (06.11.2023)",
+          "url": "https://fortune.com/2023/11/06/fortnite-record-players-epic-games-fortniteog/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Verschiedene Spieler pro Tag, kein Gleichzeitig-Wert. Gemeint ist Sa 4.11.2023; Epic twitterte am Folgetag ('Yesterday')"
+    },
+    {
+      "id": "A6_big_bang",
+      "thema": "Rekord gleichzeitig (Tracker)",
+      "aussage": "'The Big Bang' (Eminem) am 2.12.2023: 11.616.374 gleichzeitige Spieler laut ShiinaBR bzw. Fortnite.GG",
+      "wert": "11.616.374",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "Sportskeeda: concurrent player count surpasses 11 million",
+          "url": "https://sportskeeda.com/fortnite/news-how-many-live-fortnite-the-big-bang-event-concurrent-player-count-surpasses-11-million"
+        },
+        {
+          "titel": "Dexerto: more showings after server issues",
+          "url": "https://dexerto.com/fortnite/fortnite-adds-more-eminem-big-bang-showings-after-server-issues-lock-players-out-2411794"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Keine Epic-Zahl gefunden, auch keine Gesamtzahl der Spieler. Warteschlangen und Zusatzshows. Twitch-Spitze 3.291.525 (Streams Charts)"
+    },
+    {
+      "id": "A7_remix_tracker",
+      "thema": "Rekord gleichzeitig (Tracker)",
+      "aussage": "'Remix: The Finale' am 30.11.2024: Fortnite.GG-Spitze 14.343.880 gleichzeitige Spieler, bis 5.12.2026 Tracker-Allzeitrekord",
+      "wert": "14.343.880",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "Dexerto: breaks all-time concurrent player record",
+          "url": "https://dexerto.com/fortnite/fortnite-breaks-all-time-concurrent-player-record-during-juice-wrld-event-2995022"
+        },
+        {
+          "titel": "Push Square: 14 Million Concurrent Players",
+          "url": "https://pushsquare.com/news/2024/11/fortnite-attracts-14-million-concurrent-players-to-hip-hop-concert-event"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Bestätigt"
+    },
+    {
+      "id": "A7_remix_epic",
+      "thema": "Rekord gleichzeitig",
+      "aussage": "'Remix: The Finale': laut Epic auf X mehr als 14 Mio. gleichzeitige Spieler und über 3 Mio. Stream-Zuschauer; Rekord für ein In-Game-Konzert",
+      "wert": "mehr als 14.000.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Music Business Worldwide",
+          "url": "https://musicbusinessworldwide.com/fortnites-remix-the-finale-concert-draws-over-14m-players-breaking-records"
+        },
+        {
+          "titel": "uDiscover Music",
+          "url": "https://www.udiscovermusic.com/news/fortnite-virtual-concert-remix-the-finale-record-audience"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Epic nannte es einen Konzertrekord, keinen Allzeitrekord (Galactus lag mit 15,3 Mio. höher)"
+    },
+    {
+      "id": "A8_zero_hour",
+      "thema": "Event gleichzeitig",
+      "aussage": "'Zero Hour' (Finale Kapitel 6) am 29.11.2025: laut Epic auf X 10,5 Mio. Spieler im Spiel und über 3 Mio. Stream-Zuschauer",
+      "wert": "10.500.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "PC Gamer: 10.5 million players",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/fortnites-latest-live-event-drew-in-10-5-million-players-to-see-godzilla-hatsune-miku-homer-simpson-and-countless-other-characters-fight-a-giant-squid-man"
+        },
+        {
+          "titel": "Push Square: Over 10.5 Million Concurrent Players",
+          "url": "https://www.pushsquare.com/news/2025/12/over-10-5-million-concurrent-players-show-up-for-avengers-endgame-esque-fortnite-event"
+        },
+        {
+          "titel": "Streams Charts: Twitch 977,6K",
+          "url": "https://streamscharts.com/news/fortnite-zero-hour-chapter-7-live-event-broke-twitch"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Kein Rekord. Keinen Fortnite.GG-Wert gefunden. Epics Wortlaut ('joined us in-game') sagt nicht eindeutig 'gleichzeitig'"
+    },
+    {
+      "id": "A8_2026_vor_finale",
+      "thema": "Rekordversuche 2026",
+      "aussage": "Kein Event-Rekord in 2026 vor dem 5.12.2026 gefunden",
+      "wert": "–",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "mittel",
+      "anmerkung": "Negativbefund aus 2 Suchen. Saisonwerte vom November 2026 siehe agent5_fakten.json"
+    },
+    {
+      "id": "A9_oot_epic",
+      "thema": "Out of Time",
+      "aussage": "Out of Time (Drake) am 5.12.2026: laut Epic mehr als 18 Mio. gleichzeitige Spieler, 'largest event ever', Rekord für digitale Konzerte",
+      "wert": "mehr als 18.000.000",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Billboard: Drake Fortnite Concert Recap",
+          "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/"
+        },
+        {
+          "titel": "Yahoo Entertainment: Inside Drake's Epic Fortnite Concert",
+          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/inside-drake-epic-fortnite-concert-213400447.html"
+        },
+        {
+          "titel": "Just Jared (05.12.2026)",
+          "url": "https://www.justjared.com/2026/12/05/drake-fortnite-concert-setlist-full-performance-video-record/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Bestätigt. Gegenüber Galactus +17,6 % (SCHÄTZUNG)"
+    },
+    {
+      "id": "A9_oot_tracker",
+      "thema": "Out of Time",
+      "aussage": "Fortnite.GG-Spitze am 5.12.2026 rund 20 Minuten nach Konzertbeginn: 19.436.387 gleichzeitige Spieler, neuer Allzeitrekord",
+      "wert": "19.436.387",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "aroundprague.cz (zitiert Polygon)",
+          "url": "https://aroundprague.cz/en/news/technology/drake-s-fortnite-concert-sets-player-record-what-happens-after-out-of-time"
+        },
+        {
+          "titel": "TechNewsReel",
+          "url": "https://technewsreel.com/gaming/fortnite-sets-digital-concert-record-with-drake-out-of-time-event"
+        },
+        {
+          "titel": "Jake Lucky auf X",
+          "url": "https://x.com/JakeSucky/status/2129324385869918249"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Bestätigt. Gegenüber 14.343.880 +35,5 %, gegenüber Epics 18 Mio. +8,0 % (SCHÄTZUNG). inmusicblog nennt abweichend 19,3 Mio."
+    },
+    {
+      "id": "A9_oot_weitere",
+      "thema": "Out of Time",
+      "aussage": "Weitere Epic-Zahlen (Teilnehmer insgesamt, Spieler am Tag, Stream-Zuschauer, Twitch-Spitze) waren am 6.12. um 01:00 MEZ nicht auffindbar",
+      "wert": "nicht gefunden",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "7mmo (mehr als 19 Mio., auf Tracker-Basis)",
+          "url": "https://7mmo.com/threads/fortnite-breaks-world-record-after-more-than-19-million-players-tune-in-to-drakes-out-of-time-concert.13056/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Negativbefund aus 3 Suchen. 'Mehr als 19 Mio.' geht auf Fortnite.GG zurück, nicht auf Epic. Bei früheren Events kamen Gesamtzahlen erst Tage später"
+    },
+    {
+      "id": "B1_miku",
+      "thema": "Shop 9.-20.12.",
+      "aussage": "Bundle Cap'n Hatsune Miku laut Tracker bis 14.12. im Shop",
+      "wert": "bis 14.12.2026",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg News",
+          "url": "https://itemshop.gg/news"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Neu gegenüber Agent 4"
+    },
+    {
+      "id": "B1_uzi",
+      "thema": "Shop 9.-20.12.",
+      "aussage": "Lil Uzi Vert bis 12.12. im Shop",
+      "wert": "bis 12.12.2026",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg News",
+          "url": "https://itemshop.gg/news"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Deckt sich mit Agent 4"
+    },
+    {
+      "id": "B1_angry_birds_map",
+      "thema": "Shop 9.-20.12.",
+      "aussage": "Angry Birds: Egg Wars (UEFN-Insel von Rovio und Team Unite) startet am 16.12.2026 in Fortnite",
+      "wert": "16.12.2026",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Noisy Pixel: Rovio announces new Angry Birds games for Fortnite",
+          "url": "https://noisypixel.net/angry-birds-new-games-fortnite-roblox-nex-playground-mobile/"
+        },
+        {
+          "titel": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/angry-birds-announces-expansion/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Ankündigung von Rovio, nur über Presse gesehen. Die Insel ist gratis, also für den Token egal"
+    },
+    {
+      "id": "B1_angry_birds_cosmetics",
+      "thema": "Shop 9.-20.12.",
+      "aussage": "Angry-Birds-Kosmetik im Shop am 16.12. (Trailer von HYPEX am 2.12. geteilt)",
+      "wert": "16.12.2026",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "HappyGamer: Angry Birds x Fortnite reportedly lands December 16",
+          "url": "https://happygamer.com/angry-birds-fortnite-crossover-december-16-191366/"
+        },
+        {
+          "titel": "Threads @santaitofn",
+          "url": "https://www.threads.com/@santaitofn/post/DgdnJZykR4A/video-angry-birds-x-fortnite-trailer-the-official-trailer-for-the-angry-birds-x/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Variante A: im Fenster. Variante B (Ende 16.12. 00:59 MEZ): 1 Minute vor dem Shop-Reset, also außerhalb"
+    },
+    {
+      "id": "B1_porsche_gt3",
+      "thema": "Shop",
+      "aussage": "Porsche 911 GT3 RS als Bundle für 2.800 V-Bucks im Shop vom 5.12., dazu Felgenvariante Pyro Red",
+      "wert": "2.800 V-Bucks",
+      "label": "TRACKER",
+      "quellen": [
+        {
+          "titel": "itemshop.gg Fortnite",
+          "url": "https://itemshop.gg/fortnite"
+        },
+        {
+          "titel": "fndb.gg Item Shop",
+          "url": "https://fndb.gg/item-shop/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Ob es am 6.12. noch im Shop ist und ob Autos per Token gehen, ist offen"
+    },
+    {
+      "id": "B1_doomsday",
+      "thema": "Shop / Kollab",
+      "aussage": "Avengers: Doomsday: Doctor Doom kommt ab 5.12. ins LEGO-Odyssey-Update 'DOOMED'. US-Kinostart 18.12.2026. BR-Shop-Skins (Doom, MCU-Thor, Cyclops) nur geleakt, ohne Datum",
+      "wert": "Kino 18.12.2026",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Beebom: LEGO Fortnite Avengers Doomsday collab",
+          "url": "https://beebom.com/lego-fortnite-avengers-doomsday-collab-announced/"
+        },
+        {
+          "titel": "Wikipedia: Avengers: Doomsday",
+          "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+        },
+        {
+          "titel": "HappyGamer: Doom, Thor and Cyclops leak",
+          "url": "https://happygamer.com/fortnite-avengers-doomsday-doctor-doom-skin-leak-191098/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "LEGO-Update laut Epic-In-Game-News (OFFIZIELL). BR-Skins sind LEAK mit niedrigem Vertrauen. Kinostart ist jetzt live belegt"
+    },
+    {
+      "id": "B1_undatiert",
+      "thema": "Shop Dezember",
+      "aussage": "Leaks nur mit 'December' ohne Tag: Metal Sonic, Ken Karson, League of Legends, Porsche 911 Turbo (RLE), Doctor Doom, Thor, Cyclops, Hello Neighbor",
+      "wert": "ohne Datum",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "FNLK auf X",
+          "url": "https://x.com/FortniteFNLK/status/2128965829450690713"
+        },
+        {
+          "titel": "Docky auf X",
+          "url": "https://x.com/iamdocky/status/2128966387368403253"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Metal Sonic, LoL und Porsche standen vorher unter 'November' und sind nicht erschienen"
+    },
+    {
+      "id": "B1_9_15_leer",
+      "thema": "Shop 9.-15.12.",
+      "aussage": "Für die Shop-Tage 9. bis 15.12.2026 keine tagesgenauen Leaks gefunden",
+      "wert": "keine",
+      "label": "SCHÄTZUNG",
+      "quellen": [],
+      "vertrauen": "mittel",
+      "anmerkung": "Negativbefund aus 3 gezielten Suchen. Leaks kommen meist erst 1 bis 3 Tage vorher"
+    },
+    {
+      "id": "B1_shakira",
+      "thema": "Shop",
+      "aussage": "Shakira als nächste 'Music Icon' nur als Gerücht, ohne Datum und ohne Item-Liste",
+      "wert": "ohne Datum",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "HappyGamer: Shakira reportedly coming",
+          "url": "https://happygamer.com/shakira-fortnite-collab-leak-192561/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": "Laut Agent 4 bereits Battle-Pass-Skin (Stufe 60)"
+    },
+    {
+      "id": "B1_preise",
+      "thema": "Shop",
+      "aussage": "Preis des Scout-Elf-Sidekicks weiter unbestätigt (Community-Schätzung 1.200 bis 1.500 V-Bucks). Preis des Drake-Skins nicht gefunden",
+      "wert": "unbestätigt",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "theclick.gg: Elf on the Shelf Sidekick",
+          "url": "https://www.theclick.gg/fortnite-elf-on-the-shelf-sidekick/"
+        }
+      ],
+      "vertrauen": "niedrig",
+      "anmerkung": ""
+    },
+    {
+      "id": "B2_v4410",
+      "thema": "Updates",
+      "aussage": "v44.10 ist von Epic auf den 17.12.2026 angesetzt (Forum: 'Fix targeted for v44.10 (December 17)')",
+      "wert": "17.12.2026",
+      "label": "OFFIZIELL",
+      "quellen": [
+        {
+          "titel": "Unreal-Engine-Forum: v44.00 Known Issues and Pre-Release Updates",
+          "url": "https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Zielangabe, keine formelle Ankündigung. Kann sich verschieben. Uhrzeit der Wartung nicht veröffentlicht"
+    },
+    {
+      "id": "B2_winterfest",
+      "thema": "Events",
+      "aussage": "Winterfest 2026 vom 17.12.2026 bis 7.1.2027 (Leak von HYPEX und ShiinaBR). Epic hat es bis Ende November nicht angekündigt; seit 5.12. keine neuen Infos gefunden",
+      "wert": "17.12.2026 bis 07.01.2027",
+      "label": "LEAK",
+      "quellen": [
+        {
+          "titel": "VICE: Fortnite Update Schedule for 2026 Leaked",
+          "url": "https://www.vice.com/en/article/fortnite-update-schedule-2026-fortnitemares-chapter-8-dates/"
+        },
+        {
+          "titel": "esportnow.gg: Winterfest 2026",
+          "url": "https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks"
+        },
+        {
+          "titel": "unplayed.gg: Winterfest 2026",
+          "url": "https://unplayed.gg/blog/fortnite-winterfest-2026"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Das Enddatum ist unsicherer als der Start. 2 Gratis-Skins geleakt, Weihnachts-Skins für den Shop noch nicht"
+    },
+    {
+      "id": "B3_fenster",
+      "thema": "Token-Fenster",
+      "aussage": "Keine Quelle bestätigt eine Kappung des Fensters am 15.12. Der 15.12. ist die Aktivierungsfrist; die 14 Tage laufen ab Aktivierung",
+      "wert": "Variante A: bis Sa 19.12.2026, 19:25 MEZ",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "games.gg: Pirate Shop Access, Deadline",
+          "url": "https://games.gg/fortnite/guides/fortnite-pirate-shop-explained/"
+        },
+        {
+          "titel": "theclick.gg: Pirate Shop token expiry",
+          "url": "https://www.theclick.gg/fortnite-pirate-shop-token-expiry/"
+        },
+        {
+          "titel": "Beebom: How much longer is the Pirate Token",
+          "url": "https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Keine Epic-Aussage gefunden. Eine Quelle rechnet vor: Aktivierung am 14.12. bringt Zugriff bis etwa 28./29.12. Nur der Ingame-Countdown ist ein sicherer Beleg"
+    },
+    {
+      "id": "B3_frist_uhrzeit",
+      "thema": "Token-Frist",
+      "aussage": "Aktivierungsfrist '15.12., 7 PM ET' und '6 PM GMT-6' sind identisch: 16.12.2026 00:00 UTC = Mi 16.12., 01:00 MEZ",
+      "wert": "16.12.2026 01:00 MEZ",
+      "label": "SCHÄTZUNG",
+      "quellen": [
+        {
+          "titel": "games.gg",
+          "url": "https://games.gg/fortnite/guides/fortnite-pirate-shop-explained/"
+        }
+      ],
+      "vertrauen": "hoch",
+      "anmerkung": "Umrechnung mit Python (zoneinfo)"
+    },
+    {
+      "id": "B3_neue_berichte",
+      "thema": "Token-Fenster",
+      "aussage": "Keine Spielerberichte vom 5./6.12. zur Aktivierung nach dem Konzert gefunden. 'Vaulted' (Yahoo Tech) meint das Ende der Truhen-Drops, nicht das Ende aktivierter Zugänge",
+      "wert": "–",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "Yahoo Tech: all-time player record amid Pirate Shop Token fever",
+          "url": "https://tech.yahoo.com/gaming/articles/fortnite-breaks-time-player-record-183334939.html"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Die Deutung von 'vaulted' ist meine Interpretation. Drop-Rate am letzten Tag laut Bericht zehnfach erhöht"
+    },
+    {
+      "id": "B4_sidekick",
+      "thema": "Sidekick-Regel",
+      "aussage": "Mehrheit der Quellen: nur 1 Gratis-Sidekick pro Aktivierung, und zwar einer, den man noch nicht besitzt. Minderheit (VICE, games.gg, Fortnite-Wiki): je 1 Kopie jedes berechtigten Sidekicks",
+      "wert": "1 Sidekick (konservativ)",
+      "label": "PRESSE",
+      "quellen": [
+        {
+          "titel": "esportnow.gg",
+          "url": "https://esportnow.gg/games/news/fortnite-now-has-a-pirate-token-that-makes-all-shop-items-free"
+        },
+        {
+          "titel": "Gaming Route",
+          "url": "https://gamingroute.com/fortnite-pirate-shop-access/"
+        },
+        {
+          "titel": "gamertagmythras: 'only ONE free Sidekick per activation'",
+          "url": "https://gamertagmythras.com/blog/fortnite/fortnite-pirate-shop-token-chest-odds"
+        },
+        {
+          "titel": "VICE: 'one copy of each eligible Sidekick'",
+          "url": "https://www.vice.com/en/article/fortnite-pirate-shop-token-how-to-get/"
+        },
+        {
+          "titel": "Fortnite-Wiki: Pirate Shop",
+          "url": "https://fortnite.weirdgloop.org/w/Pirate_Shop"
+        }
+      ],
+      "vertrauen": "mittel",
+      "anmerkung": "Ingame-Wortlaut nicht gefunden. Zwei Quellen schreiben die 1-Sidekick-Grenze dem Ingame-Text zu. Vor dem ersten Claim im Spiel prüfen"
+    }
+  ],
+  "rekord_zeitleiste": [
+    {
+      "datum": "2019-02-02",
+      "ereignis": "Marshmello-Konzert",
+      "gleichzeitig": 10700000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://variety.com/2019/gaming/news/fortnite-in-game-marshmello-concert-draws-nearly-11-million-players-1203144953"
+    },
+    {
+      "datum": "2020-04-24",
+      "ereignis": "Astronomical (Travis Scott), erste Show; Datum = Berichtsdatum",
+      "gleichzeitig": 12300000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://www.gamespot.com/articles/fortnite-travis-scott-event-draws-record-breaking-/1100-6476541/"
+    },
+    {
+      "datum": "2020-12-01",
+      "ereignis": "The Devourer of Worlds (Galactus)",
+      "gleichzeitig": 15300000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://www.guinnessworldrecords.com/world-records/563750-most-concurrently-played-videogame"
+    },
+    {
+      "datum": "2023-11-04",
+      "ereignis": "Start Season OG (Kapitel 4)",
+      "gleichzeitig": 6172463,
+      "quelle_typ": "TRACKER",
+      "url": "https://www.gamesradar.com/fortnite-is-smashing-its-concurrent-player-record-thanks-to-the-return-of-the-original-chapter-1-map"
+    },
+    {
+      "datum": "2023-12-02",
+      "ereignis": "The Big Bang (Eminem)",
+      "gleichzeitig": 11616374,
+      "quelle_typ": "TRACKER",
+      "url": "https://sportskeeda.com/fortnite/news-how-many-live-fortnite-the-big-bang-event-concurrent-player-count-surpasses-11-million"
+    },
+    {
+      "datum": "2024-11-30",
+      "ereignis": "Remix: The Finale (Epic: mehr als 14 Mio.)",
+      "gleichzeitig": 14000000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://musicbusinessworldwide.com/fortnites-remix-the-finale-concert-draws-over-14m-players-breaking-records"
+    },
+    {
+      "datum": "2024-11-30",
+      "ereignis": "Remix: The Finale",
+      "gleichzeitig": 14343880,
+      "quelle_typ": "TRACKER",
+      "url": "https://dexerto.com/fortnite/fortnite-breaks-all-time-concurrent-player-record-during-juice-wrld-event-2995022"
+    },
+    {
+      "datum": "2025-11-29",
+      "ereignis": "Zero Hour (Finale Kapitel 6)",
+      "gleichzeitig": 10500000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://www.pushsquare.com/news/2025/12/over-10-5-million-concurrent-players-show-up-for-avengers-endgame-esque-fortnite-event"
+    },
+    {
+      "datum": "2026-12-05",
+      "ereignis": "Out of Time (Drake; Epic: mehr als 18 Mio.)",
+      "gleichzeitig": 18000000,
+      "quelle_typ": "OFFIZIELL",
+      "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/"
+    },
+    {
+      "datum": "2026-12-05",
+      "ereignis": "Out of Time (Drake), Fortnite.GG-Spitze",
+      "gleichzeitig": 19436387,
+      "quelle_typ": "TRACKER",
+      "url": "https://aroundprague.cz/en/news/technology/drake-s-fortnite-concert-sets-player-record-what-happens-after-out-of-time"
+    }
+  ]
+}
