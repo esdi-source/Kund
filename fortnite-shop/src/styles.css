@@ -115,9 +115,10 @@ button.fig:active { background: rgba(255,255,255,0.04); }
 .tick { position: absolute; top: 4px; right: 4px; width: 40px; height: 40px; border: 0; background: none; padding: 8px; display: grid; place-items: center; }
 .tick i { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.45); background: rgba(0,0,0,0.18); display: grid; place-items: center; transition: background 0.15s; }
 .tick svg { width: 14px; height: 14px; opacity: 0; }
-.tile.got .art, .tile.got .bg { filter: saturate(0.35) brightness(0.55); }
-.tile.got .tick i { background: #fff; border-color: #fff; }
-.tile.got .tick svg { opacity: 1; color: #111; }
+.tile.got::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 3px #2fd46f; background: linear-gradient(180deg, rgba(47, 212, 111, 0.38), rgba(47, 212, 111, 0.08) 55%); pointer-events: none; }
+.tile.got .info { background: linear-gradient(transparent, rgba(6, 46, 24, 0.85) 38%, rgba(5, 38, 20, 0.96)); }
+.tile.got .tick i { width: 26px; height: 26px; background: #2fd46f; border-color: #2fd46f; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35); }
+.tile.got .tick svg { opacity: 1; color: #fff; width: 16px; height: 16px; }
 
 /* Detail-Ansicht */
 .scrim { position: fixed; inset: 0; background: rgba(3, 5, 12, 0.7); z-index: 40; display: flex; align-items: flex-end; justify-content: center; animation: fade 0.15s ease; }
@@ -144,7 +145,8 @@ button.fig:active { background: rgba(255,255,255,0.04); }
 .contents li img { aspect-ratio: 1; object-fit: cover; width: 100%; background: #222a44; }
 .contents li div { padding: 6px 8px 8px; line-height: 1.25; }
 .contents li small { color: var(--mute); display: block; }
-.contents li.got { opacity: 0.55; }
+.contents li.got { box-shadow: inset 0 0 0 2px #2fd46f; }
+.contents li.got div { color: #9ff0bf; }
 .sactions { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
 .sactions .btn { flex: 1 1 160px; }
 .link { color: var(--mute); font-size: 14px; background: none; border: 0; text-decoration: underline; padding: 10px 0; }
