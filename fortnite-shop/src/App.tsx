@@ -221,10 +221,8 @@ export default function App() {
           <div className="wrap">
             <Stage
               plan={plan} now={now} newCount={newOffers.length} newValue={newValue} fetchedAt={shop ? new Date(shop.fetchedAt) : null}
-              minDur={minDur} daySel={dayFilter} loading={loading}
+              minDur={minDur} loading={loading}
               tokenEndAt={token?.end ?? null} hasSecond={!!second}
-              onDay={d => setFilter(d ? `day:${d}` : 'all')}
-              onFilter={f => setFilter(f)}
               onCollectAll={collectAll}
               onRetry={load}
             />
@@ -262,7 +260,7 @@ export default function App() {
           </div>
         )}
 
-        {tab === 'stats' && <Stats stats={stats} vbuck={vbuck} today={today} now={now} owned={owned} onOpen={setOpen} />}
+        {tab === 'stats' && <Stats plan={plan} onDay={d => { setFilter(`day:${d}`); setTab('shop'); window.scrollTo(0, 0) }} stats={stats} vbuck={vbuck} today={today} now={now} owned={owned} onOpen={setOpen} />}
 
         {tab === 'me' && (
           <Me

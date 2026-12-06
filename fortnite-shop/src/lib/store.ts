@@ -22,7 +22,9 @@ export interface Profile {
   seeded?: boolean | number
 }
 
-const KEY = 'fnshop:v1'
+// Neuer Schlüssel = alle bisherigen Benutzer zurückgesetzt (06.12.2026). Alte Daten werden entfernt.
+const KEY = 'fnshop:v2'
+try { localStorage.removeItem('fnshop:v1') } catch { /* nicht verfügbar */ }
 
 interface Saved { current: string | null; profiles: Record<string, Profile>; seen?: Offer[]; firstDay?: string }
 
