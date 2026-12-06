@@ -187,6 +187,16 @@ export default function App() {
     setOpen(null)
   }
 
+  // Öffnen melden, sobald klar ist, ob der Shop geladen werden konnte (oder nach 45 s)
+  useEffect(() => {
+    const p = usage.pending()
+    if (!p) return
+    const fresh = shop && plan.state !== 'stale'
+    if (fresh || error || now - p.t > 45_000) {
+      usage.report({ ok: !!fresh, s: plan.state, due: plan.dueToday.length, m: fresh ? undefined : error ?? plan.staleReason })
+    }
+  }, [shop, error, plan, now])
+
   if (!profile) {
     return <Login names={store.names()} offers={offers} onLogin={n => { setProfile(store.login(n)) }} />
   }

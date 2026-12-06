@@ -185,3 +185,17 @@ describe('Token', () => {
     expect(tokenEnd(new Date('2027-03-20T18:00:00Z')).toISOString()).toBe('2027-04-03T17:00:00.000Z')
   })
 })
+
+import { mergeReports, parseNtfy } from './remote.ts'
+describe('Nutzungs-Meldungen', () => {
+  it('liest ntfy-Zeilen und entdoppelt', () => {
+    const line = (id: string, n: string) => JSON.stringify({ id, time: 1765000000, event: 'message', message: JSON.stringify({ n, d: 'ab', t: 1765000000000, ok: true, s: 'today', due: 3 }) })
+    const text = [line('a', 'Jonas'), JSON.stringify({ id: 'o', event: 'open' }), 'kaputt', line('b', 'Max')].join('\n')
+    const r = parseNtfy(text)
+    expect(r.map(x => x.n)).toEqual(['Jonas', 'Max'])
+    expect(r[0].due).toBe(3)
+    const m = mergeReports(r, parseNtfy(line('a', 'Jonas')), 1765000000000)
+    expect(m.length).toBe(2)
+    expect(mergeReports(r, [], 1765000000000 + 100 * 86400_000).length).toBe(0)
+  })
+})

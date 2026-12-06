@@ -2,6 +2,8 @@
  * Nutzungs-Protokoll auf diesem Gerät: wann die App geöffnet wurde (von wem)
  * und ob der Shop dabei geladen werden konnte.
  */
+import { NTFY_URL } from './remote.ts'
+
 const KEY = 'fnshop:usage'
 const MAX = 400
 /** Ab dieser Pause zählt das Zurückkehren in die App als neues Öffnen */
@@ -26,6 +28,15 @@ function push(e: UsageEvent) {
 }
 
 let lastActive = 0
+let pending: { t: number; n?: string } | null = null
+
+function deviceId(): string {
+  try {
+    let id = localStorage.getItem('fnshop:dev')
+    if (!id) { id = Math.random().toString(36).slice(2, 10); localStorage.setItem('fnshop:dev', id) }
+    return id
+  } catch { return '?' }
+}
 
 export const usage = {
   events: read,
@@ -37,6 +48,16 @@ export const usage = {
     lastActive = now
     if (now - since < GAP_MS) return
     push({ t: now, k: 'open', n: name })
+    pending = { t: now, n: name }
+  },
+  /** Ein Öffnen, das noch nicht gemeldet wurde */
+  pending(): { t: number; n?: string } | null { return pending },
+  /** Öffnen unsichtbar an ntfy.sh melden (für die private Übersicht) */
+  report(info: { ok: boolean; s?: string; due?: number; m?: string }) {
+    if (!pending?.n) { pending = null; return }
+    const body = JSON.stringify({ n: pending.n, d: deviceId(), t: pending.t, ...info })
+    pending = null
+    fetch(NTFY_URL, { method: 'POST', body, keepalive: true }).catch(() => { /* egal, nächstes Mal */ })
   },
   touch(now = Date.now()) { lastActive = now },
   result(ok: boolean, msg?: string, now = Date.now()) {

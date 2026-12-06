@@ -289,3 +289,15 @@ button.fig:active { background: rgba(255,255,255,0.04); }
 .uday .unames small { color: #5f6886; }
 .uday .ok { color: #2fd46f; font-weight: 700; text-align: center; }
 .uday .ok.bad { color: #ff4d5e; }
+.ppl { margin-top: 14px; border-radius: 12px; overflow: hidden; background: #121931; border: 1px solid #1d2541; }
+.phead, .prow { display: grid; grid-template-columns: minmax(0, 1fr) repeat(7, 26px); gap: 4px; align-items: center; padding: 8px 12px; }
+.phead { font-size: 11px; color: #6b7490; text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid #1d2541; }
+.phead span { text-align: center; }
+.phead .now { color: #ffe14d; font-weight: 700; }
+.prow + .prow { border-top: 1px solid #1a2140; }
+.pwho { min-width: 0; }
+.pwho b { display: block; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pwho span { display: block; font-size: 12px; color: #9aa3bf; }
+.pwho span.warn { color: #ff8a95; }
+.pc { text-align: center; font-size: 13px; color: #3d4566; font-variant-numeric: tabular-nums; }
+.pc.on { color: #0b1020; background: #2fd46f; border-radius: 6px; font-weight: 700; padding: 2px 0; }
