@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import type { Profile } from '../lib/store.ts'
 import { VBUCK_PACKS } from '../lib/config.ts'
 import type { Token } from '../lib/tokens.ts'
@@ -6,6 +6,9 @@ import { dateTime, remaining, shopDay } from '../lib/time.ts'
 import type { Offer } from '../lib/types.ts'
 import { Locker } from './Locker.tsx'
 import { Usage } from './Usage.tsx'
+import { isAdmin, setAdmin } from '../lib/usage.ts'
+
+const ADMIN_START = isAdmin()
 import { euro, fmtEur, fmtEur2, fmtNum } from '../lib/value.ts'
 
 interface Props {
@@ -23,6 +26,14 @@ interface Props {
 
 export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen, tokens, onSecond, remind }: Props) {
   const [confirm, setConfirm] = useState(false)
+  const [admin, setAdminState] = useState(ADMIN_START)
+  const taps = useRef<number[]>([])
+  // 7× schnell auf den Namen tippen schaltet die private Ansicht an/aus
+  const tapName = () => {
+    const t = Date.now()
+    taps.current = [...taps.current.filter(x => t - x < 3000), t]
+    if (taps.current.length >= 7) { taps.current = []; setAdmin(!admin); setAdminState(!admin) }
+  }
   const entries = Object.entries(profile.items)
   const earned = entries.reduce((s, [, e]) => s + e.v, 0)
   const collected = entries.filter(([, e]) => !e.owned)
@@ -33,7 +44,7 @@ export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen, tok
 
   return (
     <div className="wrap">
-      <h1 className="page-title">{profile.name}</h1>
+      <h1 className="page-title" onClick={tapName}>{profile.name}</h1>
       <p className="lead">So viel hast du mit dem Token schon eingesammelt.</p>
 
       <section className="wallet">
@@ -85,7 +96,7 @@ export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen, tok
         </div>
       )}
 
-      <Usage now={now} remind={remind} />
+      {admin && <Usage now={now} remind={remind} />}
 
       <Locker items={profile.items} offers={offers} vbuck={vbuck} onOpen={onOpen} />
 

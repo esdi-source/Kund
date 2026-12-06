@@ -47,3 +47,23 @@ export const usage = {
     push(ok ? { t: now, k: 'ok' } : { t: now, k: 'fail', m: msg?.slice(0, 80) })
   },
 }
+
+/** Admin-Ansicht (Verbindung & Nutzung) nur auf Geräten, die einmal den geheimen Link geöffnet haben */
+const ADMIN_KEY = 'fnshop:admin'
+const ADMIN_HASH = '#chef-8k2p'
+export function isAdmin(): boolean {
+  try {
+    if (location.hash === ADMIN_HASH) {
+      localStorage.setItem(ADMIN_KEY, '1')
+      history.replaceState(null, '', location.pathname + location.search)
+    } else if (location.hash === ADMIN_HASH + '-aus') {
+      localStorage.removeItem(ADMIN_KEY)
+      history.replaceState(null, '', location.pathname + location.search)
+    }
+    return localStorage.getItem(ADMIN_KEY) === '1'
+  } catch { return false }
+}
+
+export function setAdmin(on: boolean) {
+  try { if (on) localStorage.setItem(ADMIN_KEY, '1'); else localStorage.removeItem(ADMIN_KEY) } catch { /* egal */ }
+}
