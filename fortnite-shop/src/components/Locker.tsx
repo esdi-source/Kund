@@ -29,7 +29,7 @@ const RANK = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic']
 const rank = (r: string) => (RANK.includes(r) ? RANK.indexOf(r) : 6)
 
 interface LockerItem { key: string; entry: Entry; item: Item | null; offer: Offer | null }
-type Sort = 'new' | 'value' | 'name' | 'rarity'
+type Sort = 'new' | 'name' | 'rarity'
 
 interface Props {
   items: Record<string, Entry>
@@ -74,14 +74,13 @@ export function Locker({ items, offers, vbuck, onOpen }: Props) {
     const name = (x: LockerItem) => x.item?.name ?? x.entry.n
     list.sort((a, b) =>
       sort === 'new' ? b.entry.t - a.entry.t || name(a).localeCompare(name(b)) :
-      sort === 'value' ? b.entry.v - a.entry.v :
       sort === 'name' ? name(a).localeCompare(name(b), 'de') :
       rank(b.item?.rarity ?? '') - rank(a.item?.rarity ?? '') || name(a).localeCompare(name(b), 'de'))
     return list
   }, [all, filter, sort])
 
   const chips: [string, number][] = [['Alle', all.length], ...groups]
-  const sorts: [Sort, string][] = [['new', 'Neueste'], ['value', 'Wert'], ['rarity', 'Seltenheit'], ['name', 'A–Z']]
+  const sorts: [Sort, string][] = [['new', 'Neueste'], ['rarity', 'Seltenheit'], ['name', 'A–Z']]
 
   let lastDay = ''
   return (
@@ -123,9 +122,7 @@ export function Locker({ items, offers, vbuck, onOpen }: Props) {
             >
               {x.item?.img && <img src={x.item.img} alt="" loading="lazy" decoding="async" />}
               <span className="lname">{x.item?.name ?? x.entry.n}</span>
-              <span className="lval">
-                {x.entry.owned ? 'hatte ich' : <><img src={vbuck} alt="" />{fmtNum(x.entry.v)}</>}
-              </span>
+              {x.entry.owned && <span className="lval">hatte ich</span>}
             </button>,
           ]
         })}
