@@ -16,6 +16,8 @@ interface Props {
   onFilter: (f: 'new' | 'missing' | 'today') => void
   onCollectAll: () => void
   onRetry: () => void
+  tokenEndAt: Date | null
+  hasSecond: boolean
 }
 
 function visitText(day: string, today: string): string {
@@ -26,7 +28,7 @@ function visitText(day: string, today: string): string {
   return `am ${weekdayLong(day)}`
 }
 
-export function Stage({ plan: p, now, newCount, newValue, fetchedAt, minDur, daySel, loading, onDay, onFilter, onCollectAll, onRetry }: Props) {
+export function Stage({ plan: p, now, newCount, newValue, fetchedAt, minDur, daySel, loading, onDay, onFilter, onCollectAll, onRetry, tokenEndAt, hasSecond }: Props) {
   const toDeadline = p.deadline.getTime() - now
   const max = Math.max(1, ...p.strip.map(s => s.offers.length))
   const missingItems = p.missing.length
@@ -43,12 +45,16 @@ export function Stage({ plan: p, now, newCount, newValue, fetchedAt, minDur, day
     const free = diffDays(p.today, p.nextVisit)
     head = free <= 1 ? 'Heute kannst du aussetzen' : free === 2 ? 'Heute und morgen frei' : `Frei bis ${weekdayLong(addDays(p.nextVisit, -1))}`
     body = <>Spätestens <b>{visitText(p.nextVisit, p.today)}</b> wieder in den Shop.</>
-    why = p.byBuffer
+    why = p.byToken
+      ? <>Dann endet dein Token um {clock(tokenEndAt!)} Uhr. Hol vorher alles, was du noch willst.</>
+      : p.byBuffer
       ? <>Alles, was dir fehlt, bleibt länger. Neue Items blieben bisher mindestens {minDur} Tage im Shop, mit einem Tag Puffer.</>
       : <>Dann verschwinden die nächsten Items, die dir fehlen.</>
   } else if (p.state === 'ended') {
-    head = 'Token abgelaufen'
-    body = <>Der Token ist vorbei. Den Shop kannst du hier trotzdem weiter verfolgen.</>
+    head = 'Kein Token aktiv'
+    body = hasSecond
+      ? <>Beide Tokens sind abgelaufen. Den Shop kannst du hier trotzdem weiter verfolgen.</>
+      : <>Der erste Token ist abgelaufen. Wenn ihr den zweiten Token einsetzt, tipp unter „Ich“ auf „Zweiten Token eingesetzt“. Dann läuft hier alles wieder.</>
   } else {
     head = loading ? 'Shop wird geprüft' : 'Noch keine Entwarnung'
     body = p.staleReason === 'old-day'

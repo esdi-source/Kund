@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { History, Offer, Shop } from './lib/types.ts'
-import { INITIAL_COLLECTION, SHOP_URL, TOKEN_END } from './lib/config.ts'
+import { INITIAL_COLLECTION, SHOP_URL } from './lib/config.ts'
+import { activeToken, secondTokenStart, setSecondTokenStart, tokens } from './lib/tokens.ts'
 
 const SEED_VERSION = 2
 import { normalizeShop } from './lib/normalize.ts'
@@ -102,10 +103,15 @@ export default function App() {
   const allOffers = useMemo(() => mergeOffers(history?.offers ?? [], seen), [history, seen])
   const minDur = useMemo(() => minDuration(allOffers.length ? allOffers : offers, 1), [allOffers, offers])
 
+  const [second, setSecond] = useState<Date | null>(() => secondTokenStart())
+  const tokenList = useMemo(() => tokens(second), [second])
+  const token = activeToken(tokenList, nowDate)
+  const changeSecond = (d: Date | null) => { setSecondTokenStart(d); setSecond(d) }
+
   const plan = useMemo(() => makePlan({
     offers, owned, now: nowDate, dataDay: shop?.day ?? null,
-    fetchedAt: shop ? new Date(shop.fetchedAt) : null, minDuration: minDur, tokenEnd: TOKEN_END,
-  }), [offers, owned, nowDate, shop, minDur])
+    fetchedAt: shop ? new Date(shop.fetchedAt) : null, minDuration: minDur, tokenEnd: token?.end ?? new Date(0),
+  }), [offers, owned, nowDate, shop, minDur, token])
 
   const stats = useMemo(() => {
     // Erster Tag, an dem der Shop beobachtet wurde (Server-Historie oder dieses Gerät)
@@ -216,6 +222,7 @@ export default function App() {
             <Stage
               plan={plan} now={now} newCount={newOffers.length} newValue={newValue} fetchedAt={shop ? new Date(shop.fetchedAt) : null}
               minDur={minDur} daySel={dayFilter} loading={loading}
+              tokenEndAt={token?.end ?? null} hasSecond={!!second}
               onDay={d => setFilter(d ? `day:${d}` : 'all')}
               onFilter={f => setFilter(f)}
               onCollectAll={collectAll}
@@ -260,6 +267,7 @@ export default function App() {
         {tab === 'me' && (
           <Me
             profile={profile} vbuck={vbuck} now={now} offers={allOffers} onOpen={setOpen}
+            tokens={tokenList} onSecond={changeSecond}
             onLogout={() => { store.logout(); setProfile(null); setTab('shop') }}
             onReset={() => { profile.items = {}; save(profile) }}
           />

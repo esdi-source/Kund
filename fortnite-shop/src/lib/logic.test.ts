@@ -6,6 +6,7 @@ import { addDays, lastDayFromOut, nextReset, shopDay, clock } from './time.ts'
 import { normalizeEntry } from './normalize.ts'
 import { dayStats, mergeOffers } from './history.ts'
 import { initialEntries } from './seed.ts'
+import { tokenEnd } from './tokens.ts'
 
 let n = 0
 function offer(keys: string[], price: number, inDay: string, lastDay: string, extra: Partial<Offer> = {}): Offer {
@@ -93,6 +94,14 @@ describe('Planer', () => {
     expect(p.deadline.toISOString()).toBe('2027-04-24T17:25:00.000Z')
   })
 
+  it('letzter Token-Tag begrenzt die Aussetz-Empfehlung', () => {
+    const d = at('2026-12-17T12:00:00Z')
+    const p = plan({ offers: [offer(['b'], 500, '2026-12-16', '2026-12-25')], owned: new Set(), now: d, dataDay: '2026-12-17',
+      fetchedAt: d, minDuration: 5, tokenEnd: new Date('2026-12-19T18:25:00Z') })
+    expect(p.nextVisit).toBe('2026-12-19')
+    expect(p.byToken).toBe(true)
+  })
+
   it('Mindestdauer', () => {
     expect(minDuration([offer(['a'], 1, '2026-12-01', '2026-12-03'), offer(['b'], 1, '2026-12-01', '2026-12-31')])).toBe(3)
   })
@@ -164,5 +173,15 @@ describe('Startbestand', () => {
     const e = initialEntries([track, old, fresh, bundle], new Set())
     expect(Object.keys(e).sort()).toEqual(['a', 'c', 'track:y'])
     expect(e.a.v).toBe(800)
+  })
+})
+
+describe('Token', () => {
+  it('2 Wochen, gleiche Uhrzeit', () => {
+    expect(tokenEnd(new Date('2026-12-05T18:25:00Z')).toISOString()).toBe('2026-12-19T18:25:00.000Z')
+  })
+  it('über die Sommerzeit hinweg bleibt die deutsche Uhrzeit gleich', () => {
+    // 20.03.2027 19:00 MEZ -> 03.04.2027 19:00 MESZ
+    expect(tokenEnd(new Date('2027-03-20T18:00:00Z')).toISOString()).toBe('2027-04-03T17:00:00.000Z')
   })
 })

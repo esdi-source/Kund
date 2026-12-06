@@ -31,6 +31,8 @@ export interface Plan {
   knownDeadline: string | null
   /** true, wenn nextVisit durch den Sicherheits-Puffer für unbekannte Items bestimmt ist */
   byBuffer: boolean
+  /** true, wenn nextVisit der letzte Token-Tag ist */
+  byToken: boolean
   strip: { day: string; offers: Offer[] }[]
   tokenEndsToday: boolean
   staleReason?: 'old-day' | 'old-fetch' | 'no-data'
@@ -61,7 +63,11 @@ export function plan(p: PlanInput): Plan {
   const known = missing.reduce<string | null>((m, o) => (m === null || o.last < m ? o.last : m), null)
   // Unbekannte Items erscheinen frühestens morgen und bleiben mindestens minDuration Tage.
   const buffer = addDays(today, Math.max(1, p.minDuration - SAFETY_DAYS))
-  const nextVisit = known !== null && known <= today ? today : known !== null && known < buffer ? known : buffer
+  let nextVisit = known !== null && known <= today ? today : known !== null && known < buffer ? known : buffer
+  // Endet der Token vorher, ist sein letzter Tag die spätere Frist
+  const tokenDay = shopDay(p.tokenEnd)
+  const byToken = tokenDay > today && nextVisit > tokenDay
+  if (byToken) nextVisit = tokenDay
 
   const strip = Array.from({ length: 7 }, (_, i) => {
     const day = addDays(today, i)
@@ -79,7 +85,7 @@ export function plan(p: PlanInput): Plan {
 
   return {
     state, today, deadline, missing, dueToday, dueTodayValue, nextVisit,
-    knownDeadline: known, byBuffer: nextVisit === buffer && (known === null || known > buffer),
+    knownDeadline: known, byBuffer: !byToken && nextVisit === buffer && (known === null || known > buffer), byToken,
     strip, tokenEndsToday, staleReason,
   }
 }

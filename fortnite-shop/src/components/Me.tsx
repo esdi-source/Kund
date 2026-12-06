@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Profile } from '../lib/store.ts'
-import { TOKEN_END, TOKEN_START, TOKEN_WEEKS, VBUCK_PACKS } from '../lib/config.ts'
+import { VBUCK_PACKS } from '../lib/config.ts'
+import type { Token } from '../lib/tokens.ts'
 import { dateTime, remaining, shopDay } from '../lib/time.ts'
 import type { Offer } from '../lib/types.ts'
 import { Locker } from './Locker.tsx'
@@ -14,18 +15,19 @@ interface Props {
   onReset: () => void
   offers: Offer[]
   onOpen: (o: Offer) => void
+  tokens: Token[]
+  onSecond: (d: Date | null) => void
 }
 
-export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen }: Props) {
+export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen, tokens, onSecond }: Props) {
   const [confirm, setConfirm] = useState(false)
   const entries = Object.entries(profile.items)
   const earned = entries.reduce((s, [, e]) => s + e.v, 0)
   const collected = entries.filter(([, e]) => !e.owned)
   const days = new Set(collected.map(([, e]) => shopDay(new Date(e.t))))
 
-  const total = TOKEN_END.getTime() - TOKEN_START.getTime()
-  const used = Math.min(1, Math.max(0, (now - TOKEN_START.getTime()) / total))
-  const left = TOKEN_END.getTime() - now
+  const [askSecond, setAskSecond] = useState(false)
+  const second = tokens.find(t => t.n === 2)
 
   return (
     <div className="wrap">
@@ -45,14 +47,41 @@ export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen }: P
         </div>
       </section>
 
-      <section className="token">
-        <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, alignItems: 'baseline', flexWrap: 'wrap' }}>
-          <b className="num">{left > 0 ? `noch ${remaining(left)}` : 'abgelaufen'}</b>
-          <span style={{ color: 'var(--mute)', fontSize: 14 }}>Token, {TOKEN_WEEKS} Wochen</span>
+      {tokens.map(t => {
+        const used = Math.min(1, Math.max(0, (now - t.start.getTime()) / (t.end.getTime() - t.start.getTime())))
+        const left = t.end.getTime() - now
+        const state = now < t.start.getTime() ? 'startet bald' : left > 0 ? `noch ${remaining(left)}` : 'abgelaufen'
+        return (
+          <section className="token" key={t.n}>
+            <div className="trow">
+              <b className="num">{state}</b>
+              <span>{t.n}. Token · 2 Wochen</span>
+            </div>
+            <div className="meter"><i style={{ width: `${used * 100}%` }} /></div>
+            <div className="tsub">{dateTime(t.start)} bis {dateTime(t.end)} Uhr</div>
+            {t.n === 2 && <button className="link" onClick={() => onSecond(null)}>Falsch eingetragen? Zurücksetzen</button>}
+          </section>
+        )
+      })}
+      {!second && (
+        <section className="token">
+          <div className="trow"><b>Noch nicht eingesetzt</b><span>2. Token · 2027</span></div>
+          <p className="tsub" style={{ margin: '8px 0 12px' }}>Tipp hier, sobald ihr den zweiten Token einsetzt. Ab dann zählt die App wieder 2 Wochen und sagt dir, wann du rein musst.</p>
+          <button className="btn primary" onClick={() => setAskSecond(true)}>Zweiten Token eingesetzt</button>
+        </section>
+      )}
+      {askSecond && (
+        <div className="scrim" onClick={() => setAskSecond(false)}>
+          <div className="dialog" onClick={e => e.stopPropagation()}>
+            <h3>Zweiten Token starten?</h3>
+            <p>Der Token läuft dann ab jetzt ({dateTime(new Date(now))} Uhr) genau 2 Wochen.</p>
+            <div className="sactions">
+              <button className="btn" onClick={() => setAskSecond(false)}>Abbrechen</button>
+              <button className="btn primary" onClick={() => { onSecond(new Date()); setAskSecond(false) }}>Jetzt starten</button>
+            </div>
+          </div>
         </div>
-        <div className="meter"><i style={{ width: `${used * 100}%` }} /></div>
-        <div style={{ color: 'var(--mute)', fontSize: 14 }}>Läuft bis {dateTime(TOKEN_END)} Uhr</div>
-      </section>
+      )}
 
       <Locker items={profile.items} offers={offers} vbuck={vbuck} onOpen={onOpen} />
 
