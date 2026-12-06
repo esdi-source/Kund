@@ -5,6 +5,7 @@ import type { Token } from '../lib/tokens.ts'
 import { dateTime, remaining, shopDay } from '../lib/time.ts'
 import type { Offer } from '../lib/types.ts'
 import { Locker } from './Locker.tsx'
+import { Usage } from './Usage.tsx'
 import { euro, fmtEur, fmtEur2, fmtNum } from '../lib/value.ts'
 
 interface Props {
@@ -17,9 +18,10 @@ interface Props {
   onOpen: (o: Offer) => void
   tokens: Token[]
   onSecond: (d: Date | null) => void
+  remind: string
 }
 
-export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen, tokens, onSecond }: Props) {
+export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen, tokens, onSecond, remind }: Props) {
   const [confirm, setConfirm] = useState(false)
   const entries = Object.entries(profile.items)
   const earned = entries.reduce((s, [, e]) => s + e.v, 0)
@@ -82,6 +84,8 @@ export function Me({ profile, vbuck, now, onLogout, onReset, offers, onOpen, tok
           </div>
         </div>
       )}
+
+      <Usage now={now} remind={remind} />
 
       <Locker items={profile.items} offers={offers} vbuck={vbuck} onOpen={onOpen} />
 
