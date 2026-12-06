@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { History, Offer, Shop } from './lib/types.ts'
-import { SHOP_URL, TOKEN_END } from './lib/config.ts'
+import { INITIAL_COLLECTION, SHOP_URL, TOKEN_END } from './lib/config.ts'
+
+const SEED_VERSION = 2
 import { normalizeShop } from './lib/normalize.ts'
 import { minDuration, plan as makePlan } from './lib/planner.ts'
 import { dayStats, mergeOffers } from './lib/history.ts'
@@ -114,12 +116,15 @@ export default function App() {
   const save = useCallback((p: Profile) => { store.update(p); setProfile({ ...p }) }, [])
 
   // Einmal pro Profil: alles aus dem Shop vom 05.12. (außer Jam Tracks) als eingesammelt eintragen.
+  // SEED_VERSION erhöhen, wenn sich die Berechnung ändert: alte Starteinträge werden dann neu berechnet.
   useEffect(() => {
-    if (!profile || profile.seeded || !shop) return
-    const add = initialEntries(allOffers, new Set(Object.keys(profile.items)))
+    if (!profile || profile.seeded === SEED_VERSION || !shop) return
+    const at = INITIAL_COLLECTION.at.getTime()
+    const kept = Object.fromEntries(Object.entries(profile.items).filter(([, e]) => e.t !== at))
+    const add = initialEntries(allOffers, new Set(Object.keys(kept)))
     if (!Object.keys(add).length) return
-    profile.items = { ...add, ...profile.items }
-    profile.seeded = true
+    profile.items = { ...add, ...kept }
+    profile.seeded = SEED_VERSION
     save(profile)
   }, [profile, shop, allOffers, save])
 
@@ -254,7 +259,7 @@ export default function App() {
 
         {tab === 'me' && (
           <Me
-            profile={profile} vbuck={vbuck} now={now}
+            profile={profile} vbuck={vbuck} now={now} offers={allOffers} onOpen={setOpen}
             onLogout={() => { store.logout(); setProfile(null); setTab('shop') }}
             onReset={() => { profile.items = {}; save(profile) }}
           />

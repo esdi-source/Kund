@@ -36,7 +36,7 @@ export function Stats({ stats, vbuck, today, now, owned, onOpen }: Props) {
         <button className="btn ghost back" onClick={() => setSel(null)}>← Alle Tage</button>
         <h1 className="page-title">{dayLabel(day.day, true)}</h1>
         <p className="lead">
-          {fmtNum(day.items)} Items im Shop, zusammen <b className="num">{fmtNum(day.total)} V-Bucks</b> (≈ {fmtEur(euro(day.total, 'large'))}).
+          {fmtNum(day.items)} Items im Shop, zusammen <b className="num">{fmtNum(day.total)} V-Bucks</b> (≈ {fmtEur(euro(day.total, 'small'))}).
           {' '}Neu an diesem Tag: {fmtNum(day.newItems)} Items für <b className="num">{fmtNum(day.newTotal)} V-Bucks</b>.
         </p>
         <div className="grid">
@@ -59,7 +59,7 @@ export function Stats({ stats, vbuck, today, now, owned, onOpen }: Props) {
           <div>
             <div className="lbl">Im Shop am {dayLabel(best.day, true)}</div>
             <div className="big num">{fmtNum(best.total)}</div>
-            <div className="lbl">V-Bucks · {fmtNum(best.items)} Items · ≈ {fmtEur(euro(best.total, 'large'))}</div>
+            <div className="lbl">V-Bucks · {fmtNum(best.items)} Items · ≈ {fmtEur(euro(best.total, 'small'))}</div>
             <div className="thumbs">{topImages(best.offers).map(src => <img key={src} src={src} alt="" loading="lazy" />)}</div>
           </div>
         </button>

@@ -19,7 +19,7 @@ export interface Profile {
   created: number
   items: Record<string, Entry>
   /** Startbestand (05.12.) schon eingetragen */
-  seeded?: boolean
+  seeded?: boolean | number
 }
 
 const KEY = 'fnshop:v1'
