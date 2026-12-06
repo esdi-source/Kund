@@ -11,7 +11,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: fortnite-shop
@@ -56,13 +55,10 @@ jobs:
           git commit -q -m "Shop-Stand $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
 
-      - name: GitHub Pages einschalten (falls noch aus)
+      - name: Live-Seite prüfen
         continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          if gh api "repos/${{ github.repository }}/pages" --jq .html_url 2>/dev/null; then
-            echo "Pages ist aktiv"
-          else
-            gh api -X POST "repos/${{ github.repository }}/pages" -f "source[branch]=gh-pages" -f "source[path]=/" --jq .html_url
-          fi
+          sleep 60
+          url="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+          curl -s -o /dev/null -w "Seite: %{http_code}\n" "$url"
+          curl -s "${url}data/history.json" | head -c 120; echo
