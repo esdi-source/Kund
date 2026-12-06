@@ -6,8 +6,10 @@ import { NTFY_URL } from './remote.ts'
 
 const KEY = 'fnshop:usage'
 const MAX = 400
-/** Ab dieser Pause zählt das Zurückkehren in die App als neues Öffnen */
-const GAP_MS = 30 * 60_000
+/** Ab dieser Zeit im Hintergrund zählt das Zurückkehren in die App als neues Öffnen */
+const GAP_MS = 60_000
+/** Doppelte Meldungen beim Start vermeiden */
+const DEDUPE_MS = 10_000
 
 export interface UsageEvent {
   t: number
@@ -27,7 +29,7 @@ function push(e: UsageEvent) {
   try { localStorage.setItem(KEY, JSON.stringify(list.slice(-MAX))) } catch { /* voll */ }
 }
 
-let lastActive = 0
+let hiddenAt = 0
 let pending: { t: number; n?: string } | null = null
 
 function deviceId(): string {
@@ -40,13 +42,13 @@ function deviceId(): string {
 
 export const usage = {
   events: read,
-  /** Beim Start und beim Zurückkehren nach längerer Pause aufrufen */
+  /** Beim Start und bei jedem Zurückkehren aus dem Hintergrund aufrufen */
   open(name: string | undefined, now = Date.now()) {
     const ev = read()
     const lastOpen = [...ev].reverse().find(e => e.k === 'open')
-    const since = Math.max(lastActive, lastOpen?.t ?? 0)
-    lastActive = now
-    if (now - since < GAP_MS) return
+    if (lastOpen && now - lastOpen.t < DEDUPE_MS) return
+    if (hiddenAt && now - hiddenAt < GAP_MS) { hiddenAt = 0; return }
+    hiddenAt = 0
     push({ t: now, k: 'open', n: name })
     pending = { t: now, n: name }
   },
@@ -59,7 +61,8 @@ export const usage = {
     pending = null
     fetch(NTFY_URL, { method: 'POST', body, keepalive: true }).catch(() => { /* egal, nächstes Mal */ })
   },
-  touch(now = Date.now()) { lastActive = now },
+  /** App geht in den Hintergrund */
+  hide(now = Date.now()) { hiddenAt = now },
   result(ok: boolean, msg?: string, now = Date.now()) {
     const ev = read()
     const last = ev[ev.length - 1]

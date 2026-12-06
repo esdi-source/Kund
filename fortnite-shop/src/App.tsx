@@ -95,13 +95,16 @@ export default function App() {
       if ((staleDay && age > 60_000) || age > 5 * 60_000) load()
     }, 1000)
     const vis = () => {
-      if (document.visibilityState !== 'visible') { usage.touch(); return }
+      if (document.visibilityState !== 'visible') { usage.hide(); return }
       const p = store.currentProfile()
       if (p) usage.open(p.name)
       if (Date.now() - lastFetch.current > 60_000) load()
     }
     document.addEventListener('visibilitychange', vis)
-    return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis) }
+    // iOS stellt Seiten manchmal aus dem Zwischenspeicher wieder her, ohne visibilitychange
+    const show = (e: PageTransitionEvent) => { if (e.persisted) vis() }
+    window.addEventListener('pageshow', show)
+    return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis); window.removeEventListener('pageshow', show) }
   }, [load, shop])
 
   // Damit die Sekundenanzeige nicht die ganze Seite neu berechnet, runden wir für die Logik auf die Minute.
