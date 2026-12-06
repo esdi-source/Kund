@@ -1,0 +1,87 @@
+{
+ "stand": "06.12.2026 01:03",
+ "fenster": {
+  "aktivierung": "2026-12-05T19:25:00+01:00",
+  "ende_wahrscheinlich": "2026-12-19T19:25:00+01:00",
+  "ende_konservativ": "2026-12-19T01:00:00+01:00",
+  "aktivierungsfrist_2026": "2026-12-16T01:00:00+01:00",
+  "resets": 14,
+  "shop_tage": 15
+ },
+ "wert_vbucks": {
+  "niedrig": 661650,
+  "mittel": 841000,
+  "hoch": 917300,
+  "itemshopgg_mittel": 841000,
+  "itemshopgg_spanne": [
+   683300,
+   1196300
+  ],
+  "fndb_15tage_p10_p50_p90": [
+   611650,
+   661650,
+   792670
+  ],
+  "fndb_15tage_letztes": 917300
+ },
+ "skins": {
+  "p10": 202,
+  "p50": 224,
+  "letztes": 302
+ },
+ "items": {
+  "p50": 946,
+  "letztes": 1287
+ },
+ "cent_pro_vbuck": {
+  "800": 1.124,
+  "2400": 0.958,
+  "4500": 0.822,
+  "12500": 0.72
+ },
+ "euro": {
+  "niedrig": {
+   "gross": 4763,
+   "klein": 7435
+  },
+  "mittel": {
+   "gross": 6055,
+   "klein": 9451
+  },
+  "hoch": {
+   "gross": 6604,
+   "klein": 10308
+  }
+ },
+ "vergleiche": {
+  "stunden_mindestlohn_mittel_gross": 436,
+  "arbeitstage_8h": 54,
+  "battle_passes": 1051,
+  "pakete_12500": 67.3,
+  "vbucks_pro_stunde_fenster": 2503,
+  "euro_pro_tag_gross": 432
+ },
+ "wahrscheinlichkeit": {
+  "median_basis": 95308,
+  "median_10x": 9531,
+  "typical_gamer_p": 0.7617,
+  "nutzer_squad_check": 0.115
+ },
+ "token": {
+  "gesamt": [
+   376000,
+   673000,
+   1215000
+  ],
+  "finale": [
+   97000,
+   173000,
+   308000
+  ],
+  "beebom_26_11": [
+   13000,
+   28500
+  ],
+  "nutzer_rechnung_exakt": 1150165
+ }
+}

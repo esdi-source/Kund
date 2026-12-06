@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mein Piraten-Token</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pirata+One&display=swap" rel="stylesheet">
+<style>
+/* VOICE   persönliches Logbuch eines Schatzfunds: sachlich, aber mit Piraten-Augenzwinkern
+   IDEA    ein Kapitäns-Logbuch auf nächtlicher See: Countdown wie eine Sanduhr, Quellen wie Siegel
+   PICTURE großer Countdown mit Fortschrittsband des 14-Tage-Fensters, darunter Diagramme
+   COLOUR  Tiefsee #071d22, Paneele #0e2c33, Pergament #f3e2b8 für Kernzahlen, Koralle #ff7a59 als Akzent, Seeglas #5ad1c0
+   TYPE    Pirata One (nur Titel) + Atkinson Hyperlegible (Text, gut lesbar am Handy)
+   LAYOUT  eine Spalte am Handy; ab 900px zweispaltige Kennzahlen, Abschnitte als aufklappbare Seiten */
+:root{color-scheme:dark;--bg:#071d22;--panel:#0e2c33;--panel2:#123842;--line:#21505b;--ink:#eef5f3;--mute:#a7c3c0;--parch:#f3e2b8;--coral:#ff7a59;--sea:#5ad1c0;--of:#3ddc84;--tr:#4da3ff;--lk:#c77dff;--pr:#b8c4c9;--sc:#ffb347}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--sea);text-underline-offset:3px}
+h1,h2,.pir{font-family:"Pirata One","Atkinson Hyperlegible",Georgia,serif;font-weight:400;letter-spacing:.01em}
+h1{font-size:clamp(40px,10vw,64px);line-height:1.02;margin:0 0 6px;color:var(--parch);text-wrap:balance}
+h3{font-size:20px;margin:22px 0 8px;line-height:1.25}
+p{margin:0 0 12px}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.kopf{background:radial-gradient(120% 90% at 85% 0%,#14505a 0%,#0a2a31 45%,var(--bg) 100%);padding:28px 0 22px;border-bottom:1px solid var(--line)}
+.unter{color:var(--mute);font-size:17px;margin:0 0 18px}
+.uhr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 12px}
+.uhr div{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:14px;padding:10px 4px 8px;text-align:center}
+.uhr b{display:block;font-size:clamp(34px,10vw,58px);line-height:1;color:var(--parch);font-variant-numeric:tabular-nums}
+.uhr span{font-size:14px;color:var(--mute)}
+.band{height:14px;border-radius:9px;background:#0b2228;border:1px solid var(--line);overflow:hidden}
+.band i{display:block;height:100%;background:linear-gradient(90deg,var(--sea),var(--coral));width:0}
+.bandtxt{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:15px;color:var(--mute);margin-top:6px}
+.endhinweis{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:rgba(255,122,89,.12);border:1px solid rgba(255,122,89,.45);font-size:16px}
+nav.leiste{position:sticky;top:0;z-index:5;background:rgba(7,29,34,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.leiste .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav.leiste a{flex:none;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:flex;align-items:center}
+main{padding:18px 0 40px}
+.top10{counter-reset:n;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.top10 li{counter-increment:n;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 52px;position:relative}
+.top10 li::before{content:counter(n);position:absolute;left:12px;top:10px;width:30px;height:30px;border-radius:50%;background:var(--parch);color:#1a1405;font-weight:700;display:grid;place-items:center;font-size:16px}
+details.abs{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin:14px 0;overflow:hidden}
+details.abs>summary{list-style:none;cursor:pointer;padding:16px 50px 16px 16px;position:relative;min-height:56px}
+details.abs>summary::-webkit-details-marker{display:none}
+details.abs>summary h2{margin:0;font-size:30px;line-height:1.1;color:var(--parch)}
+details.abs>summary small{display:block;color:var(--mute);font-size:15px;margin-top:2px}
+details.abs>summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:30px;color:var(--sea)}
+details.abs[open]>summary::after{content:"–"}
+details.abs>summary:focus-visible{outline:3px solid var(--sea);outline-offset:-3px}
+.inhalt{padding:0 16px 18px;border-top:1px solid var(--line)}
+.kz{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:10px;margin:14px 0}
+.kz div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kz b{display:block;font-size:clamp(24px,6.5vw,32px);line-height:1.1;color:var(--parch);white-space:nowrap}
+.kz span{font-size:15px;color:var(--mute);display:block}
+.kz span.lb{display:inline-flex;font-size:11.5px;color:#071d22}
+.lb{display:inline-flex;align-items:center;gap:3px;font:700 11.5px/1 system-ui,sans-serif;letter-spacing:.02em;border-radius:6px;padding:4px 6px;margin:0 2px;vertical-align:2px;text-decoration:none;white-space:nowrap;color:#071d22}
+a.lb::after{content:"↗";font-weight:400}
+.lb.of{background:var(--of)}.lb.tr{background:var(--tr)}.lb.lk{background:var(--lk)}.lb.pr{background:var(--pr)}.lb.sc{background:var(--sc)}
+.legende{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:15px;color:var(--mute);margin:12px 0 0}
+.box{background:var(--panel2);border-left:4px solid var(--sea);border-radius:10px;padding:12px 14px;margin:14px 0}
+.box.warn{border-left-color:var(--coral)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:14px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hl td{background:rgba(90,209,192,.10)}
+.fig{position:relative;height:320px;margin:10px 0 6px}
+.fig.hoch{height:380px}
+.fig canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
+.leg{font-size:14px;color:var(--mute)}
+.rechner{display:grid;gap:14px;margin-top:12px}
+.erg{position:sticky;top:58px;z-index:3;background:#0b3a33;border:1px solid var(--sea);border-radius:14px;padding:12px 14px}
+.erg b{font-size:clamp(30px,9vw,46px);color:var(--parch);display:block;line-height:1.05;font-variant-numeric:tabular-nums}
+.erg span{color:var(--mute);font-size:15px}
+.regler label{display:flex;justify-content:space-between;gap:8px;font-size:16px}
+.regler output{font-weight:700;color:var(--parch);white-space:nowrap}
+input[type=range]{width:100%;height:44px;accent-color:var(--coral);margin:0}
+select{font-size:16px;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:44px;width:100%}
+button{font:inherit;font-size:16px;background:var(--panel2);color:var(--ink);border:1px solid var(--sea);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+.formel{font-size:15px;color:var(--mute);background:rgba(0,0,0,.25);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere}
+.tag{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tag .d{font-weight:700;color:var(--parch);white-space:nowrap}
+.sterne{color:var(--coral);letter-spacing:2px}
+.quellen li{margin:6px 0;overflow-wrap:anywhere;font-size:16px}
+.korr li{margin:8px 0}
+footer{color:var(--mute);font-size:15px;padding:20px 0 40px;border-top:1px solid var(--line)}
+@media(max-width:600px){body{font-size:17px}table{font-size:14px}th,td{padding:7px 5px}td .lb{font-size:10px;padding:3px 4px;margin:1px 0}.fig{height:280px}details.abs>summary h2{font-size:27px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+</style>
+</head>
+<body>
+<header class="kopf">
+ <div class="wrap">
+  <h1>Mein Piraten-Token</h1>
+  <p class="unter">Fortnite Pirate Shop Access · Fenster 2026: Sa 5.12. 19:25 bis Sa 19.12. ca. 19:25 Uhr (MEZ)</p>
+  <div class="uhr" id="uhr" aria-live="polite">
+   <div><b id="cd-t">–</b><span>Tage</span></div>
+   <div><b id="cd-h">–</b><span>Std.</span></div>
+   <div><b id="cd-m">–</b><span>Min.</span></div>
+   <div><b id="cd-s">–</b><span>Sek.</span></div>
+  </div>
+  <div class="band" role="progressbar" aria-label="Fortschritt des 14-Tage-Fensters" id="bandwrap"><i id="band"></i></div>
+  <div class="bandtxt"><span id="bandl">–</span><span id="bandr">–</span></div>
+  <p class="endhinweis"><b>Countdown bis Sa 19.12., 19:25 Uhr</b> = 14 × 24 h ab Aktivierung <span class="lb sc">SCHÄTZUNG</span>. Der 15.12. ist laut In-Game-Text nur die <b>Aktivierungsfrist</b> (Mi 16.12., 01:00 MEZ) <a class="lb pr" href="https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/" target="_blank" rel="noopener">PRESSE</a>. Sicherheitsplan: Wichtiges bis <b>Sa 19.12., 01:00 Uhr</b> holen. Maßgeblich ist der Countdown im Spiel. <span id="naechster"></span></p>
+ </div>
+</header>
+<nav class="leiste" aria-label="Abschnitte"><div class="wrap">
+ <a href="#top10">10 Punkte</a><a href="#regeln">Regeln</a><a href="#fenster">Mein Fenster</a><a href="#plan">Tagesplan</a><a href="#s2027">2027</a><a href="#rekorde">Rekorde</a><a href="#schaetzung">Token-Rechner</a><a href="#wkt">Wahrscheinlichkeit</a><a href="#pruefung">Prüfung</a><a href="#quellen">Quellen</a>
+</div></nav>
+<main class="wrap">
+
+<section id="top10">
+ <h2 class="pir" style="font-size:34px;margin:6px 0 12px;color:var(--parch)">Das Wichtigste in 10 Punkten</h2>
+ <ol class="top10">
+  <li><b>Dein Fenster endet sehr wahrscheinlich am Sa 19.12. um ca. 19:25 Uhr</b>, also 14 × 24 h nach deiner Aktivierung <span class="lb sc">SCHÄTZUNG</span>. Eine Kappung am 15./16.12. hat keine Quelle bestätigt. Das ist nur die Frist für den Start der Aktivierung <a class="lb pr" href="https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/" target="_blank" rel="noopener">PRESSE</a>.</li>
+  <li><b>Jeden Tag ab 01:00 Uhr einloggen und alles Gewünschte einzeln holen.</b> Der Token macht nur gratis, was gerade im Shop liegt. Der Shop wechselt um 00:00 UTC = 01:00 MEZ <a class="lb of" href="https://www.epicgames.com/help/en-US/c-202300000001636/c-202300000001721/a202300000017505?lang=en-US" target="_blank" rel="noopener">OFFIZIELL</a>. Geholte Items bleiben für immer <a class="lb pr" href="https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/" target="_blank" rel="noopener">PRESSE</a>.</li>
+  <li><b>Wert deines Fensters: rund 840.000 V-Bucks</b> <a class="lb tr" href="https://itemshop.gg/fortnite/pirate-token" target="_blank" rel="noopener">TRACKER</a>. Das entspricht <b>ca. 6.100 €</b> beim günstigsten Paket bzw. <b>ca. 9.500 €</b> beim kleinsten Paket <span class="lb sc">SCHÄTZUNG</span>. Spanne: 660.000 bis 920.000 V-Bucks.</li>
+  <li><b>Etwa 220 bis 300 verschiedene Skins</b> und rund 950 bis 1.300 Einzelangebote erscheinen in 15 Shop-Tagen. Das zeigt die Auswertung von 86 echten Shop-Tagen <a class="lb tr" href="https://fndb.gg/item-shop/history/" target="_blank" rel="noopener">TRACKER</a> <span class="lb sc">SCHÄTZUNG</span>.</li>
+  <li><b>Nicht gratis:</b> Battle Pass und Pass-Stufen, Echtgeld-Angebote wie Starter Packs, Crew und V-Bucks, außerdem Geschenke. <b>Wahrscheinlich nur 1 Sidekick</b> pro Aktivierung <a class="lb pr" href="https://gamingroute.com/fortnite-pirate-shop-access/" target="_blank" rel="noopener">PRESSE</a>. Lies vor dem ersten Sidekick den Text im Spiel.</li>
+  <li><b>Sidekick-Tipp:</b> bis Di 8.12. warten. Laut Leak kommt dann der <b>Direwolf Pup</b>: 1.500 V-Bucks, 6 Stile, bisher nur eine Woche im Shop <a class="lb lk" href="https://x.com/FortniteFNLK/status/2128965829450690713" target="_blank" rel="noopener">LEAK</a>. Alternative ist der saisonale <b>Scout Elf</b> <a class="lb pr" href="https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/" target="_blank" rel="noopener">PRESSE</a>.</li>
+  <li><b>Bonus:</b> Du hast vor dem 5.12., 21:00 MEZ aktiviert. Laut Epic bekommst du dafür <b>Treasure Hunter Hope + Gilded Hope</b> <a class="lb of" href="https://www.epicgames.com/help/c-34254770/c-33726977/akce-s-odmenou-za-dobiti-v-bucks-ve-fortnite-a25860492" target="_blank" rel="noopener">OFFIZIELL</a>. Die Gutschrift kann bis zu 72 h dauern. Fehlen die Outfits danach noch, schreib dem Epic-Support.</li>
+  <li><b>Deine Quote 1:13.750 stimmt:</b> Das ist exakt der 10-fache Boost der finalen Treasure Hours am 5.12. von 17:20 bis 19:20 MEZ. Die Basisquote ist offiziell <b>1:137.500 pro Kiste</b> <a class="lb of" href="https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627" target="_blank" rel="noopener">OFFIZIELL</a>.</li>
+  <li><b>Rund 0,7 Mio. Accounts haben den Token</b> (P50), Spanne 0,38 bis 1,2 Mio. <span class="lb sc">SCHÄTZUNG</span>. Davon kamen etwa 170.000 allein im 10x-Finale dazu. Deine Rechnung mit 1,2 Mio. allein im Finale ist eine Obergrenze, denn 35 Kisten pro 10 Min. schafft nur ein Profi-Farmer.</li>
+  <li><b>2027:</b> Am meisten bringt eine Aktivierung <b>Ende November 2027</b> (Black Friday plus Kapitel-Finale). Dort lag 2026 das Rekordfenster mit 970.700 V-Bucks <a class="lb tr" href="https://itemshop.gg/fortnite/pirate-token" target="_blank" rel="noopener">TRACKER</a>. Meide Januar und Februar, da ist der Shop am schwächsten. Vor der Aktivierung prüfen, welche Frist im Spiel angezeigt wird.</li>
+ </ol>
+ <div class="legende">Labels: <span class="lb of">OFFIZIELL</span> Epic · <span class="lb tr">TRACKER</span> Fortnite.GG, itemshop.gg, fndb.gg … · <span class="lb lk">LEAK</span> Dataminer · <span class="lb pr">PRESSE</span> Gaming-News ohne Epic-Primärquelle · <span class="lb sc">SCHÄTZUNG</span> eigene Rechnung. Antippen öffnet die Quelle.</div>
+ <p class="leg" style="margin-top:10px">Stand: <span id="stand"></span> MEZ · Recherche mit 8 Agents plus unabhängiger Prüfung. Alle Uhrzeiten in deutscher Zeit (MEZ, UTC+1).</p>
+</section>
+
+<details class="abs" id="regeln" open>
+ <summary><h2>Regeln &amp; Fristen</h2><small>Was gratis ist, Fristen, Drop-Raten</small></summary>
+ <div class="inhalt">
+  <h3>Was gratis ist und was nicht</h3>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Punkt</th><th>Regel</th><th>Label</th></tr></thead>
+   <tbody>
+    <tr><td>Alles im Item Shop, was V-Bucks kostet</td><td>gratis „plündern“: Outfits, Emotes, Spitzhacken, Jam-Tracks, Schuhe …</td><td><a class="lb pr" href="https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Echtgeld (Starter Packs, V-Bucks, Crew)</td><td>nicht enthalten</td><td><a class="lb pr" href="https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Battle Pass, Stufen, LEGO-/Musik-Pass</td><td>nicht enthalten</td><td><a class="lb pr" href="https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Geschenke an Freunde</td><td>nicht möglich</td><td><a class="lb pr" href="https://www.ibtimes.com.au/fortnite-pirate-shop-token-free-item-shop-rewards-1877730" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Sidekicks</td><td>meist berichtet: nur 1 neuer Sidekick pro Aktivierung. VICE und das Fortnite-Wiki schreiben dagegen „je 1 Kopie“</td><td><a class="lb pr" href="https://gamingroute.com/fortnite-pirate-shop-access/" target="_blank" rel="noopener">PRESSE</a> <a class="lb pr" href="https://www.vice.com/en/article/fortnite-pirate-shop-token-how-to-get/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Bundles</td><td>holbar, solange sie V-Bucks kosten (Einzelteile meist auch einzeln im Shop)</td><td><span class="lb sc">SCHÄTZUNG</span></td></tr>
+    <tr><td>Autos/Karosserien</td><td>unklar, Test: Wird beim Kauf 0 V-Bucks angezeigt?</td><td><span class="lb sc">SCHÄTZUNG</span></td></tr>
+    <tr><td>Behalten</td><td>Ja, die Items bleiben dauerhaft im Spind</td><td><a class="lb pr" href="https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Account</td><td>nicht übertragbar; Account-Verkauf ist Betrug; per Cheat erlangte Token werden entzogen</td><td><a class="lb of" href="https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/" target="_blank" rel="noopener">OFFIZIELL</a> <a class="lb pr" href="https://massivelyop.com/2026/11/25/fortnite-takes-a-hardline-stance-against-players-trying-to-cheat-their-way-to-a-valuable-in-game-token/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+   </tbody></table></div>
+  <h3>Fristen (deutsche Zeit)</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Was</th><th>Wann (MEZ)</th><th>Label</th></tr></thead>
+   <tbody>
+    <tr><td>Deine Aktivierung</td><td class="n">Sa 05.12. 19:25</td><td>Nutzerangabe</td></tr>
+    <tr class="hl"><td><b>Ende, wahrscheinlich</b> (14 × 24 h)</td><td class="n"><b>Sa 19.12. 19:25</b></td><td><span class="lb sc">SCHÄTZUNG</span></td></tr>
+    <tr><td>Ende, konservativ (14 Shop-Tage)</td><td class="n">Sa 19.12. 01:00</td><td><span class="lb sc">SCHÄTZUNG</span></td></tr>
+    <tr><td>Ende, falls doch gekappt (unwahrscheinlich)</td><td class="n">Mi 16.12. 01:00</td><td><span class="lb sc">SCHÄTZUNG</span></td></tr>
+    <tr><td>Aktivierungsfrist 2026 („Dec 15, 6 PM GMT-6“)</td><td class="n">Mi 16.12. 01:00</td><td><a class="lb pr" href="https://timesaver.gg/blog/fortnite-pirate-shop" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>2027-Aktivierung möglich</td><td class="n">01.01.–15.12.2027</td><td><a class="lb pr" href="https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Hope-Outfits: Stichtag Aktivierung</td><td class="n">Sa 05.12. 21:00</td><td><a class="lb of" href="https://www.epicgames.com/help/c-34254770/c-33726977/akce-s-odmenou-za-dobiti-v-bucks-ve-fortnite-a25860492" target="_blank" rel="noopener">OFFIZIELL</a></td></tr>
+   </tbody></table></div>
+  <p>In deinem Fenster gibt es <b>14 Shop-Resets</b> (06.–19.12., jeweils 01:00 Uhr) und damit <b>15 verschiedene Shop-Tage</b>. Angebrochen sind der Shop vom 5.12. ab 19:25 Uhr und der vom 19.12. bis 19:25 Uhr <span class="lb sc">SCHÄTZUNG</span>. Zwischen 21:37 und 01:07 Uhr lief die Wartung für v44.00 (Fortnite Infinite) <a class="lb of" href="https://status.epicgames.com/" target="_blank" rel="noopener">OFFIZIELL</a>.</p>
+  <h3>Drop-Raten-Historie</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Wann (MEZ)</th><th>Boost</th><th class="n">Quote</th><th>Label</th></tr></thead>
+   <tbody>
+    <tr><td>1.11.–5.12. normal</td><td>1x</td><td class="n">1:137.500</td><td><a class="lb of" href="https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627" target="_blank" rel="noopener">OFFIZIELL</a></td></tr>
+    <tr><td>Treasure Hours (Standard)</td><td>1,5x</td><td class="n">1:91.667</td><td><a class="lb of" href="https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627" target="_blank" rel="noopener">OFFIZIELL</a></td></tr>
+    <tr><td>So 8.11. 03:00–05:00</td><td>2x</td><td class="n">1:68.750</td><td><a class="lb of" href="https://x.com/FortniteStatus/status/2119202610322227327" target="_blank" rel="noopener">OFFIZIELL</a></td></tr>
+    <tr><td>So 22.11. (2. Session)</td><td>2x</td><td class="n">1:68.750</td><td><a class="lb pr" href="https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-treasure-hours-november-21/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Sa 28.11. Golden Week</td><td>1,5x</td><td class="n">1:91.667</td><td><a class="lb of" href="https://communities.epicgames.com/thread/treasure-hours-gold-november-28/fS9y" target="_blank" rel="noopener">OFFIZIELL</a></td></tr>
+    <tr><td>Sa 5.12. 00:00–03:00 (100 Mio. Spieler)</td><td>3x</td><td class="n">1:45.833</td><td><a class="lb pr" href="https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr class="hl"><td><b>Sa 5.12. 17:20–19:20 Finale</b></td><td><b>10x</b></td><td class="n"><b>1:13.750</b></td><td><a class="lb pr" href="https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-final-treasure-hours/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td>Community-Zahl (nie belegt)</td><td>–</td><td class="n">1:700.000</td><td><a class="lb lk" href="https://two-minute-drill.com/wiki/fortnite/token-chance" target="_blank" rel="noopener">LEAK</a></td></tr>
+   </tbody></table></div>
+  <ul>
+   <li><b>Kisten:</b> Gilt für normale Kisten („chests like any other“) in normalen BR-Matches <a class="lb of" href="https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/" target="_blank" rel="noopener">OFFIZIELL</a>. Ob Zero Build, Reload und Ranked mitzählen, ist nicht belegt.</li>
+   <li><b>Squad:</b> Findet einer den Token, bekommt ihn das ganze Team, sofern es noch im Match ist <a class="lb pr" href="https://www.ibtimes.com.au/fortnite-pirate-shop-token-free-item-shop-rewards-1877730" target="_blank" rel="noopener">PRESSE</a>. Typical Gamer bekam ihn so über seinen Mitspieler LEGIQN <a class="lb pr" href="https://esports.gg/news/fortnite/typical-gamer-pirate-token/" target="_blank" rel="noopener">PRESSE</a>.</li>
+   <li><b>Störung am 5.12.:</b> Login und Matchmaking fielen von 17:27 bis 17:38 Uhr aus, also 11 Minuten des 10x-Fensters <a class="lb pr" href="https://news.ssbcrack.com/fortnite-restores-login-and-matchmaking-after-11-minute-outage-during-final-treasure-hours/" target="_blank" rel="noopener">PRESSE</a>.</li>
+   <li><b>Ende der Drops:</b> 19:20 Uhr. Danach waren alle Playlists für das Live-Event „Out of Time“ geschlossen <a class="lb of" href="https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5" target="_blank" rel="noopener">OFFIZIELL</a>.</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="fenster" open>
+ <summary><h2>Mein Fenster</h2><small>Wert, Items, Skins, Euro</small></summary>
+ <div class="inhalt">
+  <div class="kz">
+   <div><b id="k-wert">841.000</b><span>V-Bucks Wert (Prognose) <a class="lb tr" href="https://itemshop.gg/fortnite/pirate-token" target="_blank" rel="noopener">TRACKER</a></span></div>
+   <div><b id="k-eur">6.055 €</b><span>zum besten Paketpreis (0,72 ct/V-Buck) <span class="lb sc">SCHÄTZUNG</span></span></div>
+   <div><b>220–300</b><span>verschiedene Skins <span class="lb sc">SCHÄTZUNG</span></span></div>
+   <div><b>950–1.290</b><span>Einzelangebote <span class="lb sc">SCHÄTZUNG</span></span></div>
+  </div>
+  <p>Zur Methode: Jedes Item zählt einmal, zum Listenpreis. Bundles sind nicht eingerechnet, weil ihre Teile meist auch einzeln im Shop liegen. So rechnet auch itemshop.gg <a class="lb tr" href="https://itemshop.gg/fortnite/pirate-token" target="_blank" rel="noopener">TRACKER</a>.</p>
+  <div class="fig"><canvas id="ch-wert" aria-label="Wert des Fensters in drei Szenarien"></canvas></div>
+  <div class="scroll"><table>
+   <thead><tr><th>Szenario</th><th class="n">V-Bucks</th><th class="n">€ (12.500er)</th><th class="n">€ (800er)</th></tr></thead>
+   <tbody id="t-wert"></tbody></table></div>
+  <h3>So sieht der Shop wirklich aus (fndb.gg, 86 Tage)</h3>
+  <p>Die Zahlen stammen aus dem fndb.gg-Archiv vom 11.09. bis 05.12.2026, ausgewertet mit eigenem Code <a class="lb tr" href="https://fndb.gg/item-shop/history/" target="_blank" rel="noopener">TRACKER</a> <span class="lb sc">SCHÄTZUNG</span>. Pro Tag gab es im Schnitt <b id="f-karten"></b> Angebote. Davon waren <b id="f-outfits"></b> Outfits zum Ø-Preis von <b id="f-opreis"></b> V-Bucks. Rund <b id="f-neu"></b> Angebote pro Tag waren neu gegenüber dem Vortag. Komplett neue Items, die noch nie im Shop waren, gab es nur an Kollab-Tagen: Bei fndb steht „First-ever offers“ in diesem Zeitraum durchgehend auf 0. Diese Zählung ist vermutlich unvollständig.</p>
+  <div class="fig"><canvas id="ch-shop" aria-label="Angebote und Outfits pro Tag"></canvas></div>
+  <p class="leg">Ab dem 17.11. wurde der Shop wegen Black Friday deutlich größer: Spitze 559 Angebote am 28.11. <a class="lb tr" href="https://fndb.gg/item-shop/history/" target="_blank" rel="noopener">TRACKER</a>.</p>
+  <h3>Kategorien im Shop vom 5.12. (fortnite-api.com, live)</h3>
+  <p id="kat"></p>
+  <h3>V-Bucks-Preise Deutschland (seit 19.03.2026)</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Paket</th><th class="n">Preis</th><th class="n">Cent/V-Buck</th></tr></thead>
+   <tbody>
+    <tr><td>800 V-Bucks</td><td class="n">8,99 €</td><td class="n">1,124</td></tr>
+    <tr><td>2.400 V-Bucks</td><td class="n">22,99 €</td><td class="n">0,958</td></tr>
+    <tr><td>4.500 V-Bucks</td><td class="n">36,99 €</td><td class="n">0,822</td></tr>
+    <tr class="hl"><td>12.500 V-Bucks</td><td class="n">89,99 €</td><td class="n">0,720</td></tr>
+   </tbody></table></div>
+  <p class="leg">Preise: <a class="lb of" href="https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de" target="_blank" rel="noopener">OFFIZIELL</a> <a class="lb pr" href="https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/" target="_blank" rel="noopener">PRESSE</a>. Das kleinste Paket ist pro V-Buck 56 % teurer als das größte.</p>
+  <h3>Zum Staunen</h3>
+  <ul id="fun"></ul>
+ </div>
+</details>
+
+<details class="abs" id="plan">
+ <summary><h2>Tagesplan &amp; Roadmap</h2><small>Wann einloggen, Sidekick, Updates</small></summary>
+ <div class="inhalt">
+  <div class="box"><b>Grundregel:</b> Logg dich jeden Tag nach 01:00 Uhr ein und hol sofort alles, was dir gefällt. Das gilt besonders für Items mit „Verlässt den Shop bald“. Holen kostet nichts. Am letzten Tag spätestens bis ca. 19:00 Uhr fertig sein.</div>
+  <div id="tage"></div>
+  <h3>Sidekick-Entscheidung</h3>
+  <ol>
+   <li><b>Direwolf Pup</b> (Game of Thrones, laut Leak ab Di 8.12.): 1.500 V-Bucks, 6 Stile, bisher nur 22.–29.08.2026 im Shop <a class="lb lk" href="https://x.com/FortniteFNLK/status/2128965829450690713" target="_blank" rel="noopener">LEAK</a>. Unsere Empfehlung, falls er dir gefällt.</li>
+   <li><b>Scout Elf</b> (Elf on the Shelf, seit 5./6.12.): anpassbar und saisonal, kommt also selten wieder. Der Preis ist unbestätigt <a class="lb pr" href="https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/" target="_blank" rel="noopener">PRESSE</a>.</li>
+   <li><b>SpongeBob</b> (1.800 V-Bucks): Eine Rückkehr zu Winterfest wäre möglich, ist aber nicht geleakt <span class="lb sc">SCHÄTZUNG</span>.</li>
+  </ol>
+  <p>Entscheide nach Geschmack. Bei Gleichstand gilt: teurer und seltener im Shop schlägt günstig.</p>
+  <h3>Updates &amp; Events</h3>
+  <ul>
+   <li><b>Fortnite Infinite (Kapitel 8) Season 1</b> läuft seit v44.00 (5./6.12.). Der Battle Pass mit Shakira und Doomsday Thor ist nicht im Token enthalten <a class="lb of" href="https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80" target="_blank" rel="noopener">OFFIZIELL</a> <a class="lb pr" href="https://www.vice.com/en/article/fortnite-infinite-season-1-battle-pass-skins-and-styles/" target="_blank" rel="noopener">PRESSE</a>.</li>
+   <li><b>v44.10 am Do 17.12.</b>: Epic nennt das als Ziel für Bugfixes <a class="lb of" href="https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693" target="_blank" rel="noopener">OFFIZIELL</a>. Die Downtime liegt vermutlich ab ca. 10:00 Uhr <span class="lb sc">SCHÄTZUNG</span>.</li>
+   <li><b>Winterfest 17.12.–7.1.</b> mit 2 Gratis-Skins <a class="lb lk" href="https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks" target="_blank" rel="noopener">LEAK</a>. Die Winterfest-Shops ab 20.12. liegen nach deinem Fenster.</li>
+   <li><b>Angry Birds am 16.12.</b>: eine UEFN-Insel <a class="lb of" href="https://noisypixel.net/angry-birds-new-games-fortnite-roblox-nex-playground-mobile/" target="_blank" rel="noopener">OFFIZIELL</a>, dazu laut Leak Shop-Kosmetik <a class="lb lk" href="https://happygamer.com/angry-birds-fortnite-crossover-december-16-191366/" target="_blank" rel="noopener">LEAK</a>.</li>
+   <li><b>Avengers: Doomsday</b>, Kinostart 18.12. <a class="lb pr" href="https://en.wikipedia.org/wiki/Avengers:_Doomsday" target="_blank" rel="noopener">PRESSE</a>. Doctor Doom kommt im LEGO-Update. Shop-Skins sind nur geleakt <a class="lb lk" href="https://happygamer.com/fortnite-avengers-doomsday-doctor-doom-skin-leak-191098/" target="_blank" rel="noopener">LEAK</a>.</li>
+   <li>Ohne Termin im Dezember (Leak): Metal Sonic, Hello Neighbor, Ken Karson, League of Legends, Porsche 911 Turbo <a class="lb lk" href="https://x.com/FortniteFNLK/status/2128261710041567396" target="_blank" rel="noopener">LEAK</a>. Vorsicht: Einige davon waren schon für November geleakt.</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="s2027">
+ <summary><h2>2027-Strategie</h2><small>Bester Zeitpunkt, Überschneidung mit 2026</small></summary>
+ <div class="inhalt">
+  <p>itemshop.gg hat jeden Shop-Tag seit 2017 gespeichert. Aus der Grafik „Every 14 days“ haben wir den Wert jedes 14-Tage-Fensters ausgelesen und daraus einen Monatsindex berechnet: 1,0 entspricht dem Jahresmittel, Basis 2024–2026 <a class="lb tr" href="https://itemshop.gg/fortnite/pirate-token" target="_blank" rel="noopener">TRACKER</a> <span class="lb sc">SCHÄTZUNG</span>.</p>
+  <div class="fig"><canvas id="ch-saison" aria-label="Saisonindex nach Monat"></canvas></div>
+  <div class="scroll"><table>
+   <thead><tr><th>Platz</th><th>Bestes 14-Tage-Fenster</th><th class="n">V-Bucks</th></tr></thead>
+   <tbody>
+    <tr class="hl"><td>1</td><td>20.11.–03.12.2026</td><td class="n">970.700</td></tr>
+    <tr><td>2</td><td>23.04.–06.05.2026</td><td class="n">785.000</td></tr>
+    <tr><td>3</td><td>19.09.–02.10.2026</td><td class="n">770.300</td></tr>
+    <tr><td>4</td><td>29.10.–11.11.2026</td><td class="n">750.100</td></tr>
+    <tr><td>5</td><td>23.06.–06.07.2026</td><td class="n">730.600</td></tr>
+   </tbody></table></div>
+  <p class="leg">Quelle der Rangliste: <a class="lb tr" href="https://itemshop.gg/fortnite/pirate-token" target="_blank" rel="noopener">TRACKER</a>. In 3 der letzten 5 Jahre war eine Aktivierung am 15.12. besser als jedes frühere Datum. Die Ausnahmen 2023 und 2025 waren am besten ab dem 28.11.</p>
+  <h3>Überschneidung: Was hättest du 2027 schon?</h3>
+  <p>Ein Teil der Skins im 2027-Fenster wird aus Wiederholungen bestehen, die du schon 2026 geholt hast. Das Modell von Agent 3 schätzt den Anteil schon besessener Items <span class="lb sc">SCHÄTZUNG</span>:</p>
+  <div class="scroll"><table>
+   <thead><tr><th>Aktivierung 2027</th><th class="n">doppelt</th><th class="n">neue Skins</th><th class="n">beide Fenster zusammen</th></tr></thead>
+   <tbody>
+    <tr class="hl"><td>Ende November</td><td class="n">≈ 25 %</td><td class="n">≈ 171</td><td class="n">≈ 387</td></tr>
+    <tr><td>April/Mai</td><td class="n">≈ 19 %</td><td class="n">≈ 152</td><td class="n">≈ 368</td></tr>
+    <tr><td>Anfang Dezember</td><td class="n">≈ 33 %</td><td class="n">≈ 149</td><td class="n">≈ 365</td></tr>
+    <tr><td>Januar</td><td class="n">≈ 29 %</td><td class="n">≈ 115</td><td class="n">≈ 330</td></tr>
+   </tbody></table></div>
+  <p class="leg">Das Modell geht von ca. 216 Skins in deinem 2026-Fenster aus. Nach den Archivdaten können es auch bis ca. 300 sein. Dann sinkt die Zahl neuer Skins 2027 leicht.</p>
+  <div class="box"><b>Empfehlung</b> <span class="lb sc">SCHÄTZUNG</span>
+   <ol>
+    <li><b>Erste Wahl: Aktivierung um den 20.11.2027.</b> Black Friday, ein großer Shop und das Kapitel-Finale. Gegenüber 2026 gibt es weniger Doppelte als im Dezember.</li>
+    <li><b>Alternative: Ende April 2027.</b> Season-Start und Star-Wars-Zeit, Platz 2 der Rangliste 2026.</li>
+    <li><b>Nicht:</b> Januar und Februar mit Index 0,82–0,85. Und nicht erst am letzten erlaubten Tag: Die Frist liegt vermutlich am 15.12.2027 abends US-Zeit.</li>
+    <li>1–2 Wochen vorher Leaks verfolgen (HYPEX, ShiinaBR, FNLK, itemshop.gg). Eine große Kollab kann jeden Monatsvorteil schlagen.</li>
+   </ol></div>
+ </div>
+</details>
+
+<details class="abs" id="rekorde">
+ <summary><h2>Spielerrekorde</h2><small>2018–2026, Epic vs. Fortnite.GG, der 5.12.</small></summary>
+ <div class="inhalt">
+  <div class="fig hoch"><canvas id="ch-rekorde" aria-label="Rekorde gleichzeitiger Spieler"></canvas></div>
+  <p class="leg">Grün: Epic-Angabe, gemessen als Teilnehmer am Event. Blau: Fortnite.GG, das alle Inseln zusammenzählt und erst seit 2023 Daten hat. Beide Reihen sind nicht direkt vergleichbar.</p>
+  <div class="scroll"><table>
+   <thead><tr><th>Datum</th><th>Ereignis</th><th class="n">gleichzeitig</th><th>Label</th></tr></thead>
+   <tbody id="t-rekorde"></tbody></table></div>
+  <h3>Der 5.12.2026 im Verlauf (MEZ)</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Zeit</th><th>Was</th><th>Label</th></tr></thead>
+   <tbody>
+    <tr><td class="n">00:00–03:00</td><td>Bonus-Treasure-Hours mit 3x (Feier für 100 Mio. Spieler)</td><td><a class="lb pr" href="https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td class="n">17:20</td><td>Finale Treasure Hours (10x) beginnen</td><td><a class="lb pr" href="https://www.vice.com/en/article/fortnite-final-treasure-hours-two-hours-pirate-token/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td class="n">17:27–17:38</td><td>Ausfall Login und Matchmaking (11 Min.), über 10 Mio. Spieler in BR</td><td><a class="lb pr" href="https://beebom.com/fortnite-servers-face-massive-outage-ahead-of-chapter-ending-live-event/" target="_blank" rel="noopener">PRESSE</a></td></tr>
+    <tr><td class="n">ca. 17:45</td><td>15,63 Mio. online, davon 12,27 Mio. in Matches</td><td><a class="lb tr" href="https://www.techtroduce.com/fortnite-15-million-players-out-of-time-event" target="_blank" rel="noopener">TRACKER</a></td></tr>
+    <tr><td class="n">ca. 18:00</td><td>16 Mio.+, damit der alte Tracker-Rekord gebrochen</td><td><a class="lb tr" href="https://x.com/HYPEX/status/2129256392506937658" target="_blank" rel="noopener">TRACKER</a></td></tr>
+    <tr><td class="n">vor 19:20</td><td>16,93 Mio. online, über 13,3 Mio. in Matches</td><td><a class="lb tr" href="https://egamersworld.com/fortnite/news/38972/fortnite-sets-new-player-count-record-with-nearly--Yd-Kik2BT" target="_blank" rel="noopener">TRACKER</a></td></tr>
+    <tr><td class="n">19:20</td><td>Drops enden, Event-Playlist öffnet</td><td><a class="lb of" href="https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5" target="_blank" rel="noopener">OFFIZIELL</a></td></tr>
+    <tr><td class="n">19:25</td><td><b>deine Aktivierung</b></td><td>–</td></tr>
+    <tr class="hl"><td class="n">ca. 20:20</td><td><b>19.436.387</b> gleichzeitig, Allzeitrekord. Epic: „mehr als 18 Mio.“ im Konzert</td><td><a class="lb tr" href="https://fortnite.gg/player-count" target="_blank" rel="noopener">TRACKER</a> <a class="lb of" href="https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/" target="_blank" rel="noopener">OFFIZIELL</a></td></tr>
+    <tr><td class="n">21:37–01:07</td><td>Wartung v44.00 (3,5 h, um 30 Min. verlängert)</td><td><a class="lb of" href="https://status.epicgames.com/" target="_blank" rel="noopener">OFFIZIELL</a></td></tr>
+   </tbody></table></div>
+  <h3>Gleichzeitig vs. verschiedene Spieler</h3>
+  <p>Gleichzeitige Spieler sind eine Momentaufnahme. Wie viele verschiedene Spieler in einem Zeitraum dabei waren, hängt von der Sitzungsdauer S ab: <b>N(T) ≈ CCU × (1 + T/S)</b> <span class="lb sc">SCHÄTZUNG</span>.</p>
+  <ul>
+   <li>In den 2 Stunden des Finales waren es bei 10–12 Mio. BR-Spielern gleichzeitig vermutlich etwa <b>20–25 Mio. verschiedene BR-Spieler</b>.</li>
+   <li>Ein ganzer normaler Tag bringt etwa das 4- bis 7-Fache des Tages-Peaks.</li>
+   <li>Für den 5.12. schätzen wir grob 33 bis 104 Mio. Spieler, zentral ca. 55 Mio. Epics bisheriger Tagesrekord liegt bei 44,7 Mio. am 4.11.2023 <a class="lb of" href="https://videogameschronicle.com/news/fortnite-enjoys-its-biggest-day-in-history-following-its-return-to-the-original-map" target="_blank" rel="noopener">OFFIZIELL</a>.</li>
+   <li>Die ganze Mini-Season hatte laut Epic <b>100 Mio. verschiedene Spieler</b> <a class="lb of" href="https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/" target="_blank" rel="noopener">OFFIZIELL</a>.</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="schaetzung">
+ <summary><h2>Token-Rechner</h2><small>Wie viele Spieler haben den Token?</small></summary>
+ <div class="inhalt">
+  <div class="kz">
+   <div><b>~673.000</b><span>Token-Besitzer gesamt, P50 <span class="lb sc">SCHÄTZUNG</span></span></div>
+   <div><b>376 T – 1,2 Mio.</b><span>Spanne P10–P90 (200.000 Läufe)</span></div>
+   <div><b>~173.000</b><span>davon allein im 10x-Finale</span></div>
+   <div><b>13–28,5 T</b><span>Beebom (26.11.), vermutlich mit 1:700.000 gerechnet <a class="lb pr" href="https://beebom.com/fortnite-pirate-shop-token-drop-rate/" target="_blank" rel="noopener">PRESSE</a></span></div>
+  </div>
+  <p>Den größten Anteil liefern die ca. 800 normalen Stunden mit P50 ca. 420.000. Das Finale war pro Minute etwa 160-mal ergiebiger: 10x Quote, rund 8x so viele Spieler und etwa doppelte Kistenrate. Es dauerte aber nur 2 Stunden <span class="lb sc">SCHÄTZUNG</span>. Der wichtigste unsichere Wert ist, wie viele Kisten ein <i>durchschnittlicher</i> Spieler öffnet.</p>
+  <div class="rechner">
+   <div class="erg"><span>Token-Besitzer in dieser Phase</span><b id="r-out">–</b><span id="r-sub">–</span></div>
+   <div class="regler">
+    <label for="r-phase">Phase</label>
+    <select id="r-phase"><option value="finale">Finale 5.12. (2 h, 10x)</option><option value="th">Samstags-Treasure-Hour (2 h, 1,5x)</option><option value="normal">ganze normale Season (~800 h, 1x)</option></select>
+   </div>
+   <div class="regler"><label for="r-n">Spieler gleichzeitig in BR-Matches <output id="o-n"></output></label><input type="range" id="r-n" min="0.5" max="16" step="0.5" value="11.5"></div>
+   <div class="regler"><label for="r-c">Kisten pro Spieler pro 10 Min. <output id="o-c"></output></label><input type="range" id="r-c" min="1" max="40" step="0.5" value="8"></div>
+   <div class="regler"><label for="r-q">Anteil Spieler in 4er-Squads <output id="o-q"></output></label><input type="range" id="r-q" min="0" max="100" step="5" value="50"></div>
+   <div class="regler"><label for="r-s">Server-/Ausfall-Faktor <output id="o-s"></output></label><input type="range" id="r-s" min="0.5" max="1" step="0.01" value="0.9"></div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="p-real">Realistisch</button><button type="button" id="p-nutzer">Deine Annahmen</button></div>
+   <p class="formel" id="r-formel"></p>
+  </div>
+  <h3>Sensitivität (Finale, P50 der übrigen Parameter)</h3>
+  <div class="scroll"><table id="t-sens"></table></div>
+  <h3>Deine Rechnung geprüft</h3>
+  <p>„1:13.750, 35 Kisten pro 10 Min., 4er-Squad, 2 h ⇒ 1.680 Kisten ⇒ jeder 8. ⇒ 1,2 Mio. bei 10 Mio.“</p>
+  <ul>
+   <li><b>Die Rechnung stimmt fast:</b> 35/10 × 120 = 420 Kisten pro Spieler, im 4er-Squad 1.680. Exakt gerechnet ist 1 − (1 − 1/13.750)<sup>1.680</sup> = <b>11,5 %</b>, also jeder 8,7. Squad, und das ergibt <b>1,15 Mio.</b> Die lineare Rechnung mit 12,2 % überschätzt leicht.</li>
+   <li><b>Viel zu hoch: 35 Kisten pro 10 Min. als Durchschnitt.</b> Das schaffen nur Profi-Farm-Squads. Tracker-Farmer kommen auf ca. 21–34 Kisten <i>pro Match</i> <a class="lb tr" href="https://fchq.io/chest-tracker" target="_blank" rel="noopener">TRACKER</a>. Würden alle 35 öffnen, bräuchte jedes Match rund 4.900 Kisten. Realistisch sind 5–14, im Median ca. 8. Das allein teilt das Ergebnis durch 4.</li>
+   <li><b>Zu hoch: alle in vollen 4er-Squads.</b> Es gab Solo, Duo und Trio, und tote Mitspieler verlassen das Match. Im Schnitt bekommen ca. 2,5 statt 4 Spieler den Token pro Fund. Dazu kommt der Ausfall von 11 Minuten.</li>
+   <li><b>Eher zu niedrig: 10 Mio. Spieler.</b> Belegt sind über 10 Mio. in BR und 12,3–13,3 Mio. in Matches.</li>
+   <li><b>Ergebnis:</b> etwa <b>180.000</b> neue Besitzer im Finale (Spanne ca. 100.000–310.000). Für ein einzelnes Profi-Squad mit 35 Kisten pro 10 Min. war deine Chance von 11,5 % aber realistisch <span class="lb sc">SCHÄTZUNG</span>.</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="wkt">
+ <summary><h2>Wahrscheinlichkeiten</h2><small>Chance pro Kiste, Typical Gamer, wie selten du bist</small></summary>
+ <div class="inhalt">
+  <div class="kz">
+   <div><b>95.308</b><span>Kisten bis 50 % Fundchance (normal) <span class="lb sc">SCHÄTZUNG</span></span></div>
+   <div><b>9.531</b><span>Kisten bis 50 % im 10x-Finale</span></div>
+   <div><b>76 %</b><span>so viele hätten nach 197.180 Kisten schon gefunden</span></div>
+   <div><b>1 von ~150</b><span>Season-Spielern hat den Token (bei 673.000)</span></div>
+  </div>
+  <div class="fig"><canvas id="ch-wkt" aria-label="Fundchance nach Anzahl Kisten"></canvas></div>
+  <div class="scroll"><table>
+   <thead><tr><th class="n">Kisten</th><th class="n">1:137.500</th><th class="n">1:13.750 (10x)</th></tr></thead>
+   <tbody id="t-wkt"></tbody></table></div>
+  <p class="leg">Formel: P(mind. 1 Fund) = 1 − (1 − p)<sup>N</sup>. Im Mittel braucht man 1/p Kisten. Selbst dann liegt die Chance erst bei 63 % <span class="lb sc">SCHÄTZUNG</span>.</p>
+  <h3>Typical Gamer: Glück oder Pech?</h3>
+  <p>Er öffnete 196.880 bzw. 197.180 Kisten (On-Screen-Zähler). Gefunden hat ihn am Mi 2.12. sein Mitspieler LEGIQN, an einem Tag ohne Boost <a class="lb pr" href="https://esports.gg/news/fortnite/typical-gamer-pirate-token/" target="_blank" rel="noopener">PRESSE</a> <a class="lb pr" href="https://beebom.com/typical-gamer-gets-fortnite-pirate-token-after-200k-chests/" target="_blank" rel="noopener">PRESSE</a>. Bei 1:137.500 hätten 76,2 % aller Jäger bis dahin schon gefunden. Er hatte also <b>leichtes Pech</b>: Nur knapp jeder Vierte braucht so lange. Erwartet waren 1,43 Funde <span class="lb sc">SCHÄTZUNG</span>. Wahrscheinlich zählt sein Zähler das ganze Squad, denn rund 800 Kisten pro Stunde schafft eine Person kaum.</p>
+  <h3>Wie selten bist du?</h3>
+  <ul>
+   <li>Gemessen an 100 Mio. Season-Spielern <a class="lb of" href="https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/" target="_blank" rel="noopener">OFFIZIELL</a> bist du bei 673.000 Besitzern <b>1 von ca. 150</b>. Die Spanne reicht von 1 von 266 bei 376.000 bis 1 von 82 bei 1,2 Mio. <span class="lb sc">SCHÄTZUNG</span>.</li>
+   <li>Bezogen auf die Spieler, die am 5.12. online waren (ca. 55 Mio.), bist du etwa 1 von 80.</li>
+   <li>Eine einzelne Kiste im 10x-Finale (1:13.750) ist etwa so wahrscheinlich wie <b>4 Richtige mit Superzahl</b> im Lotto (1:10.324). Bei normaler Quote entspricht sie etwa 17-mal Kopf in Folge beim Münzwurf <span class="lb sc">SCHÄTZUNG</span>.</li>
+   <li>Vorher hattest du mit 100 eigenen Kisten im 10x-Fenster solo eine Chance von 1 zu 138, im 4er-Squad 1 zu 35.</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="pruefung">
+ <summary><h2>Unabhängige Prüfung</h2><small>Was ein separater Agent nachgerechnet und korrigiert hat</small></summary>
+ <div class="inhalt">
+  <p>Die unabhängige Prüfung läuft noch. Diese Seite wird danach aktualisiert.</p>
+ </div>
+</details>
+
+<details class="abs" id="quellen">
+ <summary><h2>Quellen</h2><small>Alle wichtigen Belege</small></summary>
+ <div class="inhalt">
+  <p>Nicht als Beleg verwendet haben wir SEO- und KI-Seiten wie pirateshoptoken.org, spritechecklist.org, two-minute-drill.com, rosenberryrooms.com, ofzenandcomputing.com und beatcopgame.com. Händler wie gameboost, accountshark und timesaver gelten nur als Hinweisgeber. Die vollständigen Berichte und der Rechen-Code liegen im Repo-Ordner <code>fortnite-piraten-token/</code>.</p>
+  <ul class="quellen" id="q-liste"></ul>
+ </div>
+</details>
+</main>
+<footer><div class="wrap">Fan-Recherche, nicht mit Epic Games verbunden. Leaks und Schätzungen können sich ändern. Im Zweifel gilt immer der Text im Spiel.</div></footer>
+
+<script>
+{
+const D = {"k": {"stand": "06.12.2026 01:03", "fenster": {"aktivierung": "2026-12-05T19:25:00+01:00", "ende_wahrscheinlich": "2026-12-19T19:25:00+01:00", "ende_konservativ": "2026-12-19T01:00:00+01:00", "aktivierungsfrist_2026": "2026-12-16T01:00:00+01:00", "resets": 14, "shop_tage": 15}, "wert_vbucks": {"niedrig": 661650, "mittel": 841000, "hoch": 917300, "itemshopgg_mittel": 841000, "itemshopgg_spanne": [683300, 1196300], "fndb_15tage_p10_p50_p90": [611650, 661650, 792670], "fndb_15tage_letztes": 917300}, "skins": {"p10": 202, "p50": 224, "letztes": 302}, "items": {"p50": 946, "letztes": 1287}, "cent_pro_vbuck": {"800": 1.124, "2400": 0.958, "4500": 0.822, "12500": 0.72}, "euro": {"niedrig": {"gross": 4763, "klein": 7435}, "mittel": {"gross": 6055, "klein": 9451}, "hoch": {"gross": 6604, "klein": 10308}}, "vergleiche": {"stunden_mindestlohn_mittel_gross": 436, "arbeitstage_8h": 54, "battle_passes": 1051, "pakete_12500": 67.3, "vbucks_pro_stunde_fenster": 2503, "euro_pro_tag_gross": 432}, "wahrscheinlichkeit": {"median_basis": 95308, "median_10x": 9531, "typical_gamer_p": 0.7617, "nutzer_squad_check": 0.115}, "token": {"gesamt": [376000, 673000, 1215000], "finale": [97000, 173000, 308000], "beebom_26_11": [13000, 28500], "nutzer_rechnung_exakt": 1150165}}, "fndb": {"mittel_karten": 365.6, "mittel_outfits": 55.6, "mittel_o_preis_outfit": 1293, "mittel_neu_ggue_vortag": 52.0}, "fndb_tage": [{"tag": "2026-09-11", "karten": 311, "outfits": 54, "neu_ggue_vortag": null}, {"tag": "2026-09-12", "karten": 306, "outfits": 54, "neu_ggue_vortag": 56}, {"tag": "2026-09-13", "karten": 300, "outfits": 48, "neu_ggue_vortag": 30}, {"tag": "2026-09-14", "karten": 272, "outfits": 34, "neu_ggue_vortag": 37}, {"tag": "2026-09-15", "karten": 304, "outfits": 38, "neu_ggue_vortag": 51}, {"tag": "2026-09-16", "karten": 277, "outfits": 31, "neu_ggue_vortag": 24}, {"tag": "2026-09-17", "karten": 257, "outfits": 31, "neu_ggue_vortag": 17}, {"tag": "2026-09-18", "karten": 308, "outfits": 38, "neu_ggue_vortag": 93}, {"tag": "2026-09-19", "karten": 323, "outfits": 42, "neu_ggue_vortag": 27}, {"tag": "2026-09-20", "karten": 346, "outfits": 52, "neu_ggue_vortag": 51}, {"tag": "2026-09-21", "karten": 358, "outfits": 57, "neu_ggue_vortag": 44}, {"tag": "2026-09-22", "karten": 372, "outfits": 56, "neu_ggue_vortag": 76}, {"tag": "2026-09-23", "karten": 345, "outfits": 51, "neu_ggue_vortag": 17}, {"tag": "2026-09-24", "karten": 357, "outfits": 60, "neu_ggue_vortag": 40}, {"tag": "2026-09-25", "karten": 353, "outfits": 57, "neu_ggue_vortag": 51}, {"tag": "2026-09-26", "karten": 418, "outfits": 84, "neu_ggue_vortag": 108}, {"tag": "2026-09-27", "karten": 418, "outfits": 76, "neu_ggue_vortag": 46}, {"tag": "2026-09-28", "karten": 396, "outfits": 71, "neu_ggue_vortag": 38}, {"tag": "2026-09-29", "karten": 405, "outfits": 72, "neu_ggue_vortag": 37}, {"tag": "2026-09-30", "karten": 346, "outfits": 49, "neu_ggue_vortag": 12}, {"tag": "2026-10-01", "karten": 310, "outfits": 41, "neu_ggue_vortag": 113}, {"tag": "2026-10-02", "karten": 293, "outfits": 42, "neu_ggue_vortag": 75}, {"tag": "2026-10-03", "karten": 285, "outfits": 42, "neu_ggue_vortag": 15}, {"tag": "2026-10-04", "karten": 296, "outfits": 38, "neu_ggue_vortag": 45}, {"tag": "2026-10-05", "karten": 282, "outfits": 37, "neu_ggue_vortag": 35}, {"tag": "2026-10-06", "karten": 282, "outfits": 38, "neu_ggue_vortag": 52}, {"tag": "2026-10-07", "karten": 292, "outfits": 44, "neu_ggue_vortag": 36}, {"tag": "2026-10-08", "karten": 308, "outfits": 47, "neu_ggue_vortag": 27}, {"tag": "2026-10-09", "karten": 341, "outfits": 51, "neu_ggue_vortag": 48}, {"tag": "2026-10-10", "karten": 339, "outfits": 49, "neu_ggue_vortag": 37}, {"tag": "2026-10-11", "karten": 344, "outfits": 49, "neu_ggue_vortag": 37}, {"tag": "2026-10-12", "karten": 359, "outfits": 52, "neu_ggue_vortag": 38}, {"tag": "2026-10-13", "karten": 379, "outfits": 54, "neu_ggue_vortag": 66}, {"tag": "2026-10-14", "karten": 333, "outfits": 52, "neu_ggue_vortag": 34}, {"tag": "2026-10-15", "karten": 379, "outfits": 60, "neu_ggue_vortag": 55}, {"tag": "2026-10-16", "karten": 412, "outfits": 71, "neu_ggue_vortag": 72}, {"tag": "2026-10-17", "karten": 426, "outfits": 74, "neu_ggue_vortag": 53}, {"tag": "2026-10-18", "karten": 367, "outfits": 68, "neu_ggue_vortag": 25}, {"tag": "2026-10-19", "karten": 355, "outfits": 69, "neu_ggue_vortag": 41}, {"tag": "2026-10-20", "karten": 352, "outfits": 78, "neu_ggue_vortag": 59}, {"tag": "2026-10-21", "karten": 349, "outfits": 66, "neu_ggue_vortag": 50}, {"tag": "2026-10-22", "karten": 336, "outfits": 61, "neu_ggue_vortag": 26}, {"tag": "2026-10-23", "karten": 330, "outfits": 59, "neu_ggue_vortag": 54}, {"tag": "2026-10-24", "karten": 344, "outfits": 51, "neu_ggue_vortag": 41}, {"tag": "2026-10-25", "karten": 334, "outfits": 46, "neu_ggue_vortag": 34}, {"tag": "2026-10-26", "karten": 371, "outfits": 59, "neu_ggue_vortag": 69}, {"tag": "2026-10-27", "karten": 353, "outfits": 58, "neu_ggue_vortag": 35}, {"tag": "2026-10-28", "karten": 359, "outfits": 67, "neu_ggue_vortag": 32}, {"tag": "2026-10-29", "karten": 387, "outfits": 73, "neu_ggue_vortag": 41}, {"tag": "2026-10-30", "karten": 378, "outfits": 70, "neu_ggue_vortag": 55}, {"tag": "2026-10-31", "karten": 368, "outfits": 62, "neu_ggue_vortag": 25}, {"tag": "2026-11-01", "karten": 277, "outfits": 40, "neu_ggue_vortag": 118}, {"tag": "2026-11-02", "karten": 312, "outfits": 48, "neu_ggue_vortag": 82}, {"tag": "2026-11-03", "karten": 326, "outfits": 59, "neu_ggue_vortag": 58}, {"tag": "2026-11-04", "karten": 350, "outfits": 68, "neu_ggue_vortag": 39}, {"tag": "2026-11-05", "karten": 348, "outfits": 56, "neu_ggue_vortag": 46}, {"tag": "2026-11-06", "karten": 360, "outfits": 56, "neu_ggue_vortag": 65}, {"tag": "2026-11-07", "karten": 348, "outfits": 45, "neu_ggue_vortag": 50}, {"tag": "2026-11-08", "karten": 334, "outfits": 39, "neu_ggue_vortag": 26}, {"tag": "2026-11-09", "karten": 326, "outfits": 45, "neu_ggue_vortag": 53}, {"tag": "2026-11-10", "karten": 336, "outfits": 46, "neu_ggue_vortag": 53}, {"tag": "2026-11-11", "karten": 338, "outfits": 44, "neu_ggue_vortag": 48}, {"tag": "2026-11-12", "karten": 309, "outfits": 36, "neu_ggue_vortag": 17}, {"tag": "2026-11-13", "karten": 323, "outfits": 34, "neu_ggue_vortag": 71}, {"tag": "2026-11-14", "karten": 318, "outfits": 35, "neu_ggue_vortag": 17}, {"tag": "2026-11-15", "karten": 313, "outfits": 36, "neu_ggue_vortag": 22}, {"tag": "2026-11-16", "karten": 328, "outfits": 49, "neu_ggue_vortag": 69}, {"tag": "2026-11-17", "karten": 374, "outfits": 53, "neu_ggue_vortag": 82}, {"tag": "2026-11-18", "karten": 411, "outfits": 58, "neu_ggue_vortag": 47}, {"tag": "2026-11-19", "karten": 425, "outfits": 61, "neu_ggue_vortag": 36}, {"tag": "2026-11-20", "karten": 468, "outfits": 68, "neu_ggue_vortag": 72}, {"tag": "2026-11-21", "karten": 367, "outfits": 39, "neu_ggue_vortag": 39}, {"tag": "2026-11-22", "karten": 400, "outfits": 42, "neu_ggue_vortag": 72}, {"tag": "2026-11-23", "karten": 467, "outfits": 60, "neu_ggue_vortag": 84}, {"tag": "2026-11-24", "karten": 490, "outfits": 70, "neu_ggue_vortag": 66}, {"tag": "2026-11-25", "karten": 496, "outfits": 67, "neu_ggue_vortag": 73}, {"tag": "2026-11-26", "karten": 550, "outfits": 88, "neu_ggue_vortag": 54}, {"tag": "2026-11-27", "karten": 541, "outfits": 90, "neu_ggue_vortag": 106}, {"tag": "2026-11-28", "karten": 559, "outfits": 100, "neu_ggue_vortag": 57}, {"tag": "2026-11-29", "karten": 539, "outfits": 99, "neu_ggue_vortag": 55}, {"tag": "2026-11-30", "karten": 497, "outfits": 75, "neu_ggue_vortag": 97}, {"tag": "2026-12-01", "karten": 468, "outfits": 61, "neu_ggue_vortag": 155}, {"tag": "2026-12-02", "karten": 474, "outfits": 61, "neu_ggue_vortag": 48}, {"tag": "2026-12-03", "karten": 422, "outfits": 49, "neu_ggue_vortag": 41}, {"tag": "2026-12-04", "karten": 419, "outfits": 51, "neu_ggue_vortag": 71}, {"tag": "2026-12-05", "karten": 414, "outfits": 70, "neu_ggue_vortag": 49}], "shop": {"eintraege": 419, "bundles": 42, "verschiedene_cosmetics": 476, "typen": {"tracks": 133, "outfit": 77, "backpack": 61, "skin": 46, "pickaxe": 43, "emote": 34, "shoe": 18, "sidekick": 11, "wheel": 11, "emoji": 10, "wrap": 8, "glider": 6, "mic": 5, "guitar": 4, "body": 4, "loadingscreen": 3, "bass": 1, "drum": 1}, "summe_einzelangebote_vbucks": 274800, "mittel_preis_einzelangebot": 729, "mittel_preis_outfit": 1354}, "saison": {"1": 0.818, "2": 0.853, "3": 0.914, "4": 1.087, "5": 1.016, "6": 1.031, "7": 0.974, "8": 0.988, "9": 1.052, "10": 1.013, "11": 1.09, "12": 1.249}, "plan": [{"d": "So 06.12.", "p": 3, "t": "Drake-Bundles (Captain X), hololive Fubuki &amp; Pekora mit Jam-Tracks, <b>Scout Elf<\/b> (Sidekick, nicht sofort nehmen). Lil Uzi Vert bleibt bis 12.12.", "l": "<a class=\"lb pr\" href=\"https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/\" target=\"_blank\" rel=\"noopener\">PRESSE<\/a> <a class=\"lb tr\" href=\"https://itemshop.gg/fortnite/pirate-token\" target=\"_blank\" rel=\"noopener\">TRACKER<\/a>"}, {"d": "Mo 07.12.", "p": 2, "t": "Chill Vibez Pack: Echtgeld, also vermutlich nicht per Token. Sonst normale Rotation.", "l": "<a class=\"lb lk\" href=\"https://x.com/FortniteFNLK/status/2128965829450690713\" target=\"_blank\" rel=\"noopener\">LEAK<\/a>"}, {"d": "Di 08.12.", "p": 3, "t": "<b>Game of Thrones Skin + Direwolf Pup<\/b> (Sidekick, 1.500 V-Bucks): Sidekick-Entscheidung.", "l": "<a class=\"lb lk\" href=\"https://x.com/FortniteFNLK/status/2128965829450690713\" target=\"_blank\" rel=\"noopener\">LEAK<\/a>"}, {"d": "Mi 09.12.", "p": 2, "t": "Keine sicheren Leaks. Täglich „Verlässt den Shop bald“ prüfen.", "l": "<span class=\"lb sc\">SCHÄTZUNG<\/span>"}, {"d": "Do 10.12.", "p": 2, "t": "Keine Leaks.", "l": "<span class=\"lb sc\">SCHÄTZUNG<\/span>"}, {"d": "Fr 11.12.", "p": 2, "t": "Lil Uzi Vert spätestens jetzt holen.", "l": "<a class=\"lb tr\" href=\"https://itemshop.gg/fortnite/pirate-token\" target=\"_blank\" rel=\"noopener\">TRACKER<\/a>"}, {"d": "Sa 12.12.", "p": 2, "t": "Lil Uzi Vert verlässt den Shop. Wochenend-Rotation.", "l": "<a class=\"lb tr\" href=\"https://itemshop.gg/fortnite/pirate-token\" target=\"_blank\" rel=\"noopener\">TRACKER<\/a>"}, {"d": "So 13.12.", "p": 2, "t": "Keine Leaks.", "l": "<span class=\"lb sc\">SCHÄTZUNG<\/span>"}, {"d": "Mo 14.12.", "p": 3, "t": "<b>Cap'n Hatsune Miku letzter Tag.<\/b>", "l": "<a class=\"lb tr\" href=\"https://itemshop.gg/fortnite/pirate-token\" target=\"_blank\" rel=\"noopener\">TRACKER<\/a>"}, {"d": "Di 15.12.", "p": 2, "t": "Aktivierungsfrist für andere Token-Besitzer (bis Mi 01:00). Für dich nur relevant, falls Epic doch kappt: dann ist das dein letzter Shop.", "l": "<span class=\"lb sc\">SCHÄTZUNG<\/span>"}, {"d": "Mi 16.12.", "p": 3, "t": "<b>Angry Birds<\/b>: Insel offiziell, Shop-Items laut Leak.", "l": "<a class=\"lb of\" href=\"https://noisypixel.net/angry-birds-new-games-fortnite-roblox-nex-playground-mobile/\" target=\"_blank\" rel=\"noopener\">OFFIZIELL<\/a> <a class=\"lb lk\" href=\"https://happygamer.com/angry-birds-fortnite-crossover-december-16-191366/\" target=\"_blank\" rel=\"noopener\">LEAK<\/a>"}, {"d": "Do 17.12.", "p": 3, "t": "<b>v44.10 + Winterfest-Start<\/b> (Wartung vermutlich ab ca. 10 Uhr). Neue Shop-Items wahrscheinlich.", "l": "<a class=\"lb of\" href=\"https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693\" target=\"_blank\" rel=\"noopener\">OFFIZIELL<\/a> <a class=\"lb lk\" href=\"https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks\" target=\"_blank\" rel=\"noopener\">LEAK<\/a>"}, {"d": "Fr 18.12.", "p": 3, "t": "Kinostart <b>Avengers: Doomsday<\/b>: Marvel-Items möglich.", "l": "<a class=\"lb lk\" href=\"https://happygamer.com/fortnite-avengers-doomsday-doctor-doom-skin-leak-191098/\" target=\"_blank\" rel=\"noopener\">LEAK<\/a>"}, {"d": "Sa 19.12.", "p": 3, "t": "<b>Letzter Tag:<\/b> Shop ab 01:00, bis spätestens ca. 19:00 alles holen. Sicherheitsplan: Wichtiges schon in der Nacht nach 01:00.", "l": "<span class=\"lb sc\">SCHÄTZUNG<\/span>"}], "rekorde": [{"datum": "Nov 2018", "ereignis": "14 Days of Fortnite", "wert": "8,3 Mio.", "typ": "PRESSE", "url": "https://www.theverge.com/2018/11/26/18112702/fortnite-peak-concurrent-players-8-million", "hl": false}, {"datum": "02.02.2019", "ereignis": "Marshmello-Konzert", "wert": "10,7 Mio.", "typ": "PRESSE", "url": "https://variety.com/2019/gaming/news/fortnite-in-game-marshmello-concert-draws-nearly-11-million-players-1203144953/", "hl": false}, {"datum": "Apr 2020", "ereignis": "Astronomical (Travis Scott), 27,7 Mio. verschiedene", "wert": "12,3 Mio.", "typ": "PRESSE", "url": "https://en.wikipedia.org/wiki/Astronomical_(Fortnite_event)", "hl": false}, {"datum": "01.12.2020", "ereignis": "Galactus", "wert": "15,3 Mio.", "typ": "PRESSE", "url": "https://turbosmurfs.gg/article/fortnite-player-count", "hl": false}, {"datum": "04.11.2023", "ereignis": "OG-Season-Start (44,7 Mio. an einem Tag)", "wert": "6,2 Mio.", "typ": "TRACKER", "url": "https://fortnite.gg/player-count", "hl": false}, {"datum": "02.12.2023", "ereignis": "The Big Bang (Eminem)", "wert": "11,6 Mio.", "typ": "TRACKER", "url": "https://fortnite.gg/player-count", "hl": false}, {"datum": "30.11.2024", "ereignis": "Remix: The Finale (Epic: „über 14 Mio.“)", "wert": "14,3 Mio.", "typ": "TRACKER", "url": "https://fortnite.gg/player-count", "hl": false}, {"datum": "29.11.2025", "ereignis": "Zero Hour (Epic)", "wert": "10,5 Mio.", "typ": "PRESSE", "url": "https://turbosmurfs.gg/article/fortnite-player-count", "hl": false}, {"datum": "14.11.2026", "ereignis": "Treasure Hour (Season-Hoch vorher)", "wert": "9,6 Mio.", "typ": "TRACKER", "url": "https://fn360.gg/stats", "hl": false}, {"datum": "05.12.2026", "ereignis": "Out of Time / Drake (Epic: „mehr als 18 Mio.“)", "wert": "> 18 Mio.", "typ": "OFFIZIELL", "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/", "hl": true}, {"datum": "05.12.2026", "ereignis": "Out of Time, ca. 20:20 MEZ", "wert": "19.436.387", "typ": "TRACKER", "url": "https://fortnite.gg/player-count", "hl": true}], "rekorde_chart": {"epic": [{"x": 2018.875, "y": 8.3, "l": "Nov 2018"}, {"x": 2019.086, "y": 10.7, "l": "02.02.2019"}, {"x": 2020.292, "y": 12.3, "l": "Apr 2020"}, {"x": 2020.917, "y": 15.3, "l": "01.12.2020"}, {"x": 2026.928, "y": 18.0, "l": "05.12.2026"}], "gg": [{"x": 2023.842, "y": 6.2, "l": "04.11.2023"}, {"x": 2023.919, "y": 11.6, "l": "02.12.2023"}, {"x": 2024.913, "y": 14.3, "l": "30.11.2024"}, {"x": 2026.928, "y": 19.44, "l": "05.12.2026"}]}, "sens": {"N": [8000000.0, 10000000.0, 12000000.0, 14000000.0], "c": [3, 5, 10, 20, 35], "finale": [[46707, 58384, 70060, 81737], [77694, 97117, 116540, 135964], [154636, 193295, 231954, 270613], [306312, 382890, 459468, 536046], [528458, 660572, 792687, 924801]]}, "quellen": [["of", "beebom.com: fortnite responds to pirate shop token scams", "https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/"], ["of", "billboard.com: drake fortnite concert recap highlights 1236396269", "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/"], ["of", "communities.epicgames.com: fS9y", "https://communities.epicgames.com/thread/treasure-hours-gold-november-28/fS9y"], ["of", "communities.epicgames.com: iN80", "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80"], ["of", "epicgames.com: a202300000017505", "https://www.epicgames.com/help/en-US/c-202300000001636/c-202300000001721/a202300000017505?lang=en-US"], ["of", "epicgames.com: akce s odmenou za dobiti v bucks ve fortnite a25860492", "https://www.epicgames.com/help/c-34254770/c-33726977/akce-s-odmenou-za-dobiti-v-bucks-ve-fortnite-a25860492"], ["of", "epicgames.com: what are the drop rates of treasure in chests in fortnite battle royal", "https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627"], ["of", "fortnite.com: fortnite v bucks price increase", "https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de"], ["of", "fortnite.com: out of time chapter finale event or december 5", "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"], ["of", "forums.unrealengine.com: 2876693", "https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693"], ["of", "noisypixel.net: angry birds new games fortnite roblox nex playground mobile", "https://noisypixel.net/angry-birds-new-games-fortnite-roblox-nex-playground-mobile/"], ["of", "status.epicgames.com", "https://status.epicgames.com/"], ["of", "videogameschronicle.com: fortnite enjoys its biggest day in history following its return to the", "https://videogameschronicle.com/news/fortnite-enjoys-its-biggest-day-in-history-following-its-return-to-the-original-map"], ["of", "x.com: 2119202610322227327", "https://x.com/FortniteStatus/status/2119202610322227327"], ["tr", "egamersworld.com: fortnite sets new player count record with nearly Yd Kik2BT", "https://egamersworld.com/fortnite/news/38972/fortnite-sets-new-player-count-record-with-nearly--Yd-Kik2BT"], ["tr", "fchq.io: chest tracker", "https://fchq.io/chest-tracker"], ["tr", "fn360.gg: stats", "https://fn360.gg/stats"], ["tr", "fndb.gg: history", "https://fndb.gg/item-shop/history/"], ["tr", "fortnite.gg: player count", "https://fortnite.gg/player-count"], ["tr", "itemshop.gg: pirate token", "https://itemshop.gg/fortnite/pirate-token"], ["tr", "techtroduce.com: fortnite 15 million players out of time event", "https://www.techtroduce.com/fortnite-15-million-players-out-of-time-event"], ["tr", "x.com: 2129256392506937658", "https://x.com/HYPEX/status/2129256392506937658"], ["pr", "beebom.com: fortnite pirate shop token drop rate", "https://beebom.com/fortnite-pirate-shop-token-drop-rate/"], ["pr", "beebom.com: fortnite servers face massive outage ahead of chapter ending live even", "https://beebom.com/fortnite-servers-face-massive-outage-ahead-of-chapter-ending-live-event/"], ["pr", "beebom.com: how much longer is the pirate token in fortnite", "https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/"], ["pr", "beebom.com: typical gamer gets fortnite pirate token after 200k chests", "https://beebom.com/typical-gamer-gets-fortnite-pirate-token-after-200k-chests/"], ["pr", "dexerto.com: fortnite adds rare reward that makes entire item shop free for 14 days", "https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/"], ["pr", "dotesports.com: fortnite pirate shop access free skins", "https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins"], ["pr", "en.wikipedia.org: Astronomical (Fortnite event)", "https://en.wikipedia.org/wiki/Astronomical_(Fortnite_event)"], ["pr", "en.wikipedia.org: Avengers: Doomsday", "https://en.wikipedia.org/wiki/Avengers:_Doomsday"], ["pr", "esports.gg: typical gamer pirate token", "https://esports.gg/news/fortnite/typical-gamer-pirate-token/"], ["pr", "gamespot.com: elf on a shelf is about to make fortnite a little jollier", "https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/"], ["pr", "gamingroute.com: fortnite pirate shop access", "https://gamingroute.com/fortnite-pirate-shop-access/"], ["pr", "ibtimes.com.au: fortnite pirate shop token free item shop rewards 1877730", "https://www.ibtimes.com.au/fortnite-pirate-shop-token-free-item-shop-rewards-1877730"], ["pr", "massivelyop.com: fortnite takes a hardline stance against players trying to cheat their", "https://massivelyop.com/2026/11/25/fortnite-takes-a-hardline-stance-against-players-trying-to-cheat-their-way-to-a-valuable-in-game-token/"], ["pr", "news.ssbcrack.com: fortnite restores login and matchmaking after 11 minute outage during ", "https://news.ssbcrack.com/fortnite-restores-login-and-matchmaking-after-11-minute-outage-during-final-treasure-hours/"], ["pr", "pcgames.de: Epic Games erhoeht Preise fuer V Bucks 1521658", "https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/"], ["pr", "theverge.com: fortnite peak concurrent players 8 million", "https://www.theverge.com/2018/11/26/18112702/fortnite-peak-concurrent-players-8-million"], ["pr", "timesaver.gg: fortnite pirate shop", "https://timesaver.gg/blog/fortnite-pirate-shop"], ["pr", "turbosmurfs.gg: fortnite player count", "https://turbosmurfs.gg/article/fortnite-player-count"], ["pr", "variety.com: fortnite in game marshmello concert draws nearly 11 million players 12", "https://variety.com/2019/gaming/news/fortnite-in-game-marshmello-concert-draws-nearly-11-million-players-1203144953/"], ["pr", "vice.com: fortnite final treasure hours two hours pirate token", "https://www.vice.com/en/article/fortnite-final-treasure-hours-two-hours-pirate-token/"], ["pr", "vice.com: fortnite infinite season 1 battle pass skins and styles", "https://www.vice.com/en/article/fortnite-infinite-season-1-battle-pass-skins-and-styles/"], ["pr", "vice.com: fortnite pirate shop token how to get", "https://www.vice.com/en/article/fortnite-pirate-shop-token-how-to-get/"], ["pr", "vice.com: fortnite pirate token drop rate final treasure hours", "https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-final-treasure-hours/"], ["pr", "vice.com: fortnite pirate token drop rate treasure hours november 21", "https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-treasure-hours-november-21/"], ["pr", "vice.com: fortnite treasure hours december 4 pirate token", "https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/"], ["lk", "esportnow.gg: fortnite winterfest 2026 start date free presents leaks", "https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks"], ["lk", "happygamer.com: angry birds fortnite crossover december 16 191366", "https://happygamer.com/angry-birds-fortnite-crossover-december-16-191366/"], ["lk", "happygamer.com: fortnite avengers doomsday doctor doom skin leak 191098", "https://happygamer.com/fortnite-avengers-doomsday-doctor-doom-skin-leak-191098/"], ["lk", "two-minute-drill.com: token chance", "https://two-minute-drill.com/wiki/fortnite/token-chance"], ["lk", "x.com: 2128261710041567396", "https://x.com/FortniteFNLK/status/2128261710041567396"], ["lk", "x.com: 2128965829450690713", "https://x.com/FortniteFNLK/status/2128965829450690713"], ["tr", "fndb.gg Shop-Archiv (86 Tagesseiten, eigene Auswertung)", "https://fndb.gg/item-shop/history/"], ["tr", "fortnite-api.com /v2/shop (Shop 05.12.2026, live abgefragt)", "https://fortnite-api.com/v2/shop"], ["of", "Epic Games Server-Status", "https://status.epicgames.com/"]]};
+const fmt = n => Math.round(n).toLocaleString('de-DE');
+const $ = id => document.getElementById(id);
+$('stand').textContent = D.k.stand;
+// ---- Countdown ----
+const start = new Date(D.k.fenster.aktivierung), ende = new Date(D.k.fenster.ende_wahrscheinlich), kons = new Date(D.k.fenster.ende_konservativ);
+function tick(){
+ const now = new Date(); let ms = ende - now;
+ if (ms < 0) ms = 0;
+ const t = Math.floor(ms/864e5), h = Math.floor(ms/36e5)%24, m = Math.floor(ms/6e4)%60, s = Math.floor(ms/1e3)%60;
+ $('cd-t').textContent=t; $('cd-h').textContent=String(h).padStart(2,'0'); $('cd-m').textContent=String(m).padStart(2,'0'); $('cd-s').textContent=String(s).padStart(2,'0');
+ const p = Math.min(100, Math.max(0, (now-start)/(ende-start)*100));
+ $('band').style.width = p.toFixed(1)+'%'; $('bandwrap').setAttribute('aria-valuenow', p.toFixed(0));
+ const tag = Math.min(15, Math.max(1, Math.floor((now - new Date('2026-12-05T00:00:00Z'))/864e5)+1));
+ $('bandl').textContent = p.toFixed(1)+' % vorbei · Shop-Tag '+tag+' von 15';
+ const kr = kons - now;
+ $('bandr').textContent = kr>0 ? 'konservativ noch '+Math.floor(kr/864e5)+' T '+(Math.floor(kr/36e5)%24)+' h' : 'konservative Grenze erreicht';
+ const n = new Date(now); n.setUTCHours(24,0,0,0);
+ const nm = n - now;
+ $('naechster').textContent = ms>0 ? 'Nächster Shop-Wechsel in '+Math.floor(nm/36e5)+' h '+(Math.floor(nm/6e4)%60)+' min.' : '';
+}
+tick(); setInterval(tick, 1000);
+// ---- Wert-Tabelle ----
+const W = D.k.wert_vbucks, E = D.k.euro;
+const zeilen = [['Niedrig','niedrig','Median der 15-Tage-Fenster, fndb.gg'],['Mittel','mittel','Prognose itemshop.gg'],['Hoch','hoch','Fenster 21.11.–5.12. (Black Friday)']];
+$('t-wert').innerHTML = zeilen.map(z=>`<tr${z[1]==='mittel'?' class="hl"':''}><td><b>${z[0]}</b><br><small style="color:var(--mute)">${z[2]}</small></td><td class="n">${fmt(W[z[1]])}</td><td class="n">${fmt(E[z[1]].gross)} €</td><td class="n">${fmt(E[z[1]].klein)} €</td></tr>`).join('');
+$('k-wert').textContent = fmt(W.mittel); $('k-eur').textContent = fmt(E.mittel.gross)+' €';
+const F = D.fndb;
+$('f-karten').textContent = fmt(F.mittel_karten); $('f-outfits').textContent = fmt(F.mittel_outfits); $('f-opreis').textContent = fmt(F.mittel_o_preis_outfit); $('f-neu').textContent = fmt(F.mittel_neu_ggue_vortag);
+const S = D.shop;
+const kn = {tracks:'Jam-Tracks',outfit:'Outfits',backpack:'Rücken-Accessoires',skin:'Auto-Lackierungen',pickaxe:'Spitzhacken',emote:'Emotes',shoe:'Schuhe',sidekick:'Sidekicks',wheel:'Felgen',emoji:'Emojis',wrap:'Lackierungen',glider:'Gleiter',mic:'Mikros',guitar:'Gitarren',body:'Karosserien',loadingscreen:'Ladebildschirme'};
+$('kat').textContent = `${S.eintraege} Angebote (${S.bundles} Bundles) mit ${S.verschiedene_cosmetics} verschiedenen Cosmetics: ` + Object.entries(S.typen).slice(0,12).map(([k,v])=>`${v} ${kn[k]||k}`).join(', ') + `. Summe der Einzelangebote ${fmt(S.summe_einzelangebote_vbucks)} V-Bucks, Ø ${S.mittel_preis_einzelangebot} pro Angebot, Ø ${S.mittel_preis_outfit} pro Outfit (Stand 5.12., 21:00 UTC).`;
+const V = D.k.vergleiche;
+$('fun').innerHTML = [
+ `<b>${fmt(V.stunden_mindestlohn_mittel_gross)} Stunden</b> Arbeit zum Mindestlohn von 13,90 € (ca. ${V.arbeitstage_8h} Achtstundentage), damit du die Items selbst kaufen könntest`,
+ `<b>${fmt(V.battle_passes)} Battle Passes</b> à 800 V-Bucks`,
+ `<b>${V.pakete_12500.toLocaleString('de-DE')} × das 12.500er-Paket</b> für je 89,99 €`,
+ `Jede Stunde deines Fensters ist im Schnitt <b>${fmt(V.vbucks_pro_stunde_fenster)} V-Bucks</b> wert, das sind rund <b>${fmt(V.euro_pro_tag_gross)} € pro Tag</b>`,
+ `Accounts mit Token wurden auf eBay für bis zu ca. 10.000 $ angeboten. Lass es: Das ist laut Epic Betrug und kostet den Account`
+].map(x=>`<li>${x}</li>`).join('');
+// ---- Tagesplan ----
+$('tage').innerHTML = D.plan.map(t=>`<div class="tag"><span class="d">${t.d}</span><span><span class="sterne">${'★'.repeat(t.p)}${'☆'.repeat(3-t.p)}</span> ${t.t} ${t.l}</span></div>`).join('');
+// ---- Rekorde-Tabelle ----
+const lbl = {OFFIZIELL:'of',TRACKER:'tr',PRESSE:'pr'};
+$('t-rekorde').innerHTML = D.rekorde.map(r=>`<tr${r.hl?' class="hl"':''}><td class="n">${r.datum}</td><td>${r.ereignis}</td><td class="n">${r.wert}</td><td><a class="lb ${lbl[r.typ]}" href="${r.url}" target="_blank" rel="noopener">${r.typ}</a></td></tr>`).join('');
+// ---- Wahrscheinlichkeiten ----
+const P0 = 1/137500, pm = (n,k)=>1-Math.pow(1-k*P0,n);
+$('t-wkt').innerHTML = [100,1000,5000,10000,50000,95308,137500,197180,500000].map(n=>`<tr${n===197180?' class="hl"':''}><td class="n">${fmt(n)}</td><td class="n">${(pm(n,1)*100).toLocaleString('de-DE',{maximumFractionDigits:2})} %</td><td class="n">${(pm(n,10)*100).toLocaleString('de-DE',{maximumFractionDigits:2})} %</td></tr>`).join('');
+// ---- Rechner ----
+const PH = {finale:{T:120,k:10,S:120}, th:{T:120,k:1.5,S:120}, normal:{T:47960,k:1,S:0}};
+let fbleib = 0.85;
+function rechne(){
+ const ph = PH[$('r-phase').value], N = +$('r-n').value*1e6, c = +$('r-c').value, q = +$('r-q').value/100, s = +$('r-s').value;
+ $('o-n').textContent = (+$('r-n').value).toLocaleString('de-DE')+' Mio.'; $('o-c').textContent = (+$('r-c').value).toLocaleString('de-DE'); $('o-q').textContent = Math.round(q*100)+' %'; $('o-s').textContent = s.toFixed(2).replace('.',',');
+ const kisten = N*c/10*ph.T*s, funde = kisten*P0*ph.k;
+ const m = q*(1+3*fbleib) + (1-q)*(1+1*fbleib);
+ const R = funde*m;
+ const U = ph.S ? N*(1+ph.T/ph.S) : 1e8;
+ const halter = U*(1-Math.exp(-R/U));
+ $('r-out').textContent = fmt(halter);
+ $('r-sub').textContent = `${fmt(funde)} Funde × ${m.toFixed(2).replace('.',',')} Empfänger pro Fund`;
+ $('r-formel').textContent = `Kisten = ${fmt(N)} Spieler × ${c}/10 Kisten/Min × ${fmt(ph.T)} Min × ${s} = ${fmt(kisten)}. Funde = Kisten × ${ph.k}/137.500 = ${fmt(funde)}. Empfänger pro Fund m = Squad-Anteil × (1+3·${fbleib}) + Rest × (1+1·${fbleib}) (Rest Ø Duo/Trio). Besitzer = U × (1 − e^(−Empfänger/U)), U = verschiedene Spieler ≈ ${fmt(U)}.`;
+}
+['r-phase','r-n','r-c','r-q','r-s'].forEach(id=>$(id).addEventListener('input',rechne));
+$('r-phase').addEventListener('change',()=>{const v=$('r-phase').value; $('r-n').value = v==='finale'?11.5:v==='th'?4.5:1.4; $('r-c').value = v==='finale'?8:v==='th'?6:4; rechne();});
+$('p-real').addEventListener('click',()=>{$('r-phase').value='finale';$('r-n').value=11.5;$('r-c').value=8;$('r-q').value=50;$('r-s').value=0.9;fbleib=0.85;rechne();});
+$('p-nutzer').addEventListener('click',()=>{$('r-phase').value='finale';$('r-n').value=10;$('r-c').value=35;$('r-q').value=100;$('r-s').value=1;fbleib=1;rechne();});
+rechne();
+// Sensitivität aus Agent-6-Modell
+const SE = D.sens;
+$('t-sens').innerHTML = `<thead><tr><th>Kisten/10 Min. ↓ · Spieler →</th>${SE.N.map(n=>`<th class="n">${n/1e6} Mio.</th>`).join('')}</tr></thead><tbody>` + SE.c.map((c,i)=>`<tr${c===10?' class="hl"':''}><td>${c}</td>${SE.finale[i].map(v=>`<td class="n">${fmt(v)}</td>`).join('')}</tr>`).join('') + '</tbody>';
+// ---- Quellen ----
+$('q-liste').innerHTML = D.quellen.map(q=>`<li><span class="lb ${q[0]}">${{of:'OFFIZIELL',tr:'TRACKER',lk:'LEAK',pr:'PRESSE',sc:'SCHÄTZUNG'}[q[0]]}</span> <a href="${q[2]}" target="_blank" rel="noopener">${q[1]}</a></li>`).join('');
+// ---- Diagramme ----
+function charts(){
+ if (!window.Chart) { document.querySelectorAll('.fig').forEach(f=>f.innerHTML='<p class="leg">Diagramm konnte nicht geladen werden (offline?). Die Tabellen enthalten alle Werte.</p>'); return; }
+ Chart.defaults.color = '#a7c3c0'; Chart.defaults.borderColor = 'rgba(167,195,192,.15)'; Chart.defaults.font.size = 13; Chart.defaults.font.family = 'Atkinson Hyperlegible, system-ui, sans-serif';
+ const sm = innerWidth < 520;
+ new Chart($('ch-wert'), {type:'bar', data:{labels:['Niedrig','Mittel','Hoch','Rekord 2026'], datasets:[{data:[W.niedrig,W.mittel,W.hoch,970700], backgroundColor:['#5ad1c0','#f3e2b8','#ff7a59','#4da3ff'], borderRadius:8}]}, options:{maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>fmt(c.raw)+' V-Bucks'}}}, scales:{y:{beginAtZero:true, ticks:{callback:v=>(v/1000)+'k'}}}}});
+ const T = D.fndb_tage;
+ new Chart($('ch-shop'), {type:'line', data:{labels:T.map(t=>t.tag.slice(8,10)+'.'+t.tag.slice(5,7)+'.'), datasets:[{label:'Angebote/Tag', data:T.map(t=>t.karten), borderColor:'#5ad1c0', pointRadius:0, borderWidth:2},{label:'neu ggü. Vortag', data:T.map(t=>t.neu_ggue_vortag), borderColor:'#ff7a59', pointRadius:0, borderWidth:2},{label:'Outfits/Tag', data:T.map(t=>t.outfits), borderColor:'#f3e2b8', pointRadius:0, borderWidth:2}]}, options:{maintainAspectRatio:false, interaction:{mode:'index',intersect:false}, scales:{x:{ticks:{maxTicksLimit: sm?5:10}}, y:{beginAtZero:true}}, plugins:{legend:{labels:{boxWidth:14}}}}});
+ const mon = ['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'];
+ const si = D.saison;
+ new Chart($('ch-saison'), {type:'bar', data:{labels:mon, datasets:[{data:mon.map((m,i)=>si[i+1]), backgroundColor:mon.map((m,i)=>si[i+1]>=1.05?'#ff7a59':si[i+1]<0.9?'#21505b':'#5ad1c0'), borderRadius:6}]}, options:{maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>'Index '+c.raw.toLocaleString('de-DE')}}}, scales:{y:{min:0.6, max:1.3}}}});
+ const R = D.rekorde_chart;
+ new Chart($('ch-rekorde'), {type:'line', data:{datasets:[{label:'Epic (offiziell)', data:R.epic, borderColor:'#3ddc84', backgroundColor:'#3ddc84', pointRadius:5, stepped:true},{label:'Fortnite.GG (Tracker)', data:R.gg, borderColor:'#4da3ff', backgroundColor:'#4da3ff', pointRadius:5, stepped:true}]}, options:{maintainAspectRatio:false, parsing:false, scales:{x:{type:'linear', min:2018.5, max:2027, ticks:{stepSize:1, callback:v=>Math.floor(v)}}, y:{beginAtZero:true, ticks:{callback:v=>v+' Mio.'}}}, plugins:{tooltip:{callbacks:{title:()=>'' , label:c=>c.raw.l+': '+c.raw.y.toLocaleString('de-DE')+' Mio.'}}}}});
+ const xs = []; for (let e=1; e<=6.3; e+=0.05) xs.push(Math.round(10**e));
+ new Chart($('ch-wkt'), {type:'line', data:{datasets:[{label:'normal 1:137.500', data:xs.map(x=>({x, y:pm(x,1)*100})), borderColor:'#5ad1c0', pointRadius:0, borderWidth:2},{label:'Finale 10x 1:13.750', data:xs.map(x=>({x, y:pm(x,10)*100})), borderColor:'#ff7a59', pointRadius:0, borderWidth:2},{label:'Typical Gamer', data:[{x:197180,y:pm(197180,1)*100}], borderColor:'#f3e2b8', backgroundColor:'#f3e2b8', pointRadius:7, showLine:false}]}, options:{maintainAspectRatio:false, parsing:false, scales:{x:{type:'logarithmic', min:100, max:2e6, ticks:{callback:v=>[100,1e3,1e4,1e5,1e6].includes(v)?fmt(v):''}, title:{display:true,text:'geöffnete Kisten'}}, y:{min:0, max:100, ticks:{callback:v=>v+' %'}}}, plugins:{tooltip:{callbacks:{label:c=>fmt(c.raw.x)+' Kisten: '+c.raw.y.toFixed(1).replace('.',',')+' %'}}}}});
+}
+const sc = document.createElement('script');
+sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js';
+sc.onload = charts;
+sc.onerror = () => { const s2 = document.createElement('script'); s2.src = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js'; s2.onload = charts; s2.onerror = charts; document.body.appendChild(s2); };
+document.body.appendChild(sc);
+}
+</script>
+</body>
+</html>

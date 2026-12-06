@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mein Piraten-Token</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pirata+One&display=swap" rel="stylesheet">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<header class="kopf">
+ <div class="wrap">
+  <h1>Mein Piraten-Token</h1>
+  <p class="unter">Fortnite Pirate Shop Access · Fenster 2026: Sa 5.12. 19:25 bis Sa 19.12. ca. 19:25 Uhr (MEZ)</p>
+  <div class="uhr" id="uhr" aria-live="polite">
+   <div><b id="cd-t">–</b><span>Tage</span></div>
+   <div><b id="cd-h">–</b><span>Std.</span></div>
+   <div><b id="cd-m">–</b><span>Min.</span></div>
+   <div><b id="cd-s">–</b><span>Sek.</span></div>
+  </div>
+  <div class="band" role="progressbar" aria-label="Fortschritt des 14-Tage-Fensters" id="bandwrap"><i id="band"></i></div>
+  <div class="bandtxt"><span id="bandl">–</span><span id="bandr">–</span></div>
+  <p class="endhinweis"><b>Countdown bis Sa 19.12., 19:25 Uhr</b> = 14 × 24 h ab Aktivierung [[SC]]. Der 15.12. ist laut In-Game-Text nur die <b>Aktivierungsfrist</b> (Mi 16.12., 01:00 MEZ) [[PR|https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/]]. Sicherheitsplan: Wichtiges bis <b>Sa 19.12., 01:00 Uhr</b> holen. Maßgeblich ist der Countdown im Spiel. <span id="naechster"></span></p>
+ </div>
+</header>
+<nav class="leiste" aria-label="Abschnitte"><div class="wrap">
+ <a href="#top10">10 Punkte</a><a href="#regeln">Regeln</a><a href="#fenster">Mein Fenster</a><a href="#plan">Tagesplan</a><a href="#s2027">2027</a><a href="#rekorde">Rekorde</a><a href="#schaetzung">Token-Rechner</a><a href="#wkt">Wahrscheinlichkeit</a><a href="#pruefung">Prüfung</a><a href="#quellen">Quellen</a>
+</div></nav>
+<main class="wrap">
+
+<section id="top10">
+ <h2 class="pir" style="font-size:34px;margin:6px 0 12px;color:var(--parch)">Das Wichtigste in 10 Punkten</h2>
+ <ol class="top10">
+  <li><b>Dein Fenster endet sehr wahrscheinlich am Sa 19.12. um ca. 19:25 Uhr</b>, also 14 × 24 h nach deiner Aktivierung [[SC]]. Eine Kappung am 15./16.12. hat keine Quelle bestätigt. Das ist nur die Frist für den Start der Aktivierung [[PR|https://beebom.com/how-much-longer-is-the-pirate-token-in-fortnite/]].</li>
+  <li><b>Jeden Tag ab 01:00 Uhr einloggen und alles Gewünschte einzeln holen.</b> Der Token macht nur gratis, was gerade im Shop liegt. Der Shop wechselt um 00:00 UTC = 01:00 MEZ [[OF|https://www.epicgames.com/help/en-US/c-202300000001636/c-202300000001721/a202300000017505?lang=en-US]]. Geholte Items bleiben für immer [[PR|https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/]].</li>
+  <li><b>Wert deines Fensters: rund 840.000 V-Bucks</b> [[TR|https://itemshop.gg/fortnite/pirate-token]]. Das entspricht <b>ca. 6.100 €</b> beim günstigsten Paket bzw. <b>ca. 9.500 €</b> beim kleinsten Paket [[SC]]. Spanne: 660.000 bis 920.000 V-Bucks.</li>
+  <li><b>Etwa 220 bis 300 verschiedene Skins</b> und rund 950 bis 1.300 Einzelangebote erscheinen in 15 Shop-Tagen. Das zeigt die Auswertung von 86 echten Shop-Tagen [[TR|https://fndb.gg/item-shop/history/]] [[SC]].</li>
+  <li><b>Nicht gratis:</b> Battle Pass und Pass-Stufen, Echtgeld-Angebote wie Starter Packs, Crew und V-Bucks, außerdem Geschenke. <b>Wahrscheinlich nur 1 Sidekick</b> pro Aktivierung [[PR|https://gamingroute.com/fortnite-pirate-shop-access/]]. Lies vor dem ersten Sidekick den Text im Spiel.</li>
+  <li><b>Sidekick-Tipp:</b> bis Di 8.12. warten. Laut Leak kommt dann der <b>Direwolf Pup</b>: 1.500 V-Bucks, 6 Stile, bisher nur eine Woche im Shop [[LK|https://x.com/FortniteFNLK/status/2128965829450690713]]. Alternative ist der saisonale <b>Scout Elf</b> [[PR|https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/]].</li>
+  <li><b>Bonus:</b> Du hast vor dem 5.12., 21:00 MEZ aktiviert. Laut Epic bekommst du dafür <b>Treasure Hunter Hope + Gilded Hope</b> [[OF|https://www.epicgames.com/help/c-34254770/c-33726977/akce-s-odmenou-za-dobiti-v-bucks-ve-fortnite-a25860492]]. Die Gutschrift kann bis zu 72 h dauern. Fehlen die Outfits danach noch, schreib dem Epic-Support.</li>
+  <li><b>Deine Quote 1:13.750 stimmt:</b> Das ist exakt der 10-fache Boost der finalen Treasure Hours am 5.12. von 17:20 bis 19:20 MEZ. Die Basisquote ist offiziell <b>1:137.500 pro Kiste</b> [[OF|https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627]].</li>
+  <li><b>Rund 0,7 Mio. Accounts haben den Token</b> (P50), Spanne 0,38 bis 1,2 Mio. [[SC]]. Davon kamen etwa 170.000 allein im 10x-Finale dazu. Deine Rechnung mit 1,2 Mio. allein im Finale ist eine Obergrenze, denn 35 Kisten pro 10 Min. schafft nur ein Profi-Farmer.</li>
+  <li><b>2027:</b> Am meisten bringt eine Aktivierung <b>Ende November 2027</b> (Black Friday plus Kapitel-Finale). Dort lag 2026 das Rekordfenster mit 970.700 V-Bucks [[TR|https://itemshop.gg/fortnite/pirate-token]]. Meide Januar und Februar, da ist der Shop am schwächsten. Vor der Aktivierung prüfen, welche Frist im Spiel angezeigt wird.</li>
+ </ol>
+ <div class="legende">Labels: <span class="lb of">OFFIZIELL</span> Epic · <span class="lb tr">TRACKER</span> Fortnite.GG, itemshop.gg, fndb.gg … · <span class="lb lk">LEAK</span> Dataminer · <span class="lb pr">PRESSE</span> Gaming-News ohne Epic-Primärquelle · <span class="lb sc">SCHÄTZUNG</span> eigene Rechnung. Antippen öffnet die Quelle.</div>
+ <p class="leg" style="margin-top:10px">Stand: <span id="stand"></span> MEZ · Recherche mit 8 Agents plus unabhängiger Prüfung. Alle Uhrzeiten in deutscher Zeit (MEZ, UTC+1).</p>
+</section>
+
+<details class="abs" id="regeln" open>
+ <summary><h2>Regeln &amp; Fristen</h2><small>Was gratis ist, Fristen, Drop-Raten</small></summary>
+ <div class="inhalt">
+  <h3>Was gratis ist und was nicht</h3>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Punkt</th><th>Regel</th><th>Label</th></tr></thead>
+   <tbody>
+    <tr><td>Alles im Item Shop, was V-Bucks kostet</td><td>gratis „plündern“: Outfits, Emotes, Spitzhacken, Jam-Tracks, Schuhe …</td><td>[[PR|https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins]]</td></tr>
+    <tr><td>Echtgeld (Starter Packs, V-Bucks, Crew)</td><td>nicht enthalten</td><td>[[PR|https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/]]</td></tr>
+    <tr><td>Battle Pass, Stufen, LEGO-/Musik-Pass</td><td>nicht enthalten</td><td>[[PR|https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins]]</td></tr>
+    <tr><td>Geschenke an Freunde</td><td>nicht möglich</td><td>[[PR|https://www.ibtimes.com.au/fortnite-pirate-shop-token-free-item-shop-rewards-1877730]]</td></tr>
+    <tr><td>Sidekicks</td><td>meist berichtet: nur 1 neuer Sidekick pro Aktivierung. VICE und das Fortnite-Wiki schreiben dagegen „je 1 Kopie“</td><td>[[PR|https://gamingroute.com/fortnite-pirate-shop-access/]] [[PR|https://www.vice.com/en/article/fortnite-pirate-shop-token-how-to-get/]]</td></tr>
+    <tr><td>Bundles</td><td>holbar, solange sie V-Bucks kosten (Einzelteile meist auch einzeln im Shop)</td><td>[[SC]]</td></tr>
+    <tr><td>Autos/Karosserien</td><td>unklar, Test: Wird beim Kauf 0 V-Bucks angezeigt?</td><td>[[SC]]</td></tr>
+    <tr><td>Behalten</td><td>Ja, die Items bleiben dauerhaft im Spind</td><td>[[PR|https://www.dexerto.com/fortnite/fortnite-adds-rare-reward-that-makes-entire-item-shop-free-for-14-days-but-theres-limits-3423637/]]</td></tr>
+    <tr><td>Account</td><td>nicht übertragbar; Account-Verkauf ist Betrug; per Cheat erlangte Token werden entzogen</td><td>[[OF|https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/]] [[PR|https://massivelyop.com/2026/11/25/fortnite-takes-a-hardline-stance-against-players-trying-to-cheat-their-way-to-a-valuable-in-game-token/]]</td></tr>
+   </tbody></table></div>
+  <h3>Fristen (deutsche Zeit)</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Was</th><th>Wann (MEZ)</th><th>Label</th></tr></thead>
+   <tbody>
+    <tr><td>Deine Aktivierung</td><td class="n">Sa 05.12. 19:25</td><td>Nutzerangabe</td></tr>
+    <tr class="hl"><td><b>Ende, wahrscheinlich</b> (14 × 24 h)</td><td class="n"><b>Sa 19.12. 19:25</b></td><td>[[SC]]</td></tr>
+    <tr><td>Ende, konservativ (14 Shop-Tage)</td><td class="n">Sa 19.12. 01:00</td><td>[[SC]]</td></tr>
+    <tr><td>Ende, falls doch gekappt (unwahrscheinlich)</td><td class="n">Mi 16.12. 01:00</td><td>[[SC]]</td></tr>
+    <tr><td>Aktivierungsfrist 2026 („Dec 15, 6 PM GMT-6“)</td><td class="n">Mi 16.12. 01:00</td><td>[[PR|https://timesaver.gg/blog/fortnite-pirate-shop]]</td></tr>
+    <tr><td>2027-Aktivierung möglich</td><td class="n">01.01.–15.12.2027</td><td>[[PR|https://dotesports.com/fortnite/guides/fortnite-pirate-shop-access-free-skins]]</td></tr>
+    <tr><td>Hope-Outfits: Stichtag Aktivierung</td><td class="n">Sa 05.12. 21:00</td><td>[[OF|https://www.epicgames.com/help/c-34254770/c-33726977/akce-s-odmenou-za-dobiti-v-bucks-ve-fortnite-a25860492]]</td></tr>
+   </tbody></table></div>
+  <p>In deinem Fenster gibt es <b>14 Shop-Resets</b> (06.–19.12., jeweils 01:00 Uhr) und damit <b>15 verschiedene Shop-Tage</b>. Angebrochen sind der Shop vom 5.12. ab 19:25 Uhr und der vom 19.12. bis 19:25 Uhr [[SC]]. Zwischen 21:37 und 01:07 Uhr lief die Wartung für v44.00 (Fortnite Infinite) [[OF|https://status.epicgames.com/]].</p>
+  <h3>Drop-Raten-Historie</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Wann (MEZ)</th><th>Boost</th><th class="n">Quote</th><th>Label</th></tr></thead>
+   <tbody>
+    <tr><td>1.11.–5.12. normal</td><td>1x</td><td class="n">1:137.500</td><td>[[OF|https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627]]</td></tr>
+    <tr><td>Treasure Hours (Standard)</td><td>1,5x</td><td class="n">1:91.667</td><td>[[OF|https://www.epicgames.com/help/c-34254770/c-33726977/what-are-the-drop-rates-of-treasure-in-chests-in-fortnite-battle-royale-s-pirate-treasure-event-a14361627]]</td></tr>
+    <tr><td>So 8.11. 03:00–05:00</td><td>2x</td><td class="n">1:68.750</td><td>[[OF|https://x.com/FortniteStatus/status/2119202610322227327]]</td></tr>
+    <tr><td>So 22.11. (2. Session)</td><td>2x</td><td class="n">1:68.750</td><td>[[PR|https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-treasure-hours-november-21/]]</td></tr>
+    <tr><td>Sa 28.11. Golden Week</td><td>1,5x</td><td class="n">1:91.667</td><td>[[OF|https://communities.epicgames.com/thread/treasure-hours-gold-november-28/fS9y]]</td></tr>
+    <tr><td>Sa 5.12. 00:00–03:00 (100 Mio. Spieler)</td><td>3x</td><td class="n">1:45.833</td><td>[[PR|https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/]]</td></tr>
+    <tr class="hl"><td><b>Sa 5.12. 17:20–19:20 Finale</b></td><td><b>10x</b></td><td class="n"><b>1:13.750</b></td><td>[[PR|https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-final-treasure-hours/]]</td></tr>
+    <tr><td>Community-Zahl (nie belegt)</td><td>–</td><td class="n">1:700.000</td><td>[[LK|https://two-minute-drill.com/wiki/fortnite/token-chance]]</td></tr>
+   </tbody></table></div>
+  <ul>
+   <li><b>Kisten:</b> Gilt für normale Kisten („chests like any other“) in normalen BR-Matches [[OF|https://beebom.com/fortnite-responds-to-pirate-shop-token-scams/]]. Ob Zero Build, Reload und Ranked mitzählen, ist nicht belegt.</li>
+   <li><b>Squad:</b> Findet einer den Token, bekommt ihn das ganze Team, sofern es noch im Match ist [[PR|https://www.ibtimes.com.au/fortnite-pirate-shop-token-free-item-shop-rewards-1877730]]. Typical Gamer bekam ihn so über seinen Mitspieler LEGIQN [[PR|https://esports.gg/news/fortnite/typical-gamer-pirate-token/]].</li>
+   <li><b>Störung am 5.12.:</b> Login und Matchmaking fielen von 17:27 bis 17:38 Uhr aus, also 11 Minuten des 10x-Fensters [[PR|https://news.ssbcrack.com/fortnite-restores-login-and-matchmaking-after-11-minute-outage-during-final-treasure-hours/]].</li>
+   <li><b>Ende der Drops:</b> 19:20 Uhr. Danach waren alle Playlists für das Live-Event „Out of Time“ geschlossen [[OF|https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5]].</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="fenster" open>
+ <summary><h2>Mein Fenster</h2><small>Wert, Items, Skins, Euro</small></summary>
+ <div class="inhalt">
+  <div class="kz">
+   <div><b id="k-wert">841.000</b><span>V-Bucks Wert (Prognose) [[TR|https://itemshop.gg/fortnite/pirate-token]]</span></div>
+   <div><b id="k-eur">6.055 €</b><span>zum besten Paketpreis (0,72 ct/V-Buck) [[SC]]</span></div>
+   <div><b>220–300</b><span>verschiedene Skins [[SC]]</span></div>
+   <div><b>950–1.290</b><span>Einzelangebote [[SC]]</span></div>
+  </div>
+  <p>Zur Methode: Jedes Item zählt einmal, zum Listenpreis. Bundles sind nicht eingerechnet, weil ihre Teile meist auch einzeln im Shop liegen. So rechnet auch itemshop.gg [[TR|https://itemshop.gg/fortnite/pirate-token]].</p>
+  <div class="fig"><canvas id="ch-wert" aria-label="Wert des Fensters in drei Szenarien"></canvas></div>
+  <div class="scroll"><table>
+   <thead><tr><th>Szenario</th><th class="n">V-Bucks</th><th class="n">€ (12.500er)</th><th class="n">€ (800er)</th></tr></thead>
+   <tbody id="t-wert"></tbody></table></div>
+  <h3>So sieht der Shop wirklich aus (fndb.gg, 86 Tage)</h3>
+  <p>Die Zahlen stammen aus dem fndb.gg-Archiv vom 11.09. bis 05.12.2026, ausgewertet mit eigenem Code [[TR|https://fndb.gg/item-shop/history/]] [[SC]]. Pro Tag gab es im Schnitt <b id="f-karten"></b> Angebote. Davon waren <b id="f-outfits"></b> Outfits zum Ø-Preis von <b id="f-opreis"></b> V-Bucks. Rund <b id="f-neu"></b> Angebote pro Tag waren neu gegenüber dem Vortag. Komplett neue Items, die noch nie im Shop waren, gab es nur an Kollab-Tagen: Bei fndb steht „First-ever offers“ in diesem Zeitraum durchgehend auf 0. Diese Zählung ist vermutlich unvollständig.</p>
+  <div class="fig"><canvas id="ch-shop" aria-label="Angebote und Outfits pro Tag"></canvas></div>
+  <p class="leg">Ab dem 17.11. wurde der Shop wegen Black Friday deutlich größer: Spitze 559 Angebote am 28.11. [[TR|https://fndb.gg/item-shop/history/]].</p>
+  <h3>Kategorien im Shop vom 5.12. (fortnite-api.com, live)</h3>
+  <p id="kat"></p>
+  <h3>V-Bucks-Preise Deutschland (seit 19.03.2026)</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Paket</th><th class="n">Preis</th><th class="n">Cent/V-Buck</th></tr></thead>
+   <tbody>
+    <tr><td>800 V-Bucks</td><td class="n">8,99 €</td><td class="n">1,124</td></tr>
+    <tr><td>2.400 V-Bucks</td><td class="n">22,99 €</td><td class="n">0,958</td></tr>
+    <tr><td>4.500 V-Bucks</td><td class="n">36,99 €</td><td class="n">0,822</td></tr>
+    <tr class="hl"><td>12.500 V-Bucks</td><td class="n">89,99 €</td><td class="n">0,720</td></tr>
+   </tbody></table></div>
+  <p class="leg">Preise: [[OF|https://www.fortnite.com/news/fortnite-v-bucks-price-increase?lang=de]] [[PR|https://www.pcgames.de/Fortnite-Spiel-16272/News/Epic-Games-erhoeht-Preise-fuer-V-Bucks-1521658/]]. Das kleinste Paket ist pro V-Buck 56 % teurer als das größte.</p>
+  <h3>Zum Staunen</h3>
+  <ul id="fun"></ul>
+ </div>
+</details>
+
+<details class="abs" id="plan">
+ <summary><h2>Tagesplan &amp; Roadmap</h2><small>Wann einloggen, Sidekick, Updates</small></summary>
+ <div class="inhalt">
+  <div class="box"><b>Grundregel:</b> Logg dich jeden Tag nach 01:00 Uhr ein und hol sofort alles, was dir gefällt. Das gilt besonders für Items mit „Verlässt den Shop bald“. Holen kostet nichts. Am letzten Tag spätestens bis ca. 19:00 Uhr fertig sein.</div>
+  <div id="tage"></div>
+  <h3>Sidekick-Entscheidung</h3>
+  <ol>
+   <li><b>Direwolf Pup</b> (Game of Thrones, laut Leak ab Di 8.12.): 1.500 V-Bucks, 6 Stile, bisher nur 22.–29.08.2026 im Shop [[LK|https://x.com/FortniteFNLK/status/2128965829450690713]]. Unsere Empfehlung, falls er dir gefällt.</li>
+   <li><b>Scout Elf</b> (Elf on the Shelf, seit 5./6.12.): anpassbar und saisonal, kommt also selten wieder. Der Preis ist unbestätigt [[PR|https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/]].</li>
+   <li><b>SpongeBob</b> (1.800 V-Bucks): Eine Rückkehr zu Winterfest wäre möglich, ist aber nicht geleakt [[SC]].</li>
+  </ol>
+  <p>Entscheide nach Geschmack. Bei Gleichstand gilt: teurer und seltener im Shop schlägt günstig.</p>
+  <h3>Updates &amp; Events</h3>
+  <ul>
+   <li><b>Fortnite Infinite (Kapitel 8) Season 1</b> läuft seit v44.00 (5./6.12.). Der Battle Pass mit Shakira und Doomsday Thor ist nicht im Token enthalten [[OF|https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80]] [[PR|https://www.vice.com/en/article/fortnite-infinite-season-1-battle-pass-skins-and-styles/]].</li>
+   <li><b>v44.10 am Do 17.12.</b>: Epic nennt das als Ziel für Bugfixes [[OF|https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693]]. Die Downtime liegt vermutlich ab ca. 10:00 Uhr [[SC]].</li>
+   <li><b>Winterfest 17.12.–7.1.</b> mit 2 Gratis-Skins [[LK|https://esportnow.gg/games/news/fortnite-winterfest-2026-start-date-free-presents-leaks]]. Die Winterfest-Shops ab 20.12. liegen nach deinem Fenster.</li>
+   <li><b>Angry Birds am 16.12.</b>: eine UEFN-Insel [[OF|https://noisypixel.net/angry-birds-new-games-fortnite-roblox-nex-playground-mobile/]], dazu laut Leak Shop-Kosmetik [[LK|https://happygamer.com/angry-birds-fortnite-crossover-december-16-191366/]].</li>
+   <li><b>Avengers: Doomsday</b>, Kinostart 18.12. [[PR|https://en.wikipedia.org/wiki/Avengers:_Doomsday]]. Doctor Doom kommt im LEGO-Update. Shop-Skins sind nur geleakt [[LK|https://happygamer.com/fortnite-avengers-doomsday-doctor-doom-skin-leak-191098/]].</li>
+   <li>Ohne Termin im Dezember (Leak): Metal Sonic, Hello Neighbor, Ken Karson, League of Legends, Porsche 911 Turbo [[LK|https://x.com/FortniteFNLK/status/2128261710041567396]]. Vorsicht: Einige davon waren schon für November geleakt.</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="s2027">
+ <summary><h2>2027-Strategie</h2><small>Bester Zeitpunkt, Überschneidung mit 2026</small></summary>
+ <div class="inhalt">
+  <p>itemshop.gg hat jeden Shop-Tag seit 2017 gespeichert. Aus der Grafik „Every 14 days“ haben wir den Wert jedes 14-Tage-Fensters ausgelesen und daraus einen Monatsindex berechnet: 1,0 entspricht dem Jahresmittel, Basis 2024–2026 [[TR|https://itemshop.gg/fortnite/pirate-token]] [[SC]].</p>
+  <div class="fig"><canvas id="ch-saison" aria-label="Saisonindex nach Monat"></canvas></div>
+  <div class="scroll"><table>
+   <thead><tr><th>Platz</th><th>Bestes 14-Tage-Fenster</th><th class="n">V-Bucks</th></tr></thead>
+   <tbody>
+    <tr class="hl"><td>1</td><td>20.11.–03.12.2026</td><td class="n">970.700</td></tr>
+    <tr><td>2</td><td>23.04.–06.05.2026</td><td class="n">785.000</td></tr>
+    <tr><td>3</td><td>19.09.–02.10.2026</td><td class="n">770.300</td></tr>
+    <tr><td>4</td><td>29.10.–11.11.2026</td><td class="n">750.100</td></tr>
+    <tr><td>5</td><td>23.06.–06.07.2026</td><td class="n">730.600</td></tr>
+   </tbody></table></div>
+  <p class="leg">Quelle der Rangliste: [[TR|https://itemshop.gg/fortnite/pirate-token]]. In 3 der letzten 5 Jahre war eine Aktivierung am 15.12. besser als jedes frühere Datum. Die Ausnahmen 2023 und 2025 waren am besten ab dem 28.11.</p>
+  <h3>Überschneidung: Was hättest du 2027 schon?</h3>
+  <p>Ein Teil der Skins im 2027-Fenster wird aus Wiederholungen bestehen, die du schon 2026 geholt hast. Das Modell von Agent 3 schätzt den Anteil schon besessener Items [[SC]]:</p>
+  <div class="scroll"><table>
+   <thead><tr><th>Aktivierung 2027</th><th class="n">doppelt</th><th class="n">neue Skins</th><th class="n">beide Fenster zusammen</th></tr></thead>
+   <tbody>
+    <tr class="hl"><td>Ende November</td><td class="n">≈ 25 %</td><td class="n">≈ 171</td><td class="n">≈ 387</td></tr>
+    <tr><td>April/Mai</td><td class="n">≈ 19 %</td><td class="n">≈ 152</td><td class="n">≈ 368</td></tr>
+    <tr><td>Anfang Dezember</td><td class="n">≈ 33 %</td><td class="n">≈ 149</td><td class="n">≈ 365</td></tr>
+    <tr><td>Januar</td><td class="n">≈ 29 %</td><td class="n">≈ 115</td><td class="n">≈ 330</td></tr>
+   </tbody></table></div>
+  <p class="leg">Das Modell geht von ca. 216 Skins in deinem 2026-Fenster aus. Nach den Archivdaten können es auch bis ca. 300 sein. Dann sinkt die Zahl neuer Skins 2027 leicht.</p>
+  <div class="box"><b>Empfehlung</b> [[SC]]
+   <ol>
+    <li><b>Erste Wahl: Aktivierung um den 20.11.2027.</b> Black Friday, ein großer Shop und das Kapitel-Finale. Gegenüber 2026 gibt es weniger Doppelte als im Dezember.</li>
+    <li><b>Alternative: Ende April 2027.</b> Season-Start und Star-Wars-Zeit, Platz 2 der Rangliste 2026.</li>
+    <li><b>Nicht:</b> Januar und Februar mit Index 0,82–0,85. Und nicht erst am letzten erlaubten Tag: Die Frist liegt vermutlich am 15.12.2027 abends US-Zeit.</li>
+    <li>1–2 Wochen vorher Leaks verfolgen (HYPEX, ShiinaBR, FNLK, itemshop.gg). Eine große Kollab kann jeden Monatsvorteil schlagen.</li>
+   </ol></div>
+ </div>
+</details>
+
+<details class="abs" id="rekorde">
+ <summary><h2>Spielerrekorde</h2><small>2018–2026, Epic vs. Fortnite.GG, der 5.12.</small></summary>
+ <div class="inhalt">
+  <div class="fig hoch"><canvas id="ch-rekorde" aria-label="Rekorde gleichzeitiger Spieler"></canvas></div>
+  <p class="leg">Grün: Epic-Angabe, gemessen als Teilnehmer am Event. Blau: Fortnite.GG, das alle Inseln zusammenzählt und erst seit 2023 Daten hat. Beide Reihen sind nicht direkt vergleichbar.</p>
+  <div class="scroll"><table>
+   <thead><tr><th>Datum</th><th>Ereignis</th><th class="n">gleichzeitig</th><th>Label</th></tr></thead>
+   <tbody id="t-rekorde"></tbody></table></div>
+  <h3>Der 5.12.2026 im Verlauf (MEZ)</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Zeit</th><th>Was</th><th>Label</th></tr></thead>
+   <tbody>
+    <tr><td class="n">00:00–03:00</td><td>Bonus-Treasure-Hours mit 3x (Feier für 100 Mio. Spieler)</td><td>[[PR|https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/]]</td></tr>
+    <tr><td class="n">17:20</td><td>Finale Treasure Hours (10x) beginnen</td><td>[[PR|https://www.vice.com/en/article/fortnite-final-treasure-hours-two-hours-pirate-token/]]</td></tr>
+    <tr><td class="n">17:27–17:38</td><td>Ausfall Login und Matchmaking (11 Min.), über 10 Mio. Spieler in BR</td><td>[[PR|https://beebom.com/fortnite-servers-face-massive-outage-ahead-of-chapter-ending-live-event/]]</td></tr>
+    <tr><td class="n">ca. 17:45</td><td>15,63 Mio. online, davon 12,27 Mio. in Matches</td><td>[[TR|https://www.techtroduce.com/fortnite-15-million-players-out-of-time-event]]</td></tr>
+    <tr><td class="n">ca. 18:00</td><td>16 Mio.+, damit der alte Tracker-Rekord gebrochen</td><td>[[TR|https://x.com/HYPEX/status/2129256392506937658]]</td></tr>
+    <tr><td class="n">vor 19:20</td><td>16,93 Mio. online, über 13,3 Mio. in Matches</td><td>[[TR|https://egamersworld.com/fortnite/news/38972/fortnite-sets-new-player-count-record-with-nearly--Yd-Kik2BT]]</td></tr>
+    <tr><td class="n">19:20</td><td>Drops enden, Event-Playlist öffnet</td><td>[[OF|https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5]]</td></tr>
+    <tr><td class="n">19:25</td><td><b>deine Aktivierung</b></td><td>–</td></tr>
+    <tr class="hl"><td class="n">ca. 20:20</td><td><b>19.436.387</b> gleichzeitig, Allzeitrekord. Epic: „mehr als 18 Mio.“ im Konzert</td><td>[[TR|https://fortnite.gg/player-count]] [[OF|https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/]]</td></tr>
+    <tr><td class="n">21:37–01:07</td><td>Wartung v44.00 (3,5 h, um 30 Min. verlängert)</td><td>[[OF|https://status.epicgames.com/]]</td></tr>
+   </tbody></table></div>
+  <h3>Gleichzeitig vs. verschiedene Spieler</h3>
+  <p>Gleichzeitige Spieler sind eine Momentaufnahme. Wie viele verschiedene Spieler in einem Zeitraum dabei waren, hängt von der Sitzungsdauer S ab: <b>N(T) ≈ CCU × (1 + T/S)</b> [[SC]].</p>
+  <ul>
+   <li>In den 2 Stunden des Finales waren es bei 10–12 Mio. BR-Spielern gleichzeitig vermutlich etwa <b>20–25 Mio. verschiedene BR-Spieler</b>.</li>
+   <li>Ein ganzer normaler Tag bringt etwa das 4- bis 7-Fache des Tages-Peaks.</li>
+   <li>Für den 5.12. schätzen wir grob 33 bis 104 Mio. Spieler, zentral ca. 55 Mio. Epics bisheriger Tagesrekord liegt bei 44,7 Mio. am 4.11.2023 [[OF|https://videogameschronicle.com/news/fortnite-enjoys-its-biggest-day-in-history-following-its-return-to-the-original-map]].</li>
+   <li>Die ganze Mini-Season hatte laut Epic <b>100 Mio. verschiedene Spieler</b> [[OF|https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/]].</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="schaetzung">
+ <summary><h2>Token-Rechner</h2><small>Wie viele Spieler haben den Token?</small></summary>
+ <div class="inhalt">
+  <div class="kz">
+   <div><b>~673.000</b><span>Token-Besitzer gesamt, P50 [[SC]]</span></div>
+   <div><b>376 T – 1,2 Mio.</b><span>Spanne P10–P90 (200.000 Läufe)</span></div>
+   <div><b>~173.000</b><span>davon allein im 10x-Finale</span></div>
+   <div><b>13–28,5 T</b><span>Beebom (26.11.), vermutlich mit 1:700.000 gerechnet [[PR|https://beebom.com/fortnite-pirate-shop-token-drop-rate/]]</span></div>
+  </div>
+  <p>Den größten Anteil liefern die ca. 800 normalen Stunden mit P50 ca. 420.000. Das Finale war pro Minute etwa 160-mal ergiebiger: 10x Quote, rund 8x so viele Spieler und etwa doppelte Kistenrate. Es dauerte aber nur 2 Stunden [[SC]]. Der wichtigste unsichere Wert ist, wie viele Kisten ein <i>durchschnittlicher</i> Spieler öffnet.</p>
+  <div class="rechner">
+   <div class="erg"><span>Token-Besitzer in dieser Phase</span><b id="r-out">–</b><span id="r-sub">–</span></div>
+   <div class="regler">
+    <label for="r-phase">Phase</label>
+    <select id="r-phase"><option value="finale">Finale 5.12. (2 h, 10x)</option><option value="th">Samstags-Treasure-Hour (2 h, 1,5x)</option><option value="normal">ganze normale Season (~800 h, 1x)</option></select>
+   </div>
+   <div class="regler"><label for="r-n">Spieler gleichzeitig in BR-Matches <output id="o-n"></output></label><input type="range" id="r-n" min="0.5" max="16" step="0.5" value="11.5"></div>
+   <div class="regler"><label for="r-c">Kisten pro Spieler pro 10 Min. <output id="o-c"></output></label><input type="range" id="r-c" min="1" max="40" step="0.5" value="8"></div>
+   <div class="regler"><label for="r-q">Anteil Spieler in 4er-Squads <output id="o-q"></output></label><input type="range" id="r-q" min="0" max="100" step="5" value="50"></div>
+   <div class="regler"><label for="r-s">Server-/Ausfall-Faktor <output id="o-s"></output></label><input type="range" id="r-s" min="0.5" max="1" step="0.01" value="0.9"></div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="p-real">Realistisch</button><button type="button" id="p-nutzer">Deine Annahmen</button></div>
+   <p class="formel" id="r-formel"></p>
+  </div>
+  <h3>Sensitivität (Finale, P50 der übrigen Parameter)</h3>
+  <div class="scroll"><table id="t-sens"></table></div>
+  <h3>Deine Rechnung geprüft</h3>
+  <p>„1:13.750, 35 Kisten pro 10 Min., 4er-Squad, 2 h ⇒ 1.680 Kisten ⇒ jeder 8. ⇒ 1,2 Mio. bei 10 Mio.“</p>
+  <ul>
+   <li><b>Die Rechnung stimmt fast:</b> 35/10 × 120 = 420 Kisten pro Spieler, im 4er-Squad 1.680. Exakt gerechnet ist 1 − (1 − 1/13.750)<sup>1.680</sup> = <b>11,5 %</b>, also jeder 8,7. Squad, und das ergibt <b>1,15 Mio.</b> Die lineare Rechnung mit 12,2 % überschätzt leicht.</li>
+   <li><b>Viel zu hoch: 35 Kisten pro 10 Min. als Durchschnitt.</b> Das schaffen nur Profi-Farm-Squads. Tracker-Farmer kommen auf ca. 21–34 Kisten <i>pro Match</i> [[TR|https://fchq.io/chest-tracker]]. Würden alle 35 öffnen, bräuchte jedes Match rund 4.900 Kisten. Realistisch sind 5–14, im Median ca. 8. Das allein teilt das Ergebnis durch 4.</li>
+   <li><b>Zu hoch: alle in vollen 4er-Squads.</b> Es gab Solo, Duo und Trio, und tote Mitspieler verlassen das Match. Im Schnitt bekommen ca. 2,5 statt 4 Spieler den Token pro Fund. Dazu kommt der Ausfall von 11 Minuten.</li>
+   <li><b>Eher zu niedrig: 10 Mio. Spieler.</b> Belegt sind über 10 Mio. in BR und 12,3–13,3 Mio. in Matches.</li>
+   <li><b>Ergebnis:</b> etwa <b>180.000</b> neue Besitzer im Finale (Spanne ca. 100.000–310.000). Für ein einzelnes Profi-Squad mit 35 Kisten pro 10 Min. war deine Chance von 11,5 % aber realistisch [[SC]].</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="wkt">
+ <summary><h2>Wahrscheinlichkeiten</h2><small>Chance pro Kiste, Typical Gamer, wie selten du bist</small></summary>
+ <div class="inhalt">
+  <div class="kz">
+   <div><b>95.308</b><span>Kisten bis 50 % Fundchance (normal) [[SC]]</span></div>
+   <div><b>9.531</b><span>Kisten bis 50 % im 10x-Finale</span></div>
+   <div><b>76 %</b><span>so viele hätten nach 197.180 Kisten schon gefunden</span></div>
+   <div><b>1 von ~150</b><span>Season-Spielern hat den Token (bei 673.000)</span></div>
+  </div>
+  <div class="fig"><canvas id="ch-wkt" aria-label="Fundchance nach Anzahl Kisten"></canvas></div>
+  <div class="scroll"><table>
+   <thead><tr><th class="n">Kisten</th><th class="n">1:137.500</th><th class="n">1:13.750 (10x)</th></tr></thead>
+   <tbody id="t-wkt"></tbody></table></div>
+  <p class="leg">Formel: P(mind. 1 Fund) = 1 − (1 − p)<sup>N</sup>. Im Mittel braucht man 1/p Kisten. Selbst dann liegt die Chance erst bei 63 % [[SC]].</p>
+  <h3>Typical Gamer: Glück oder Pech?</h3>
+  <p>Er öffnete 196.880 bzw. 197.180 Kisten (On-Screen-Zähler). Gefunden hat ihn am Mi 2.12. sein Mitspieler LEGIQN, an einem Tag ohne Boost [[PR|https://esports.gg/news/fortnite/typical-gamer-pirate-token/]] [[PR|https://beebom.com/typical-gamer-gets-fortnite-pirate-token-after-200k-chests/]]. Bei 1:137.500 hätten 76,2 % aller Jäger bis dahin schon gefunden. Er hatte also <b>leichtes Pech</b>: Nur knapp jeder Vierte braucht so lange. Erwartet waren 1,43 Funde [[SC]]. Wahrscheinlich zählt sein Zähler das ganze Squad, denn rund 800 Kisten pro Stunde schafft eine Person kaum.</p>
+  <h3>Wie selten bist du?</h3>
+  <ul>
+   <li>Gemessen an 100 Mio. Season-Spielern [[OF|https://www.vice.com/en/article/fortnite-treasure-hours-december-4-pirate-token/]] bist du bei 673.000 Besitzern <b>1 von ca. 150</b>. Die Spanne reicht von 1 von 266 bei 376.000 bis 1 von 82 bei 1,2 Mio. [[SC]].</li>
+   <li>Bezogen auf die Spieler, die am 5.12. online waren (ca. 55 Mio.), bist du etwa 1 von 80.</li>
+   <li>Eine einzelne Kiste im 10x-Finale (1:13.750) ist etwa so wahrscheinlich wie <b>4 Richtige mit Superzahl</b> im Lotto (1:10.324). Bei normaler Quote entspricht sie etwa 17-mal Kopf in Folge beim Münzwurf [[SC]].</li>
+   <li>Vorher hattest du mit 100 eigenen Kisten im 10x-Fenster solo eine Chance von 1 zu 138, im 4er-Squad 1 zu 35.</li>
+  </ul>
+ </div>
+</details>
+
+<details class="abs" id="pruefung">
+ <summary><h2>Unabhängige Prüfung</h2><small>Was ein separater Agent nachgerechnet und korrigiert hat</small></summary>
+ <div class="inhalt">
+  <!--PRUEFUNG-->
+ </div>
+</details>
+
+<details class="abs" id="quellen">
+ <summary><h2>Quellen</h2><small>Alle wichtigen Belege</small></summary>
+ <div class="inhalt">
+  <p>Nicht als Beleg verwendet haben wir SEO- und KI-Seiten wie pirateshoptoken.org, spritechecklist.org, two-minute-drill.com, rosenberryrooms.com, ofzenandcomputing.com und beatcopgame.com. Händler wie gameboost, accountshark und timesaver gelten nur als Hinweisgeber. Die vollständigen Berichte und der Rechen-Code liegen im Repo-Ordner <code>fortnite-piraten-token/</code>.</p>
+  <ul class="quellen" id="q-liste"></ul>
+ </div>
+</details>
+</main>
+<footer><div class="wrap">Fan-Recherche, nicht mit Epic Games verbunden. Leaks und Schätzungen können sich ändern. Im Zweifel gilt immer der Text im Spiel.</div></footer>
+
+<script>
+{
+const D = /*DATEN*/;
+const fmt = n => Math.round(n).toLocaleString('de-DE');
+const $ = id => document.getElementById(id);
+$('stand').textContent = D.k.stand;
+// ---- Countdown ----
+const start = new Date(D.k.fenster.aktivierung), ende = new Date(D.k.fenster.ende_wahrscheinlich), kons = new Date(D.k.fenster.ende_konservativ);
+function tick(){
+ const now = new Date(); let ms = ende - now;
+ if (ms < 0) ms = 0;
+ const t = Math.floor(ms/864e5), h = Math.floor(ms/36e5)%24, m = Math.floor(ms/6e4)%60, s = Math.floor(ms/1e3)%60;
+ $('cd-t').textContent=t; $('cd-h').textContent=String(h).padStart(2,'0'); $('cd-m').textContent=String(m).padStart(2,'0'); $('cd-s').textContent=String(s).padStart(2,'0');
+ const p = Math.min(100, Math.max(0, (now-start)/(ende-start)*100));
+ $('band').style.width = p.toFixed(1)+'%'; $('bandwrap').setAttribute('aria-valuenow', p.toFixed(0));
+ const tag = Math.min(15, Math.max(1, Math.floor((now - new Date('2026-12-05T00:00:00Z'))/864e5)+1));
+ $('bandl').textContent = p.toFixed(1)+' % vorbei · Shop-Tag '+tag+' von 15';
+ const kr = kons - now;
+ $('bandr').textContent = kr>0 ? 'konservativ noch '+Math.floor(kr/864e5)+' T '+(Math.floor(kr/36e5)%24)+' h' : 'konservative Grenze erreicht';
+ const n = new Date(now); n.setUTCHours(24,0,0,0);
+ const nm = n - now;
+ $('naechster').textContent = ms>0 ? 'Nächster Shop-Wechsel in '+Math.floor(nm/36e5)+' h '+(Math.floor(nm/6e4)%60)+' min.' : '';
+}
+tick(); setInterval(tick, 1000);
+// ---- Wert-Tabelle ----
+const W = D.k.wert_vbucks, E = D.k.euro;
+const zeilen = [['Niedrig','niedrig','Median der 15-Tage-Fenster, fndb.gg'],['Mittel','mittel','Prognose itemshop.gg'],['Hoch','hoch','Fenster 21.11.–5.12. (Black Friday)']];
+$('t-wert').innerHTML = zeilen.map(z=>`<tr${z[1]==='mittel'?' class="hl"':''}><td><b>${z[0]}</b><br><small style="color:var(--mute)">${z[2]}</small></td><td class="n">${fmt(W[z[1]])}</td><td class="n">${fmt(E[z[1]].gross)} €</td><td class="n">${fmt(E[z[1]].klein)} €</td></tr>`).join('');
+$('k-wert').textContent = fmt(W.mittel); $('k-eur').textContent = fmt(E.mittel.gross)+' €';
+const F = D.fndb;
+$('f-karten').textContent = fmt(F.mittel_karten); $('f-outfits').textContent = fmt(F.mittel_outfits); $('f-opreis').textContent = fmt(F.mittel_o_preis_outfit); $('f-neu').textContent = fmt(F.mittel_neu_ggue_vortag);
+const S = D.shop;
+const kn = {tracks:'Jam-Tracks',outfit:'Outfits',backpack:'Rücken-Accessoires',skin:'Auto-Lackierungen',pickaxe:'Spitzhacken',emote:'Emotes',shoe:'Schuhe',sidekick:'Sidekicks',wheel:'Felgen',emoji:'Emojis',wrap:'Lackierungen',glider:'Gleiter',mic:'Mikros',guitar:'Gitarren',body:'Karosserien',loadingscreen:'Ladebildschirme'};
+$('kat').textContent = `${S.eintraege} Angebote (${S.bundles} Bundles) mit ${S.verschiedene_cosmetics} verschiedenen Cosmetics: ` + Object.entries(S.typen).slice(0,12).map(([k,v])=>`${v} ${kn[k]||k}`).join(', ') + `. Summe der Einzelangebote ${fmt(S.summe_einzelangebote_vbucks)} V-Bucks, Ø ${S.mittel_preis_einzelangebot} pro Angebot, Ø ${S.mittel_preis_outfit} pro Outfit (Stand 5.12., 21:00 UTC).`;
+const V = D.k.vergleiche;
+$('fun').innerHTML = [
+ `<b>${fmt(V.stunden_mindestlohn_mittel_gross)} Stunden</b> Arbeit zum Mindestlohn von 13,90 € (ca. ${V.arbeitstage_8h} Achtstundentage), damit du die Items selbst kaufen könntest`,
+ `<b>${fmt(V.battle_passes)} Battle Passes</b> à 800 V-Bucks`,
+ `<b>${V.pakete_12500.toLocaleString('de-DE')} × das 12.500er-Paket</b> für je 89,99 €`,
+ `Jede Stunde deines Fensters ist im Schnitt <b>${fmt(V.vbucks_pro_stunde_fenster)} V-Bucks</b> wert, das sind rund <b>${fmt(V.euro_pro_tag_gross)} € pro Tag</b>`,
+ `Accounts mit Token wurden auf eBay für bis zu ca. 10.000 $ angeboten. Lass es: Das ist laut Epic Betrug und kostet den Account`
+].map(x=>`<li>${x}</li>`).join('');
+// ---- Tagesplan ----
+$('tage').innerHTML = D.plan.map(t=>`<div class="tag"><span class="d">${t.d}</span><span><span class="sterne">${'★'.repeat(t.p)}${'☆'.repeat(3-t.p)}</span> ${t.t} ${t.l}</span></div>`).join('');
+// ---- Rekorde-Tabelle ----
+const lbl = {OFFIZIELL:'of',TRACKER:'tr',PRESSE:'pr'};
+$('t-rekorde').innerHTML = D.rekorde.map(r=>`<tr${r.hl?' class="hl"':''}><td class="n">${r.datum}</td><td>${r.ereignis}</td><td class="n">${r.wert}</td><td><a class="lb ${lbl[r.typ]}" href="${r.url}" target="_blank" rel="noopener">${r.typ}</a></td></tr>`).join('');
+// ---- Wahrscheinlichkeiten ----
+const P0 = 1/137500, pm = (n,k)=>1-Math.pow(1-k*P0,n);
+$('t-wkt').innerHTML = [100,1000,5000,10000,50000,95308,137500,197180,500000].map(n=>`<tr${n===197180?' class="hl"':''}><td class="n">${fmt(n)}</td><td class="n">${(pm(n,1)*100).toLocaleString('de-DE',{maximumFractionDigits:2})} %</td><td class="n">${(pm(n,10)*100).toLocaleString('de-DE',{maximumFractionDigits:2})} %</td></tr>`).join('');
+// ---- Rechner ----
+const PH = {finale:{T:120,k:10,S:120}, th:{T:120,k:1.5,S:120}, normal:{T:47960,k:1,S:0}};
+let fbleib = 0.85;
+function rechne(){
+ const ph = PH[$('r-phase').value], N = +$('r-n').value*1e6, c = +$('r-c').value, q = +$('r-q').value/100, s = +$('r-s').value;
+ $('o-n').textContent = (+$('r-n').value).toLocaleString('de-DE')+' Mio.'; $('o-c').textContent = (+$('r-c').value).toLocaleString('de-DE'); $('o-q').textContent = Math.round(q*100)+' %'; $('o-s').textContent = s.toFixed(2).replace('.',',');
+ const kisten = N*c/10*ph.T*s, funde = kisten*P0*ph.k;
+ const m = q*(1+3*fbleib) + (1-q)*(1+1*fbleib);
+ const R = funde*m;
+ const U = ph.S ? N*(1+ph.T/ph.S) : 1e8;
+ const halter = U*(1-Math.exp(-R/U));
+ $('r-out').textContent = fmt(halter);
+ $('r-sub').textContent = `${fmt(funde)} Funde × ${m.toFixed(2).replace('.',',')} Empfänger pro Fund`;
+ $('r-formel').textContent = `Kisten = ${fmt(N)} Spieler × ${c}/10 Kisten/Min × ${fmt(ph.T)} Min × ${s} = ${fmt(kisten)}. Funde = Kisten × ${ph.k}/137.500 = ${fmt(funde)}. Empfänger pro Fund m = Squad-Anteil × (1+3·${fbleib}) + Rest × (1+1·${fbleib}) (Rest Ø Duo/Trio). Besitzer = U × (1 − e^(−Empfänger/U)), U = verschiedene Spieler ≈ ${fmt(U)}.`;
+}
+['r-phase','r-n','r-c','r-q','r-s'].forEach(id=>$(id).addEventListener('input',rechne));
+$('r-phase').addEventListener('change',()=>{const v=$('r-phase').value; $('r-n').value = v==='finale'?11.5:v==='th'?4.5:1.4; $('r-c').value = v==='finale'?8:v==='th'?6:4; rechne();});
+$('p-real').addEventListener('click',()=>{$('r-phase').value='finale';$('r-n').value=11.5;$('r-c').value=8;$('r-q').value=50;$('r-s').value=0.9;fbleib=0.85;rechne();});
+$('p-nutzer').addEventListener('click',()=>{$('r-phase').value='finale';$('r-n').value=10;$('r-c').value=35;$('r-q').value=100;$('r-s').value=1;fbleib=1;rechne();});
+rechne();
+// Sensitivität aus Agent-6-Modell
+const SE = D.sens;
+$('t-sens').innerHTML = `<thead><tr><th>Kisten/10 Min. ↓ · Spieler →</th>${SE.N.map(n=>`<th class="n">${n/1e6} Mio.</th>`).join('')}</tr></thead><tbody>` + SE.c.map((c,i)=>`<tr${c===10?' class="hl"':''}><td>${c}</td>${SE.finale[i].map(v=>`<td class="n">${fmt(v)}</td>`).join('')}</tr>`).join('') + '</tbody>';
+// ---- Quellen ----
+$('q-liste').innerHTML = D.quellen.map(q=>`<li><span class="lb ${q[0]}">${{of:'OFFIZIELL',tr:'TRACKER',lk:'LEAK',pr:'PRESSE',sc:'SCHÄTZUNG'}[q[0]]}</span> <a href="${q[2]}" target="_blank" rel="noopener">${q[1]}</a></li>`).join('');
+// ---- Diagramme ----
+function charts(){
+ if (!window.Chart) { document.querySelectorAll('.fig').forEach(f=>f.innerHTML='<p class="leg">Diagramm konnte nicht geladen werden (offline?). Die Tabellen enthalten alle Werte.</p>'); return; }
+ Chart.defaults.color = '#a7c3c0'; Chart.defaults.borderColor = 'rgba(167,195,192,.15)'; Chart.defaults.font.size = 13; Chart.defaults.font.family = 'Atkinson Hyperlegible, system-ui, sans-serif';
+ const sm = innerWidth < 520;
+ new Chart($('ch-wert'), {type:'bar', data:{labels:['Niedrig','Mittel','Hoch','Rekord 2026'], datasets:[{data:[W.niedrig,W.mittel,W.hoch,970700], backgroundColor:['#5ad1c0','#f3e2b8','#ff7a59','#4da3ff'], borderRadius:8}]}, options:{maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>fmt(c.raw)+' V-Bucks'}}}, scales:{y:{beginAtZero:true, ticks:{callback:v=>(v/1000)+'k'}}}}});
+ const T = D.fndb_tage;
+ new Chart($('ch-shop'), {type:'line', data:{labels:T.map(t=>t.tag.slice(8,10)+'.'+t.tag.slice(5,7)+'.'), datasets:[{label:'Angebote/Tag', data:T.map(t=>t.karten), borderColor:'#5ad1c0', pointRadius:0, borderWidth:2},{label:'neu ggü. Vortag', data:T.map(t=>t.neu_ggue_vortag), borderColor:'#ff7a59', pointRadius:0, borderWidth:2},{label:'Outfits/Tag', data:T.map(t=>t.outfits), borderColor:'#f3e2b8', pointRadius:0, borderWidth:2}]}, options:{maintainAspectRatio:false, interaction:{mode:'index',intersect:false}, scales:{x:{ticks:{maxTicksLimit: sm?5:10}}, y:{beginAtZero:true}}, plugins:{legend:{labels:{boxWidth:14}}}}});
+ const mon = ['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'];
+ const si = D.saison;
+ new Chart($('ch-saison'), {type:'bar', data:{labels:mon, datasets:[{data:mon.map((m,i)=>si[i+1]), backgroundColor:mon.map((m,i)=>si[i+1]>=1.05?'#ff7a59':si[i+1]<0.9?'#21505b':'#5ad1c0'), borderRadius:6}]}, options:{maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>'Index '+c.raw.toLocaleString('de-DE')}}}, scales:{y:{min:0.6, max:1.3}}}});
+ const R = D.rekorde_chart;
+ new Chart($('ch-rekorde'), {type:'line', data:{datasets:[{label:'Epic (offiziell)', data:R.epic, borderColor:'#3ddc84', backgroundColor:'#3ddc84', pointRadius:5, stepped:true},{label:'Fortnite.GG (Tracker)', data:R.gg, borderColor:'#4da3ff', backgroundColor:'#4da3ff', pointRadius:5, stepped:true}]}, options:{maintainAspectRatio:false, parsing:false, scales:{x:{type:'linear', min:2018.5, max:2027, ticks:{stepSize:1, callback:v=>Math.floor(v)}}, y:{beginAtZero:true, ticks:{callback:v=>v+' Mio.'}}}, plugins:{tooltip:{callbacks:{title:()=>'' , label:c=>c.raw.l+': '+c.raw.y.toLocaleString('de-DE')+' Mio.'}}}}});
+ const xs = []; for (let e=1; e<=6.3; e+=0.05) xs.push(Math.round(10**e));
+ new Chart($('ch-wkt'), {type:'line', data:{datasets:[{label:'normal 1:137.500', data:xs.map(x=>({x, y:pm(x,1)*100})), borderColor:'#5ad1c0', pointRadius:0, borderWidth:2},{label:'Finale 10x 1:13.750', data:xs.map(x=>({x, y:pm(x,10)*100})), borderColor:'#ff7a59', pointRadius:0, borderWidth:2},{label:'Typical Gamer', data:[{x:197180,y:pm(197180,1)*100}], borderColor:'#f3e2b8', backgroundColor:'#f3e2b8', pointRadius:7, showLine:false}]}, options:{maintainAspectRatio:false, parsing:false, scales:{x:{type:'logarithmic', min:100, max:2e6, ticks:{callback:v=>[100,1e3,1e4,1e5,1e6].includes(v)?fmt(v):''}, title:{display:true,text:'geöffnete Kisten'}}, y:{min:0, max:100, ticks:{callback:v=>v+' %'}}}, plugins:{tooltip:{callbacks:{label:c=>fmt(c.raw.x)+' Kisten: '+c.raw.y.toFixed(1).replace('.',',')+' %'}}}}});
+}
+const sc = document.createElement('script');
+sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js';
+sc.onload = charts;
+sc.onerror = () => { const s2 = document.createElement('script'); s2.src = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js'; s2.onload = charts; s2.onerror = charts; document.body.appendChild(s2); };
+document.body.appendChild(sc);
+}
+</script>
+</body>
+</html>
