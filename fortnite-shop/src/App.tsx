@@ -7,6 +7,7 @@ import { dayStats, mergeOffers } from './lib/history.ts'
 import { cover, fmtNum, keysOf } from './lib/value.ts'
 import { addDays, dayLabel, shopDay, weekdayLong } from './lib/time.ts'
 import { store, type Profile } from './lib/store.ts'
+import { initialEntries } from './lib/seed.ts'
 import { Tile } from './components/Tile.tsx'
 import { Stage } from './components/Stage.tsx'
 import { Sheet } from './components/Sheet.tsx'
@@ -111,6 +112,16 @@ export default function App() {
   }, [allOffers, history, today])
 
   const save = useCallback((p: Profile) => { store.update(p); setProfile({ ...p }) }, [])
+
+  // Einmal pro Profil: alles aus dem Shop vom 05.12. (außer Jam Tracks) als eingesammelt eintragen.
+  useEffect(() => {
+    if (!profile || profile.seeded || !shop) return
+    const add = initialEntries(allOffers, new Set(Object.keys(profile.items)))
+    if (!Object.keys(add).length) return
+    profile.items = { ...add, ...profile.items }
+    profile.seeded = true
+    save(profile)
+  }, [profile, shop, allOffers, save])
 
   const toastTimer = useRef(0)
   const showToast = (text: string, undo?: () => void) => {

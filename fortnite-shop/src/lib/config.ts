@@ -18,3 +18,9 @@ export const SAFETY_DAYS = 1
 
 /** Ab diesem Alter gelten die geladenen Daten als nicht mehr frisch genug für eine Empfehlung. */
 export const MAX_DATA_AGE_MS = 20 * 60 * 1000
+
+/**
+ * Stand vor Beginn der Aufzeichnung: Am 05.12.2026 haben alle den kompletten Shop geholt,
+ * außer den Jam Tracks. Wird für jedes Profil einmal automatisch eingetragen.
+ */
+export const INITIAL_COLLECTION = { day: '2026-12-05', exclude: ['track'] as string[], at: new Date(Date.UTC(2026, 11, 5, 19, 0)) }

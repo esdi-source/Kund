@@ -5,6 +5,7 @@ import { cover } from './value.ts'
 import { addDays, lastDayFromOut, nextReset, shopDay, clock } from './time.ts'
 import { normalizeEntry } from './normalize.ts'
 import { dayStats, mergeOffers } from './history.ts'
+import { initialEntries } from './seed.ts'
 
 let n = 0
 function offer(keys: string[], price: number, inDay: string, lastDay: string, extra: Partial<Offer> = {}): Offer {
@@ -149,5 +150,19 @@ describe('Daten', () => {
     const merged = mergeOffers([a], [{ ...a, last: '2026-12-09' }])
     expect(merged).toHaveLength(1)
     expect(merged[0].last).toBe('2026-12-09')
+  })
+})
+
+describe('Startbestand', () => {
+  it('trägt alles vom 05.12. ein, außer Jam Tracks und späteren Items', () => {
+    const track = offer(['track:x'], 500, '2026-12-01', '2026-12-31')
+    track.items[0].cat = 'track'
+    const old = offer(['a'], 800, '2026-12-03', '2026-12-07')
+    const fresh = offer(['b'], 500, '2026-12-06', '2026-12-09')
+    const bundle = offer(['c', 'track:y'], 1500, '2026-12-04', '2026-12-06')
+    bundle.items[1].cat = 'track'
+    const e = initialEntries([track, old, fresh, bundle], new Set())
+    expect(Object.keys(e).sort()).toEqual(['a', 'c', 'track:y'])
+    expect(e.a.v).toBe(800)
   })
 })
