@@ -115,8 +115,7 @@ button.fig:active { background: rgba(255,255,255,0.04); }
 .tick { position: absolute; top: 4px; right: 4px; width: 40px; height: 40px; border: 0; background: none; padding: 8px; display: grid; place-items: center; }
 .tick i { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.45); background: rgba(0,0,0,0.18); display: grid; place-items: center; transition: background 0.15s; }
 .tick svg { width: 14px; height: 14px; opacity: 0; }
-.tile.got::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 3px #2fd46f; background: linear-gradient(180deg, rgba(47, 212, 111, 0.38), rgba(47, 212, 111, 0.08) 55%); pointer-events: none; }
-.tile.got .info { background: linear-gradient(transparent, rgba(6, 46, 24, 0.85) 38%, rgba(5, 38, 20, 0.96)); }
+.tile.got::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 3px #2fd46f; pointer-events: none; }
 .tile.got .tick i { width: 26px; height: 26px; background: #2fd46f; border-color: #2fd46f; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35); }
 .tile.got .tick svg { opacity: 1; color: #fff; width: 16px; height: 16px; }
 
