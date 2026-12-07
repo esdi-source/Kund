@@ -35,13 +35,13 @@ export async function callClaude(o: CallOptions): Promise<CallResult> {
   const baseURL = import.meta.env.DEV ? (localStorage.getItem('spielschmiede.dev.baseURL') ?? undefined) : undefined
   const client = new Anthropic({ apiKey: o.apiKey, baseURL, dangerouslyAllowBrowser: true, maxRetries: 2 })
   let streamed = 0
-  try {
-    const stream = client.beta.messages.stream(
+  // Lehnt Claude eine Anfrage ab, springt serverseitig ein Ausweichmodell ein (fallbacks: 'default').
+  const open = (withFallback: boolean) =>
+    client.beta.messages.stream(
       {
         model: o.model,
         max_tokens: 32000,
-        betas: ['server-side-fallback-2026-07-01'],
-        fallbacks: 'default',
+        ...(withFallback ? { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' as const } : {}),
         thinking: { type: 'adaptive', display: 'summarized' },
         output_config: { effort: o.effort },
         system: SYSTEM_PROMPT,
@@ -49,14 +49,25 @@ export async function callClaude(o: CallOptions): Promise<CallResult> {
       },
       { signal: o.signal },
     )
-    stream.on('thinking', (d) => {
-      streamed += d.length
-      o.onThinking(d)
-    })
-    stream.on('text', (d) => {
-      streamed += d.length
-      o.onText(d)
-    })
+  const wire = (stream: ReturnType<typeof open>) =>
+    stream
+      .on('thinking', (d) => {
+        streamed += d.length
+        o.onThinking(d)
+      })
+      .on('text', (d) => {
+        streamed += d.length
+        o.onText(d)
+      })
+  try {
+    let stream = wire(open(true))
+    try {
+      await stream.withResponse()
+    } catch (err) {
+      // Nimmt die API die Ausweich-Option nicht an, einmal ohne sie versuchen (ein 400 kostet nichts).
+      if (!(err instanceof Anthropic.BadRequestError && /fallback|beta/i.test(err.message))) throw err
+      stream = wire(open(false))
+    }
     const msg = await stream.finalMessage()
     const text = msg.content.map((b) => (b.type === 'text' ? b.text : '')).join('')
     if (msg.stop_reason === 'refusal') {

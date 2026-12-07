@@ -60,7 +60,7 @@ const BRIDGE =
   "function sv(){s({type:'store',data:D})}" +
   "window.addEventListener('error',function(e){s({type:'error',msg:String(e.message||'Fehler'),line:e.lineno||0})});" +
   "window.addEventListener('unhandledrejection',function(e){var r=e.reason;s({type:'error',msg:'Promise: '+String(r&&r.message||r),line:0})});" +
-  "var L={getItem:function(k){k=String(k);return Object.prototype.hasOwnProperty.call(D,k)?D[k]:null},setItem:function(k,v){D[String(k)]=String(v);sv()},removeItem:function(k){delete D[String(k)];sv()},clear:function(){for(var k in D)delete D[k];sv()},key:function(i){return Object.keys(D)[i]||null}};" +
+  "var L={getItem:function(k){k=String(k);return Object.prototype.hasOwnProperty.call(D,k)?D[k]:null},setItem:function(k,v){k=String(k);v=String(v);if(D[k]===v)return;D[k]=v;sv()},removeItem:function(k){delete D[String(k)];sv()},clear:function(){for(var k in D)delete D[k];sv()},key:function(i){return Object.keys(D)[i]||null}};" +
   "Object.defineProperty(L,'length',{get:function(){return Object.keys(D).length}});" +
   "var M={},S={getItem:function(k){return Object.prototype.hasOwnProperty.call(M,k)?M[k]:null},setItem:function(k,v){M[k]=String(v)},removeItem:function(k){delete M[k]},clear:function(){M={}},key:function(i){return Object.keys(M)[i]||null}};" +
   "try{Object.defineProperty(window,'localStorage',{value:L,configurable:true})}catch(e){}" +

@@ -22,6 +22,14 @@ export function GameFrame({ html, title, store, reloadKey, onStore, onError }: F
   const srcDoc = useMemo(() => buildSrcdoc(html, storeRef.current), [html, reloadKey])
 
   useEffect(() => {
+    // Manche Spiele speichern jeden Frame – höchstens einmal pro Sekunde weitergeben.
+    let pending: Record<string, string> | null = null
+    let timer: number | undefined
+    const flush = () => {
+      timer = undefined
+      if (pending) handlers.current.onStore(pending)
+      pending = null
+    }
     const onMsg = (e: MessageEvent) => {
       if (!ref.current || e.source !== ref.current.contentWindow) return
       const d = e.data as { __ss?: number; type?: string; data?: unknown; msg?: unknown; line?: unknown } | null
@@ -29,12 +37,19 @@ export function GameFrame({ html, title, store, reloadKey, onStore, onError }: F
       if (d.type === 'store' && d.data && typeof d.data === 'object') {
         const clean: Record<string, string> = {}
         for (const [k, v] of Object.entries(d.data as Record<string, unknown>).slice(0, 50)) clean[String(k).slice(0, 80)] = String(v).slice(0, 4000)
-        handlers.current.onStore(clean)
+        pending = clean
+        timer ??= window.setTimeout(flush, 1000)
       }
       if (d.type === 'error') handlers.current.onError(String(d.msg ?? 'Fehler').slice(0, 300), Number(d.line) || 0)
     }
     window.addEventListener('message', onMsg)
-    return () => window.removeEventListener('message', onMsg)
+    return () => {
+      window.removeEventListener('message', onMsg)
+      if (timer !== undefined) {
+        window.clearTimeout(timer)
+        flush()
+      }
+    }
   }, [])
 
   return (
