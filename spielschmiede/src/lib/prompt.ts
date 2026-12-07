@@ -19,7 +19,8 @@ SPIELGEFÜHL
 - Spielschleife mit requestAnimationFrame und Delta-Zeit (gedeckelt), Pause bei visibilitychange.
 
 CODE
-- Kompakt und fehlerfrei: etwa 250 bis 600 Zeilen. Lieber ein kleineres Spiel, das perfekt läuft, als ein großes mit Fehlern. Keine Platzhalter, kein toter Code.
+- WICHTIG – Länge: höchstens etwa 450 Zeilen beziehungsweise 20.000 Zeichen, dichter Code ohne lange Kommentare. Denk zügig nach (Plan in wenigen Stichpunkten), dann schreib den Code in einem Rutsch.
+- Fehlerfrei: Lieber ein kleineres Spiel, das perfekt läuft, als ein großes mit Fehlern. Keine Platzhalter, kein toter Code.
 - Geh vor der Ausgabe den Code im Kopf durch: keine undefinierten Variablen, Kollisionen stimmen, Neustart setzt alles zurück, auch sehr schmale und sehr breite Fenster funktionieren.
 - Alle Texte im Spiel auf Deutsch.
 

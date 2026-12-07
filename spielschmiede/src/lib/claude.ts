@@ -40,7 +40,7 @@ export async function callClaude(o: CallOptions): Promise<CallResult> {
     client.beta.messages.stream(
       {
         model: o.model,
-        max_tokens: 32000,
+        max_tokens: 40000,
         ...(withFallback ? { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' as const } : {}),
         thinking: { type: 'adaptive', display: 'summarized' },
         output_config: { effort: o.effort },

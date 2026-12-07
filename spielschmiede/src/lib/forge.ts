@@ -82,10 +82,18 @@ export async function runJob(
     if (job.sketch) content.push({ type: 'image', source: { type: 'base64', media_type: job.sketch.mediaType, data: job.sketch.data } })
     content.push({ type: 'text', text: newGameText(job.idea, !!job.sketch) })
     const res = await call(content, 'connect')
-    const html = extractHtml(res.text)
-    if (!html) throw new ForgeError('Claude hat kein Spiel geliefert.', 'Nochmal versuchen oder die Idee genauer beschreiben.')
-    if (res.stopReason === 'max_tokens') {
-      throw new ForgeError('Das Spiel wurde zu lang und ist unvollständig.', 'Versuch es mit einer etwas einfacheren Idee.')
+    let text = res.text
+    let stop = res.stopReason
+    // Abgeschnitten? Bis zu zweimal genau an der Stelle weiterschreiben lassen.
+    for (let i = 0; i < 2 && stop === 'max_tokens' && /<!doctype|<html/i.test(text) && !/<\/html>\s*$/i.test(text.trim()); i++) {
+      const more = await call([{ type: 'text', text: continueText(text) }], 'retry')
+      text += stripFence(more.text)
+      stop = more.stopReason
+    }
+    const html = extractHtml(text)
+    if (!html) throw new ForgeError('Claude hat kein Spiel geliefert.', `Nochmal versuchen oder die Idee genauer beschreiben. (${text.length} Zeichen erhalten)`)
+    if (!/<\/html>/i.test(html)) {
+      throw new ForgeError('Das Spiel wurde zu lang und ist unvollständig.', `Stell in den Einstellungen die Denktiefe auf „Schnell“ oder beschreib eine kleinere Idee. (${html.length} Zeichen Code)`)
     }
     return { html, cost: total }
   }
@@ -125,4 +133,19 @@ export async function loadSketch(file: File): Promise<Sketch> {
   bitmap.close()
   const url = c.toDataURL('image/jpeg', 0.85)
   return { data: url.slice(url.indexOf(',') + 1), mediaType: 'image/jpeg', url }
+}
+
+function stripFence(t: string): string {
+  return t.replace(/^\s*```[a-z]*\n?/i, '').replace(/\n?```\s*$/, '')
+}
+
+function continueText(partial: string): string {
+  const tail = partial.slice(-1500)
+  return [
+    'Du hast ein HTML-Spiel geschrieben, aber die Ausgabe wurde abgeschnitten. Hier ist der GESAMTE bisherige Code:',
+    '<bisher>', partial, '</bisher>', '',
+    'Schreib JETZT nur die Fortsetzung – beginne exakt mit dem nächsten Zeichen nach diesem Ende:',
+    '<ende>', tail, '</ende>', '',
+    'Keine Wiederholung, kein Markdown, keine Erklärung. Bring das Spiel kompakt zu Ende und schließe mit </html>. Denk nur kurz nach.',
+  ].join('\n')
 }

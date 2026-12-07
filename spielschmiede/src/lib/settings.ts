@@ -6,15 +6,17 @@ export interface Settings {
   effort: Effort
   budget: number
   spent: number
+  v?: number
 }
 
 const KEY = 'spielschmiede.settings.v1'
-export const DEFAULTS: Settings = { apiKey: '', model: 'claude-opus-5-5', effort: 'medium', budget: 5, spent: 0 }
+export const DEFAULTS: Settings = { apiKey: '', model: 'claude-opus-5-5', effort: 'low', budget: 5, spent: 0, v: 2 }
 
 export function loadSettings(): Settings {
   try {
     const raw = JSON.parse(localStorage.getItem(KEY) || '{}') as Partial<Settings>
-    return { ...DEFAULTS, ...raw }
+    // v2: Denktiefe startet auf „Schnell“ (vorher dachten die Modelle oft so lange, dass das Spiel abgeschnitten wurde)
+    return raw.v === 2 ? { ...DEFAULTS, ...raw } : { ...DEFAULTS, ...raw, effort: 'low', v: 2 }
   } catch {
     return { ...DEFAULTS }
   }
