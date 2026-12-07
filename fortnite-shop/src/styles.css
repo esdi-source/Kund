@@ -269,35 +269,3 @@ button.fig:active { background: rgba(255,255,255,0.04); }
 .planbox { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 16px; }
 .planbox .plan { border-top: 0; }
 .planbox .pnote { padding: 0 14px 12px; color: var(--mute); font-size: 13px; margin: 0; }
-
-/* Verbindung & Nutzung */
-.usage { margin-top: 28px; }
-.usage h2 { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; text-transform: uppercase; font-size: 26px; margin: 0 0 12px; letter-spacing: .01em; }
-.ustatus { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 14px; background: #151c33; border: 1px solid #243052; }
-.ustatus i { flex: none; width: 12px; height: 12px; border-radius: 50%; background: #6b7490; }
-.ustatus.good i { background: #2fd46f; box-shadow: 0 0 0 4px rgba(47, 212, 111, .18); }
-.ustatus.bad { border-color: #8a2c36; }
-.ustatus.bad i { background: #ff4d5e; box-shadow: 0 0 0 4px rgba(255, 77, 94, .18); }
-.ustatus b { display: block; font-size: 15px; }
-.ustatus span { display: block; font-size: 13px; color: #9aa3bf; margin-top: 2px; }
-.usub { font-size: 13px; color: #9aa3bf; margin: 12px 0 6px; }
-.udays { display: grid; gap: 1px; border-radius: 12px; overflow: hidden; background: #1d2541; }
-.uday { display: grid; grid-template-columns: 92px 1fr 22px; gap: 10px; align-items: center; padding: 9px 12px; background: #121931; font-size: 14px; }
-.uday .d { color: #c9cfe3; }
-.uday .unames { display: flex; flex-wrap: wrap; gap: 6px; }
-.uday .unames em { font-style: normal; background: #1f2a4a; border-radius: 999px; padding: 2px 9px; font-size: 13px; }
-.uday .unames small { color: #5f6886; }
-.uday .ok { color: #2fd46f; font-weight: 700; text-align: center; }
-.uday .ok.bad { color: #ff4d5e; }
-.ppl { margin-top: 14px; border-radius: 12px; overflow: hidden; background: #121931; border: 1px solid #1d2541; }
-.phead, .prow { display: grid; grid-template-columns: minmax(0, 1fr) repeat(7, 26px); gap: 4px; align-items: center; padding: 8px 12px; }
-.phead { font-size: 11px; color: #6b7490; text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid #1d2541; }
-.phead span { text-align: center; }
-.phead .now { color: #ffe14d; font-weight: 700; }
-.prow + .prow { border-top: 1px solid #1a2140; }
-.pwho { min-width: 0; }
-.pwho b { display: block; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.pwho span { display: block; font-size: 12px; color: #9aa3bf; }
-.pwho span.warn { color: #ff8a95; }
-.pc { text-align: center; font-size: 13px; color: #3d4566; font-variant-numeric: tabular-nums; }
-.pc.on { color: #0b1020; background: #2fd46f; border-radius: 6px; font-weight: 700; padding: 2px 0; }

@@ -24,7 +24,7 @@ export interface Profile {
 
 // Neuer Schlüssel = alle bisherigen Benutzer zurückgesetzt (06.12.2026). Alte Daten werden entfernt.
 const KEY = 'fnshop:v2'
-try { localStorage.removeItem('fnshop:v1') } catch { /* nicht verfügbar */ }
+try { for (const k of ['fnshop:v1', 'fnshop:usage', 'fnshop:remote', 'fnshop:admin', 'fnshop:dev']) localStorage.removeItem(k) } catch { /* nicht verfügbar */ }
 
 interface Saved { current: string | null; profiles: Record<string, Profile>; seen?: Offer[]; firstDay?: string }
 

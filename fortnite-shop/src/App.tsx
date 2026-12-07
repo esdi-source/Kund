@@ -1,4 +1,3 @@
-import { usage } from './lib/usage.ts'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { History, Offer, Shop } from './lib/types.ts'
 import { INITIAL_COLLECTION, SHOP_URL } from './lib/config.ts'
@@ -9,7 +8,7 @@ import { normalizeShop } from './lib/normalize.ts'
 import { minDuration, plan as makePlan } from './lib/planner.ts'
 import { dayStats, mergeOffers } from './lib/history.ts'
 import { cover, fmtNum, keysOf } from './lib/value.ts'
-import { addDays, clock, dayLabel, shopDay, weekdayLong } from './lib/time.ts'
+import { addDays, dayLabel, shopDay, weekdayLong } from './lib/time.ts'
 import { store, type Profile } from './lib/store.ts'
 import { initialEntries } from './lib/seed.ts'
 import { Tile } from './components/Tile.tsx'
@@ -60,7 +59,6 @@ export default function App() {
       lastFetch.current = Date.now()
       setShop(s)
       setError(null)
-      usage.result(true)
       setSeen(prev => {
         // Lokal nur die letzten 3 Wochen merken, ältere Tage liefert die Server-Historie.
         const cutoff = addDays(s.day, -21)
@@ -70,7 +68,6 @@ export default function App() {
       })
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Unbekannter Fehler')
-      usage.result(false, e instanceof Error ? e.message : undefined)
     } finally {
       setLoading(false)
     }
@@ -81,10 +78,6 @@ export default function App() {
     fetchHistory().then(setHistory)
   }, [load])
 
-  // Öffnen protokollieren (pro Name, auf diesem Gerät)
-  const profileName = profile?.name
-  useEffect(() => { if (profileName) usage.open(profileName) }, [profileName])
-
   // Uhr + automatische Aktualisierung: nach dem Shop-Wechsel jede Minute, sonst alle 5 Minuten.
   useEffect(() => {
     const t = setInterval(() => {
@@ -94,17 +87,9 @@ export default function App() {
       const age = n - lastFetch.current
       if ((staleDay && age > 60_000) || age > 5 * 60_000) load()
     }, 1000)
-    const vis = () => {
-      if (document.visibilityState !== 'visible') { usage.hide(); return }
-      const p = store.currentProfile()
-      if (p) usage.open(p.name)
-      if (Date.now() - lastFetch.current > 60_000) load()
-    }
+    const vis = () => { if (document.visibilityState === 'visible' && Date.now() - lastFetch.current > 60_000) load() }
     document.addEventListener('visibilitychange', vis)
-    // iOS stellt Seiten manchmal aus dem Zwischenspeicher wieder her, ohne visibilitychange
-    const show = (e: PageTransitionEvent) => { if (e.persisted) vis() }
-    window.addEventListener('pageshow', show)
-    return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis); window.removeEventListener('pageshow', show) }
+    return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis) }
   }, [load, shop])
 
   // Damit die Sekundenanzeige nicht die ganze Seite neu berechnet, runden wir für die Logik auf die Minute.
@@ -190,26 +175,10 @@ export default function App() {
     setOpen(null)
   }
 
-  // Öffnen melden, sobald klar ist, ob der Shop geladen werden konnte (oder nach 45 s)
-  useEffect(() => {
-    const p = usage.pending()
-    if (!p) return
-    const fresh = shop && plan.state !== 'stale'
-    if (fresh || error || now - p.t > 45_000) {
-      usage.report({ ok: !!fresh, s: plan.state, due: plan.dueToday.length, m: fresh ? undefined : error ?? plan.staleReason })
-    }
-  }, [shop, error, plan, now])
-
   if (!profile) {
     return <Login names={store.names()} offers={offers} onLogin={n => { setProfile(store.login(n)) }} />
   }
 
-  const appUrl = location.origin + location.pathname
-  const remind = plan.state === 'today'
-    ? `Fortnite-Shop: Heute noch einsammeln! ${plan.dueToday.length} Angebote verschwinden um ${clock(plan.deadline)} Uhr. ${appUrl}`
-    : plan.state === 'ended'
-      ? `Fortnite-Shop: Schau mal in die App. ${appUrl}`
-      : `Fortnite-Shop: Denk an den Piraten-Token! Spätestens ${dayLabel(plan.nextVisit)} wieder alles einsammeln. ${appUrl}`
   const vbuck = shop?.vbuck ?? 'https://fortnite-api.com/images/vbuck.png'
   const isGot = (o: Offer) => o.items.every(i => owned.has(i.key))
   const newOffers = offers.filter(o => o.in === today)
@@ -296,7 +265,7 @@ export default function App() {
         {tab === 'me' && (
           <Me
             profile={profile} vbuck={vbuck} now={now} offers={allOffers} onOpen={setOpen}
-            tokens={tokenList} onSecond={changeSecond} remind={remind}
+            tokens={tokenList} onSecond={changeSecond}
             onLogout={() => { store.logout(); setProfile(null); setTab('shop') }}
             onReset={() => { profile.items = {}; save(profile) }}
           />

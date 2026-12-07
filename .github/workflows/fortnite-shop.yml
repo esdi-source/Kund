@@ -35,16 +35,12 @@ jobs:
         run: |
           git fetch --depth=1 origin gh-pages || true
           git show origin/gh-pages:data/history.json > /tmp/prev.json 2>/dev/null || echo "Noch keine Historie"
-          git show origin/gh-pages:data/usage.json > /tmp/prev-usage.json 2>/dev/null || echo "Noch kein Nutzungs-Archiv"
 
       - run: npm ci
       - run: npm test
 
       - name: Shop abrufen und Historie ergänzen
         run: node scripts/update-history.ts /tmp/prev.json public/data/history.json
-
-      - name: Nutzungs-Meldungen einsammeln
-        run: node scripts/update-usage.ts /tmp/prev-usage.json public/data/usage.json
 
       - run: npm run build
 
