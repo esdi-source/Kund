@@ -1,12 +1,13 @@
 name: Fortnite Shop-Tracker
 
 # Holt alle 30 Minuten den Item-Shop, ergänzt die Historie und veröffentlicht die App auf GitHub Pages.
+# Die Spielschmiede wird mitgebaut und liegt unter /spielschmiede/.
 on:
   schedule:
     - cron: '7,37 * * * *'
   push:
-    branches: [main, claude/relaxed-bohr-amc739]
-    paths: ['fortnite-shop/**', '.github/workflows/fortnite-shop.yml']
+    branches: [main, claude/relaxed-bohr-amc739, claude/quirky-wozniak-bdskub]
+    paths: ['fortnite-shop/**', 'spielschmiede/**', '.github/workflows/fortnite-shop.yml']
   workflow_dispatch:
 
 permissions:
@@ -29,7 +30,9 @@ jobs:
         with:
           node-version: 24
           cache: npm
-          cache-dependency-path: fortnite-shop/package-lock.json
+          cache-dependency-path: |
+            fortnite-shop/package-lock.json
+            spielschmiede/package-lock.json
 
       - name: Bisherige Historie holen
         run: |
@@ -43,6 +46,14 @@ jobs:
         run: node scripts/update-history.ts /tmp/prev.json public/data/history.json
 
       - run: npm run build
+
+      - name: Spielschmiede bauen
+        working-directory: spielschmiede
+        run: |
+          npm ci
+          npm test
+          npm run build
+          cp -r dist ../fortnite-shop/dist/spielschmiede
 
       - name: Auf GitHub Pages veröffentlichen
         run: |
@@ -62,3 +73,4 @@ jobs:
           url="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
           curl -s -o /dev/null -w "Seite: %{http_code}\n" "$url"
           curl -s "${url}data/history.json" | head -c 120; echo
+          curl -s -o /dev/null -w "Spielschmiede: %{http_code}\n" "${url}spielschmiede/"
